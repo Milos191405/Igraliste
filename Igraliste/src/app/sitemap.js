@@ -1,4 +1,5 @@
 import blogData from "../data/blogData.jsx";
+import specialEvents from "../data/specialEventsData.js";
 
 export default function sitemap() {
   const baseUrl = "https://igralistens.rs";
@@ -19,6 +20,13 @@ export default function sitemap() {
     priority: route === "" ? 1 : 0.8,
   }));
 
+  const eventRoutes = specialEvents.map((album) => ({
+    url: `${baseUrl}/nasi-specijalni-dogadjaji/${album.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
   const blogRoutes = blogData.map((blog) => ({
     url: `${baseUrl}/blog/${blog.slug}`,
     lastModified: new Date(),
@@ -26,5 +34,5 @@ export default function sitemap() {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...blogRoutes];
+  return [...staticRoutes, ...eventRoutes, ...blogRoutes];
 }
