@@ -266,7 +266,13 @@ export default function CenovnikPage() {
         surface="white"
         topWaveBg="#FFFBEB"
         eyebrow="PROVERITE SLOBODAN TERMIN"
-        heading="Planirate rođendan? Pozovite nas!"
+        heading={
+          <>
+            Planirate rođendan?
+            <br />
+            Pozovite nas!
+          </>
+        }
         subtitle="Rado ćemo proveriti slobodne termine i pomoći vam oko svih detalja proslave."
         secondaryLabel="Pišite na Viber"
         secondaryHref="viber://chat?number=%2B381695547039"
