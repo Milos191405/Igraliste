@@ -88,11 +88,15 @@ export default function CenovnikPage() {
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink">
             Cenovnik igraonice i rođendaonice
           </h1>
-          <p className="text-ink-muted text-base sm:text-lg max-w-2xl mx-auto">
-            Cene ulaznica za dnevnu igru, kreativne radionice, čuvanje dece i
-            proslave dečijih rođendana. Za slobodne termine pozovite nas ili nam
-            pišite na Viber.
-          </p>
+          <div className="text-ink-muted text-base sm:text-lg max-w-3xl mx-auto space-y-1">
+            <p>
+              Cene ulaznica za dnevnu igru, kreativne radionice, čuvanje dece i
+              proslave dečijih rođendana.
+            </p>
+            <p className="font-semibold text-ink">
+              Za slobodne termine pozovite nas ili nam pišite na Viber.
+            </p>
+          </div>
           <div className="flex flex-wrap justify-center gap-3 pt-3">
             <a
               href="tel:+381695547039"
@@ -157,9 +161,9 @@ export default function CenovnikPage() {
         </div>
       </section>
 
-      {/* Proslava rođendana (Soft Berry Pink band) */}
-      <WaveTop fill="#FDF2F8" bg="#FFFFFF" />
-      <section className="py-14 sm:py-20 bg-berry-50">
+      {/* Proslava rođendana (Warm Sunny Yellow band) */}
+      <WaveTop fill="#FFFBEB" bg="#FFFFFF" />
+      <section className="py-14 sm:py-20 bg-sunny-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-4 mb-10">
             <span className="w-14 h-14 rounded-2xl bg-white text-berry-500 border-2 border-berry-200 flex items-center justify-center text-xl shrink-0 shadow-sm">
@@ -257,9 +261,9 @@ export default function CenovnikPage() {
           </div>
         </div>
       </section>
-      <WaveTop fill="#FFFFFF" bg="#FDF2F8" />
 
       <PreFooterCta
+        topWaveBg="#FFFBEB"
         eyebrow="PROVERITE SLOBODAN TERMIN"
         heading="Termini se dogovaraju direktno sa nama"
         subtitle="Pozovite nas na 069/5547-039 ili 021/547-039 da zajedno odaberemo idealan datum."
