@@ -23,7 +23,7 @@ function Hero({
       className={`relative isolate flex w-full items-end overflow-hidden ${
         compact
           ? "min-h-[380px] pb-20 pt-20 sm:min-h-[460px] lg:min-h-[500px]"
-          : "min-h-[540px] pb-24 pt-24 sm:min-h-[660px] sm:pb-28 sm:pt-28 lg:min-h-[760px]"
+          : "min-h-[520px] pb-24 pt-20 sm:min-h-[620px] sm:pb-24 sm:pt-24 lg:min-h-[680px]"
       }`}
     >
       {/* Full-bleed Static Hero Photo */}
