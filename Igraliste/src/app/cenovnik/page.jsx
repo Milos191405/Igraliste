@@ -89,9 +89,9 @@ export default function CenovnikPage() {
             Cenovnik igraonice i rođendaonice
           </h1>
           <p className="text-ink-muted text-base sm:text-lg max-w-2xl mx-auto">
-            Transparentne cene za dnevnu igru, kreativne radionice i proslave
-            dečijih rođendana. Za slobodne termine pozovite nas ili nam pišite
-            na Viber.
+            Cene ulaznica za dnevnu igru, kreativne radionice, čuvanje dece i
+            proslave dečijih rođendana. Za slobodne termine pozovite nas ili nam
+            pišite na Viber.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-3">
             <a
