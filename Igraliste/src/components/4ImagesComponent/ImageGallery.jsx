@@ -38,7 +38,7 @@ function ImageGallery({
           </div>
         )}
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
           {images.map((image, index) => {
             const imgSrc =
               typeof image.src === "string" ? image.src : image.src?.src;
@@ -46,7 +46,7 @@ function ImageGallery({
 
             const cardContent = (
               <div
-                className={`group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md border border-gray-100 border-t-4 ${topAccent} transition-all duration-300 hover:-translate-y-1 h-full flex flex-col`}
+                className={`group bg-white rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm hover:shadow-md border border-gray-100 border-t-4 ${topAccent} transition-all duration-300 hover:-translate-y-1 h-full flex flex-col`}
               >
                 <div className="aspect-[4/3] w-full overflow-hidden bg-gray-50">
                   <img
@@ -55,12 +55,12 @@ function ImageGallery({
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
-                <div className="p-5 flex items-center justify-between gap-2 bg-white">
-                  <span className="font-display font-extrabold text-ink text-base group-hover:text-berry-500 transition-colors">
+                <div className="p-3 sm:p-5 flex items-center justify-between gap-1.5 sm:gap-2 bg-white">
+                  <span className="font-display font-extrabold text-ink text-sm sm:text-base leading-snug group-hover:text-berry-500 transition-colors">
                     {image.caption}
                   </span>
                   {image.link && (
-                    <span className="text-berry-500 text-sm font-extrabold shrink-0">
+                    <span className="text-berry-500 text-xs sm:text-sm font-extrabold shrink-0">
                       →
                     </span>
                   )}
