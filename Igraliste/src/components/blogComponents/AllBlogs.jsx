@@ -1,34 +1,54 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import blogData from "../../data/blogData.jsx";
 
 function AllBlogs() {
-  // const blogData = blogData.sort((a, b) => b.id - a.id);
+  const otherBlogs = [...blogData].sort((a, b) => b.id - a.id).slice(1);
 
   return (
-    <>
-      <article className=" w-[80%] pt-4 h-full mx-auto lg:grid grid-cols-3 gap-5   ">
-        {blogData
-          .sort((a, b) => b.id - a.id)
-          .slice(1)
-          .map((blog) => (
-            <div
+    <section className="py-12 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="space-y-2 mb-8">
+          <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
+            ARHIVA TEKSTOVA
+          </p>
+          <h2 className="font-display text-2xl font-extrabold text-ink">
+            Ostali tekstovi
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {otherBlogs.map((blog) => (
+            <Link
               key={blog.id}
-              className="w-full py-2  px-2 mb-2 md:px-4 md:py-4 lg:px-8 lg:py-2 mx-auto  "
+              href={`/blog/${blog.slug}`}
+              className="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md border border-gray-100 transition-all duration-300 hover:-translate-y-1 flex flex-col"
             >
-              <Link to={`/blog/${encodeURIComponent(blog.title)}`} className="">
+              <div className="aspect-[16/10] w-full overflow-hidden bg-tealbrand-50">
                 <img
                   src={blog.image}
                   alt={blog.title}
-                  className="w-full h-auto mb-4"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <p className=" text-center text-base  md:text-lg px-4 pt-4  ">
-                  {blog.title}
-                </p>
-              </Link>
-            </div>
+              </div>
+              <div className="p-6 flex-1 flex flex-col justify-between gap-3">
+                <div>
+                  <h3 className="font-display font-extrabold text-ink text-lg group-hover:text-berry-500 transition-colors leading-snug">
+                    {blog.title}
+                  </h3>
+                  {blog.excerpt && (
+                    <p className="mt-2 text-sm text-ink-muted line-clamp-2 leading-relaxed">
+                      {blog.excerpt}
+                    </p>
+                  )}
+                </div>
+                <span className="text-sm font-bold text-tealbrand-600 group-hover:text-berry-500 transition-colors">
+                  Pročitaj više →
+                </span>
+              </div>
+            </Link>
           ))}
-      </article>
-    </>
+        </div>
+      </div>
+    </section>
   );
 }
 

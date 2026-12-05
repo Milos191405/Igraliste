@@ -1,14 +1,16 @@
-import Navbar from '../Navbar/Navbar'
-import Footer from '../Footer/Footer'
-function Layout({children}) {
+import Navbar from "../Navbar/Navbar";
+import Footer from "../Footer/Footer";
+import MobileBottomBar from "../MobileBottomBar/MobileBottomBar";
+
+function Layout({ children, footerWaveBg = "#F4FAE8" }) {
   return (
-      <>
-          <Navbar />
-          {children}
-          <Footer />
-      
-      </>
-  )
+    <div className="min-h-screen flex flex-col bg-white">
+      <Navbar />
+      <main className="flex-1">{children}</main>
+      <Footer topWaveBg={footerWaveBg} />
+      <MobileBottomBar />
+    </div>
+  );
 }
 
-export default Layout
+export default Layout;

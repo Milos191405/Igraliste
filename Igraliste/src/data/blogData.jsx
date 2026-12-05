@@ -48,8 +48,11 @@ import lego2 from "../assets/BlogImages/Lego/lego2.webp"
 const blogData = [
   {
     id: 1,
+    slug: "odnos-dece-i-roditelja",
     title: "Koliko je bitan topao i prisan odnos dece i roditelja?",
-    image: Blog1,
+    excerpt:
+      "Kroz prisan i topao odnos sa roditeljem mališani stiču bazičan osećaj sigurnosti i samopouzdanje za ceo život.",
+    image: Blog1.src,
     content: `
      <div>
     <p>Većina roditelja pokušava da izgradi topao i prisan odnos sa svojim detetom i mnogi će se složiti da je to vrlo bitno, ali ako vam kažemo da je takav odnos preduslov za uspešno funkcionisanje u svim drugim sferama razvoja i života naših mališana uopšte, verujemo da ćete prisnost sa detetom staviti kao prioritet u vaspitanju.</p>
@@ -68,20 +71,23 @@ const blogData = [
 </div>
 
       <div class="">
-        <img src="${Blog2}" alt="Prisan i topao odnos dece i roditelja" class="w-full h-auto rounded-xl border shadow-lg" />
+        <img src="${Blog2.src}" alt="Prisan i topao odnos dece i roditelja" class="w-full h-auto rounded-xl border shadow-lg" />
         <!--  <p>Additional text related to the first additional image.</p> -->
       </div>
       
       <div class="my-4">
-        <img src="${Blog3}" alt="Additional image for blog post" class="w-full h-auto rounded-xl border shadow-lg" />
+        <img src="${Blog3.src}" alt="Additional image for blog post" class="w-full h-auto rounded-xl border shadow-lg" />
         <!--  <p>Additional text related to the second additional image.</p> -->
       </div>
     `,
   },
   {
     id: 2,
-    title: "Igraliste pod maskama",
-    image: maskeNaslovna,
+    slug: "igraliste-pod-maskama",
+    title: "Igralište pod maskama",
+    excerpt:
+      "Svake godine krajem oktobra naša igraonica se pretvara u čarobnu maskenbal žurkicu sa kreativnom radionicom.",
+    image: maskeNaslovna.src,
     content: `
      <div>
         <p>Svake godine, krajem oktobra, naša igraonica dobije jedinstven i pomalo čudan izgled.</p>
@@ -98,18 +104,18 @@ const blogData = [
       </div>
 
       <div class="my-4 lg:grid lg:grid-cols-3">
-       <img src="${maske1}" alt="Image 1" class="w-full h-auto rounded-xl border shadow-lg" />
-       <img src="${maske2}" alt="Image 2" class="w-full h-auto rounded-xl border shadow-lg" />
-       <img src="${maske3}" alt="Image 3" class="w-full h-auto rounded-xl border shadow-lg" />
-       <img src="${maske4}" alt="Image 4" class="w-full h-auto rounded-xl border shadow-lg" />
-       <img src="${maske5}" alt="Image 5" class="w-full h-auto rounded-xl border shadow-lg" />
-       <img src="${maske6}" alt="Image 6" class="w-full h-auto rounded-xl border shadow-lg" />
-       <img src="${maske7}" alt="Image 7" class="w-full h-auto rounded-xl border shadow-lg" />
-       <img src="${maske8}" alt="Image 8" class="w-full h-auto rounded-xl border shadow-lg" />
-       <img src="${maske9}" alt="Image 9" class="w-full h-auto rounded-xl border shadow-lg" />
-     <img src="${maske10}" alt="Image 10" class="w-full h-auto rounded-xl border shadow-lg" />
-     <img src="${maske11}" alt="Image 11" class="w-full h-auto rounded-xl border shadow-lg" />
-     <img src="${maske12}" alt="Image 12" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske1.src}" alt="Image 1" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske2.src}" alt="Image 2" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske3.src}" alt="Image 3" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske4.src}" alt="Image 4" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske5.src}" alt="Image 5" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske6.src}" alt="Image 6" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske7.src}" alt="Image 7" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske8.src}" alt="Image 8" class="w-full h-auto rounded-xl border shadow-lg" />
+       <img src="${maske9.src}" alt="Image 9" class="w-full h-auto rounded-xl border shadow-lg" />
+     <img src="${maske10.src}" alt="Image 10" class="w-full h-auto rounded-xl border shadow-lg" />
+     <img src="${maske11.src}" alt="Image 11" class="w-full h-auto rounded-xl border shadow-lg" />
+     <img src="${maske12.src}" alt="Image 12" class="w-full h-auto rounded-xl border shadow-lg" />
 
       </div>
 
@@ -117,8 +123,11 @@ const blogData = [
   },
   {
     id: 3,
+    slug: "negujmo-decju-radoznalost",
     title: "Negujmo dečju radoznalost",
-    image: radoznalost1,
+    excerpt:
+      "Radoznalost je osnovni motiv za učenje kod dece — otkrijte kako je najlakše podstaći kroz igru.",
+    image: radoznalost1.src,
     content: `
       <div>
         <p>Ko, kako, zašto, gde i kada pitanja su koja mališani najintenzivnije postavljaju u predškolskom uzrastu.</p>
@@ -140,17 +149,17 @@ const blogData = [
       </div>
 
  <div class="mt-4">
-        <img src="${radoznalost2}" alt="Prisan i topao odnos dece i roditelja" class="w-full h-auto rounded-xl shadow-xl" />
+        <img src="${radoznalost2.src}" alt="Prisan i topao odnos dece i roditelja" class="w-full h-auto rounded-xl shadow-xl" />
         <!--  <p>Additional text related to the first additional image.</p> -->
       </div>
       
       <div class="my-4">
-        <img src="${radoznalost3}" alt="Additional image for blog post" class="w-full h-auto rounded-xl shadow-xl   " />
+        <img src="${radoznalost3.src}" alt="Additional image for blog post" class="w-full h-auto rounded-xl shadow-xl   " />
         <!--  <p>Additional text related to the second additional image.</p> -->
       </div>
 
       <div class="my-4">
-        <img src="${radoznalost4}" alt="Additional image for blog post" class="w-full h-auto rounded-xl  shadow-xl  " />
+        <img src="${radoznalost4.src}" alt="Additional image for blog post" class="w-full h-auto rounded-xl  shadow-xl  " />
         <!--  <p>Additional text related to the second additional image.</p> -->
       </div>
 
@@ -159,8 +168,11 @@ const blogData = [
 
   {
     id: 4,
+    slug: "podstaknimo-samostalnost-kod-malisana",
     title: "Podstaknimo samostalnost kod naših mališana",
-    image: samostalnost1,
+    excerpt:
+      "Dozvolite mališanima da sami istraže šta sve mogu u bezbednom okruženju uz podršku naših animatorki.",
+    image: samostalnost1.src,
     content: `
       <div class="my-4">
         <p>U odrastanju svakog deteta uloga roditelja je odlučujuća za stvaranje navika, socijalizaciju i lepo ponašanje.</p>
@@ -180,12 +192,12 @@ const blogData = [
 
 
       <div class="my-4">
-        <img src="${samostalnost2}" alt="Additional image for blog post" class="w-full h-auto rounded-lg shadow-lg   " />
+        <img src="${samostalnost2.src}" alt="Additional image for blog post" class="w-full h-auto rounded-lg shadow-lg   " />
         <!--  <p>Additional text related to the second additional image.</p> -->
       </div>
 
       <div class="my-4">
-        <img src="${samostalnost3}" alt="Additional image for blog post" class="w-full h-auto rounded-lg  shadow-lg  " />
+        <img src="${samostalnost3.src}" alt="Additional image for blog post" class="w-full h-auto rounded-lg  shadow-lg  " />
         <!--  <p>Additional text related to the second additional image.</p> -->
       </div>
     `,
@@ -193,8 +205,11 @@ const blogData = [
 
   {
     id: 5,
+    slug: "mala-pijaca-puna-vitamina",
     title: "Mala pijaca puna vitamina",
-    image: pijaca1,
+    excerpt:
+      "Kako kroz igru na našoj maloj pijaci podstaći decu da zavole zdravu ishranu, voće i povrće.",
+    image: pijaca1.src,
     content: `
       <div>
         <p>Za pravilan rast i razvoj mališana od presudnog značaja je zdrava ishrana, bogata vitaminima.</p>
@@ -218,12 +233,12 @@ const blogData = [
       </div>
 
        <div class="my-4">
-        <img src="${pijaca2}" alt="Additional image for blog post" class="w-full h-auto rounded-lg shadow-lg   " />
+        <img src="${pijaca2.src}" alt="Additional image for blog post" class="w-full h-auto rounded-lg shadow-lg   " />
         <!--  <p>Additional text related to the second additional image.</p> -->
       </div>
 
       <div class="my-4">
-        <img src="${pijaca3}" alt="Additional image for blog post" class="w-full h-auto rounded-lg  shadow-lg  " />
+        <img src="${pijaca3.src}" alt="Additional image for blog post" class="w-full h-auto rounded-lg  shadow-lg  " />
         <!--  <p>Additional text related to the second additional image.</p> -->
       </div>
     `,
@@ -231,8 +246,11 @@ const blogData = [
 
   {
     id: 6,
+    slug: "lego-kocke-i-njihova-moc",
     title: "Lego kocke i njihova moć",
-    image: lego1,
+    excerpt:
+      "Zašto su Lego kocke sjajne za razvoj motorike, logike i mašte — upoznajte naš Lego kutak.",
+    image: lego1.src,
     content: `
       <div>
         <p>Kockice su sastavni deo odrastanja svih nas. Lego kocke su, bez sumnje, najpoznatije kocke na svetu.</p>
@@ -246,7 +264,7 @@ const blogData = [
       </div>
       
         <div class="my-4">
-        <img src="${lego2}" alt="Additional image for blog post" class="w-full h-auto rounded-lg shadow-lg   " />
+        <img src="${lego2.src}" alt="Additional image for blog post" class="w-full h-auto rounded-lg shadow-lg   " />
         <!--  <p>Additional text related to the second additional image.</p> -->
       </div>
 

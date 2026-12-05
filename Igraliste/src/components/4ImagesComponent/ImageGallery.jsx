@@ -1,49 +1,94 @@
 import PropTypes from "prop-types";
-import { useNavigate } from "react-router-dom";
+import Link from "next/link";
 
-function ImageGallery({ title, images, className }) {
-  const navigate = useNavigate();
+const accentBars = [
+  "border-t-berry-500",
+  "border-t-tealbrand-500",
+  "border-t-limebrand-500",
+  "border-t-sunny-500",
+];
 
-  const handleImageClick = (link) => {
-    if (link) {
-      navigate(link);
-    }
-  };
-
+function ImageGallery({
+  eyebrow = "",
+  title = "",
+  subtitle = "",
+  images,
+  className = "bg-white",
+}) {
   return (
-    <article className={`text-center text-3xl bg-gray-20 ${className}`}>
-      <h2 className="font-italic text-lg md:text-xl pt-5 pb-10 xl:py-5">
-        {title}
-      </h2>
-
-      <div className="flex flex-col md:grid grid-cols-2 md:mx-10 lg:flex lg:flex-row xl:flex xl:flex-row xl:justify-center lg:px-10 pb-5 gap-y-5 xl:w-[90%] xl:mx-auto gap-x-12">
-        {images.map((image, index) => (
-          <div
-            key={index}
-            className="relative group w-1/ mx-20 md:mx-10 lg:mx-0 xl:w-1/4 xl:mx-auto lg"
-          >
-            <img
-              src={image.src}
-              alt={image.alt}
-              className="w-full h-full object-cover transition-transform duration-300 ease-in-out"
-              onClick={() => handleImageClick(image.link)}
-              style={{ cursor: "pointer" }} // Optional: change cursor to pointer
-            />
-            <div className="overlay group-hover:opacity-100">
-              <span className="overlay-text">{image.caption}</span>
-            </div>
+    <section className={`py-14 sm:py-20 ${className}`}>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {(eyebrow || title || subtitle) && (
+          <div className="text-center max-w-2xl mx-auto mb-12 space-y-2.5">
+            {eyebrow && (
+              <p className="text-berry-500 text-xs font-extrabold uppercase tracking-[0.22em]">
+                {eyebrow}
+              </p>
+            )}
+            {title && (
+              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
+                {title}
+              </h2>
+            )}
+            {subtitle && (
+              <p className="text-ink-muted text-base">{subtitle}</p>
+            )}
           </div>
-        ))}
+        )}
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {images.map((image, index) => {
+            const imgSrc =
+              typeof image.src === "string" ? image.src : image.src?.src;
+            const topAccent = accentBars[index % accentBars.length];
+
+            const cardContent = (
+              <div
+                className={`group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-md border border-gray-100 border-t-4 ${topAccent} transition-all duration-300 hover:-translate-y-1 h-full flex flex-col`}
+              >
+                <div className="aspect-[4/3] w-full overflow-hidden bg-gray-50">
+                  <img
+                    src={imgSrc}
+                    alt={image.alt}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="p-5 flex items-center justify-between gap-2 bg-white">
+                  <span className="font-display font-extrabold text-ink text-base group-hover:text-berry-500 transition-colors">
+                    {image.caption}
+                  </span>
+                  {image.link && (
+                    <span className="text-berry-500 text-sm font-extrabold shrink-0">
+                      →
+                    </span>
+                  )}
+                </div>
+              </div>
+            );
+
+            return image.link ? (
+              <Link key={index} href={image.link} className="block h-full">
+                {cardContent}
+              </Link>
+            ) : (
+              <div key={index} className="h-full">
+                {cardContent}
+              </div>
+            );
+          })}
+        </div>
       </div>
-    </article>
+    </section>
   );
 }
 
 ImageGallery.propTypes = {
-  title: PropTypes.string.isRequired,
+  eyebrow: PropTypes.string,
+  title: PropTypes.string,
+  subtitle: PropTypes.string,
   images: PropTypes.arrayOf(
     PropTypes.shape({
-      src: PropTypes.string.isRequired,
+      src: PropTypes.oneOfType([PropTypes.string, PropTypes.object]).isRequired,
       alt: PropTypes.string.isRequired,
       caption: PropTypes.string.isRequired,
       link: PropTypes.string,

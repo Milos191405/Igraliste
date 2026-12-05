@@ -1,260 +1,172 @@
-import { Link, NavLink } from "react-router-dom";
-import { useState } from "react";
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState, useEffect } from "react";
 import Logo from "../../assets/Logo.jpeg";
-import { FaBars, FaTimes } from "react-icons/fa";
+import {
+  FaBars,
+  FaTimes,
+  FaPhoneAlt,
+  FaViber,
+  FaInstagram,
+} from "react-icons/fa";
+
+const navLinks = [
+  { to: "/", label: "Početna" },
+  { to: "/rodjendaonica", label: "Rođendaonica" },
+  { to: "/radionice", label: "Radionice" },
+  { to: "/cenovnik", label: "Cenovnik" },
+  { to: "/galerija", label: "Galerija" },
+  { to: "/blog", label: "Blog" },
+  { to: "/kontakt", label: "Kontakt" },
+];
 
 function Navbar() {
   const [nav, setNav] = useState(false);
-  const handleClick = () => setNav(!nav);
-  const closeMenu = () => setNav(false);
+  const pathname = usePathname();
 
-  const navLinks = [
-    { to: "/", label: "Igraonica" },
-    { to: "/rodjendaonica", label: "Rodjendaonica" },
-    { to: "/radionice", label: "Radionice" },
-    { to: "/blog", label: "Blog" },
-    { to: "/cenovnik", label: "Cenovnik" },
-    { to: "/galerija", label: "Galerija" },
-    { to: "/kontakt", label: "Kontakt" },
-    {to: "/nasi-specijalni-dogadjaji", label: "Nasi"}
-  ];
+  useEffect(() => {
+    setNav(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    document.body.style.overflow = nav ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [nav]);
 
   return (
-    <nav
-      className={`fixed top-0 w-full  ${
-        nav ? "h-screen" : "h-[80px] lg:h-[100px]"
-      } flex justify-between items-center px-4 md:px-6 bg-[#fffdfdb3] text-gray-700 z-50 transition-all duration-300 ease-in-out`}
-    >
-      <div className="flex justify-between items-center w-full  ">
-        {/* Logo */}
-        <Link to="/" className="flex items-center">
+    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-[0_2px_12px_rgba(30,43,55,0.04)]">
+      <nav
+        aria-label="Glavna navigacija"
+        className="w-full px-4 sm:px-8 lg:px-12 xl:px-16 h-20 sm:h-24 flex items-center justify-between gap-6"
+      >
+        {/* Wide, crisp Logo */}
+        <Link href="/" className="flex items-center shrink-0 py-1">
           <img
-            src={Logo}
-            alt="Logo"
-            className="w-[200px] xl:w-[250px] z-50 absolute top-0 left-4"
+            src={Logo.src}
+            alt="Igralište — Igramo se, rastemo i učimo zajedno"
+            className="h-14 sm:h-[76px] w-auto object-contain"
           />
         </Link>
-        {/* Hamburger Icon */}
-        <button
-          onClick={handleClick}
-          className="lg:hidden z-50 cursor-pointer absolute top-6 right-4 "
-          aria-controls="mobile-menu"
-          aria-expanded={nav ? "true" : "false"}
-          aria-label="Toggle navigation menu"
-        >
-          {!nav ? <FaBars /> : <FaTimes />}
-        </button>
-      </div>
 
-      {/* Desktop Menu */}
-      <ul className="hidden lg:flex gap-2 text-sm lg:text-lg xl:text-lg 2xl:text-xl lg:gap-3 ">
-        {navLinks.map(({ to, label }) => (
-          <li key={to}>
-            <NavLink
-              to={to}
-              className={({ isActive }) =>
-                isActive ? "text-red-500" : "hover:text-red-500"
-              }
-            >
-              {label}
-            </NavLink>
-          </li>
-        ))}
-      </ul>
+        {/* Centered Desktop Menu */}
+        <ul className="hidden lg:flex items-center gap-6 xl:gap-9 2xl:gap-11">
+          {navLinks.map(({ to, label }) => {
+            const isActive =
+              to === "/" ? pathname === "/" : pathname?.startsWith(to);
+            return (
+              <li key={to}>
+                <Link
+                  href={to}
+                  className={`relative py-2 text-[15px] font-bold transition-colors ${
+                    isActive
+                      ? "text-berry-500 after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[3px] after:bg-berry-500 after:rounded-full"
+                      : "text-ink hover:text-tealbrand-600"
+                  }`}
+                >
+                  {label}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
 
-      {/* Mobile Menu */}
-      <ul
-        id="mobile-menu"
-        className={`${
-          nav ? "flex" : "hidden"
-        } absolute top-0 left-0 w-full h-screen bg-[#fffdfd] text-gray-700 flex-col justify-center z-40`}
-      >
-        {navLinks.map(({ to, label }) => (
-          <li
-            key={to}
-            onClick={closeMenu}
-            className="text-xl text-left py-2 hover:text-gray-700 mb-2 w-screen px-6 border-b border-gray-300"
+        {/* Right Actions */}
+        <div className="hidden lg:flex items-center gap-2.5 shrink-0">
+          <a
+            href="https://www.instagram.com/igraliste/?hl=sr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            className="w-10 h-10 rounded-full bg-berry-50 text-berry-500 hover:bg-berry-500 hover:text-white flex items-center justify-center transition-colors"
           >
-            <Link to={to}>{label}</Link>
-          </li>
-        ))}
-      </ul>
-    </nav>
+            <FaInstagram className="text-lg" />
+          </a>
+          <a
+            href="viber://chat?number=%2B381695547039"
+            aria-label="Viber"
+            className="w-10 h-10 rounded-full bg-tealbrand-50 text-tealbrand-600 hover:bg-tealbrand-500 hover:text-white flex items-center justify-center transition-colors"
+          >
+            <FaViber className="text-lg" />
+          </a>
+          <a
+            href="tel:+381695547039"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-berry-500 hover:bg-berry-600 text-white text-sm font-bold shadow-sm transition-colors"
+          >
+            <FaPhoneAlt className="text-xs" />
+            <span>069/5547-039</span>
+          </a>
+        </div>
+
+        {/* Mobile Hamburger */}
+        <button
+          type="button"
+          onClick={() => setNav(!nav)}
+          className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-gray-200 text-ink hover:bg-tealbrand-50 transition-colors"
+          aria-controls="mobile-menu"
+          aria-expanded={nav}
+          aria-label="Otvori ili zatvori meni"
+        >
+          {nav ? <FaTimes className="text-xl" /> : <FaBars className="text-xl" />}
+        </button>
+      </nav>
+
+      {/* Mobile Drawer */}
+      {nav && (
+        <div
+          id="mobile-menu"
+          className="lg:hidden fixed inset-x-0 top-20 sm:top-24 bottom-0 bg-white z-50 overflow-y-auto px-6 py-6 flex flex-col justify-between border-t border-gray-100"
+        >
+          <ul className="space-y-1">
+            {navLinks.map(({ to, label }) => {
+              const isActive =
+                to === "/" ? pathname === "/" : pathname?.startsWith(to);
+              return (
+                <li key={to}>
+                  <Link
+                    href={to}
+                    onClick={() => setNav(false)}
+                    className={`block w-full px-4 py-3.5 rounded-2xl text-lg font-display font-extrabold transition-colors ${
+                      isActive
+                        ? "bg-berry-50 text-berry-500"
+                        : "text-ink hover:bg-tealbrand-50"
+                    }`}
+                  >
+                    {label}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+
+          <div className="pt-6 mt-6 border-t border-gray-100 space-y-3 pb-20">
+            <p className="text-xs font-bold uppercase tracking-widest text-tealbrand-600 px-1">
+              Svakog dana 09 – 21h
+            </p>
+            <div className="grid grid-cols-2 gap-3">
+              <a
+                href="tel:+381695547039"
+                className="flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-berry-500 text-white font-bold text-sm"
+              >
+                <FaPhoneAlt className="text-xs" />
+                <span>Pozovite</span>
+              </a>
+              <a
+                href="viber://chat?number=%2B381695547039"
+                className="flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-tealbrand-500 text-white font-bold text-sm"
+              >
+                <FaViber className="text-base" />
+                <span>Viber</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
+    </header>
   );
 }
 
 export default Navbar;
-
-// import { Link, NavLink } from "react-router-dom";
-// import { useState } from "react";
-// import Logo from "../assets/Logo.jpeg";
-// import { FaBars, FaTimes } from "react-icons/fa";
-
-// function Navbar() {
-//   const [nav, setNav] = useState(false);
-//   const handleClick = () => setNav(!nav);
-//   const closeMenu = () => setNav(false);
-
-//   return (
-//     <nav className="fixed top h-[80px] xl:h-[100px] w-full flex justify-between items-center px-4 md:px-6 bg-[#fffdfd] text-gray-700 overflow-hidden ">
-//       <div className="">
-//         <img
-//           src={Logo}
-//           alt="Logo"
-//           className="w-[200px] xl:w-[250px]"
-//         />
-//       </div>
-
-//       {/* Desktop Menu */}
-//       <ul className="hidden lg:flex gap-2  text-sm lg:text-sm xl:text-lg lg:gap-3">
-//         <li>
-//           <NavLink
-//             to="/"
-//             className={({ isActive }) =>
-//               isActive ? "text-red-500" : "hover:text-red-500"
-//             }
-//           >
-//             Igraonica
-//           </NavLink>
-//         </li>
-
-//         <li>
-//           <NavLink
-//             to="/rodjendaonica"
-//             className={({ isActive }) =>
-//               isActive ? "text-red-500" : "hover:text-red-500"
-//             }
-//           >
-//             Rodjendaonica
-//           </NavLink>
-//         </li>
-
-//         <li>
-//           <NavLink
-//             to="/radionice"
-//             className={({ isActive }) =>
-//               isActive ? "text-red-500" : "hover:text-red-500"
-//             }
-//           >
-//             Radionice
-//           </NavLink>
-//         </li>
-
-//         <li>
-//           <NavLink
-//             to="/blog"
-//             className={({ isActive }) =>
-//               isActive ? "text-red-500" : "hover:text-red-500"
-//             }
-//           >
-//             Blog
-//           </NavLink>
-//         </li>
-
-//         <li>
-//           <NavLink
-//             to="/cenovnik"
-//             className={({ isActive }) =>
-//               isActive ? "text-red-500" : "hover:text-red-500"
-//             }
-//           >
-//             Cenovnik
-//           </NavLink>
-//         </li>
-
-//         <li>
-//           <NavLink
-//             to="/galerija"
-//             className={({ isActive }) =>
-//               isActive ? "text-red-500" : "hover:text-red-500"
-//             }
-//           >
-//             Galerija
-//           </NavLink>
-//         </li>
-
-//         <li>
-//           <NavLink
-//             to="/kontakt"
-//             className={({ isActive }) =>
-//               isActive ? "text-red-500" : "hover:text-red-500"
-//             }
-//           >
-//             Kontakt
-//           </NavLink>
-//         </li>
-//       </ul>
-
-//       {/* Hamburger Icon */}
-//       <div
-//         onClick={handleClick}
-//         className="lg:hidden z-10 cursor-pointer"
-//         aria-controls="mobile-menu"
-//         aria-expanded={nav ? "true" : "false"}
-//       >
-//         {!nav ? <FaBars /> : <FaTimes />}
-//       </div>
-
-//       {/* Mobile Menu */}
-//       <ul
-//         id="mobile-menu"
-//         className={
-//           !nav
-//             ? "hidden"
-//             : "absolute top-0 left-0 w-screen h-screen bg-[#fffdfd] text-gray-700  flex flex-col justify-center items-center "
-//         }
-//       >
-//         <li
-//           onClick={closeMenu}
-//           className="text-2xl py-2 w-3/4 text-center  hover:text-gray-700 mb-2 "
-//         >
-//           <Link to="/">Igraonica</Link>
-//         </li>
-
-//         <li
-//           onClick={closeMenu}
-//           className="text-2xl py-2 w-3/4 text-center  hover:text-gray-700 mb-2"
-//         >
-//           <Link to="/rodjendaonica">Rodjendaonica</Link>
-//         </li>
-
-//         <li
-//           onClick={closeMenu}
-//           className="text-2xl py-2 w-3/4 text-center  hover:text-gray-700 mb-2"
-//         >
-//           <Link to="/radionice">Radionice</Link>
-//         </li>
-
-//         <li
-//           onClick={closeMenu}
-//           className="text-2xl py-2 w-3/4 text-center  hover:text-gray-700 mb-2"
-//         >
-//           <Link to="/blog">Blog</Link>
-//         </li>
-
-//         <li
-//           onClick={closeMenu}
-//           className="text-2xl py-2 w-3/4 text-center  hover:text-gray-700 mb-2"
-//         >
-//           <Link to="/cenovnik">Cenovnik</Link>
-//         </li>
-
-//         <li
-//           onClick={closeMenu}
-//           className="text-2xl py-2 w-3/4 text-center  hover:text-gray-700 mb-2"
-//         >
-//           <Link to="/galerija">Galerija</Link>
-//         </li>
-
-//         <li
-//           onClick={closeMenu}
-//           className="text-2xl py-2 w-3/4 text-center  hover:text-gray-700 mb-2"
-//         >
-//           <Link to="/kontakt">Kontakt</Link>
-//         </li>
-//       </ul>
-//     </nav>
-//   );
-// }
-
-// export default Navbar;
