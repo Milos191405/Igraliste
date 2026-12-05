@@ -31,11 +31,11 @@ function Hero({
         src={imageSrc}
         alt={imageAlt}
         fetchPriority="high"
-        className="absolute inset-0 w-full h-full object-cover object-center"
+        className="absolute inset-0 w-full h-full object-cover object-[center_42%]"
       />
 
       {/* Soft Left-Side Gradient Scrim */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/75 via-[#1E2B37]/35 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/82 via-[#1E2B37]/48 to-transparent" />
 
       {/* Bottom-Left Aligned Hero Copy */}
       {title && (
@@ -47,7 +47,7 @@ function Hero({
                 <span>{eyebrow}</span>
               </div>
             )}
-            <h1 className="font-display text-3xl font-extrabold leading-tight sm:text-5xl lg:text-6xl drop-shadow-sm">
+            <h1 className="font-display text-3xl font-extrabold sm:text-4xl lg:text-5xl drop-shadow-sm">
               {title}
             </h1>
             {subtitle && (
