@@ -15,11 +15,11 @@ function Footer({ topWaveBg = "#F4FAE8" }) {
   return (
     <div className="w-full">
       <WaveTop fill="#1E2B37" bg={topWaveBg} />
-      <footer className="bg-ink text-white pt-10 pb-28 md:pb-12">
+      <footer className="bg-ink text-white pt-10 pb-28 md:pb-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Top 2-column Contact + Map */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-12 border-b border-white/10">
-            {/* Left: Contact details */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-10 border-b border-white/10">
+            {/* Left: Contact details + Social icons */}
             <div className="lg:col-span-6 space-y-6">
               <div className="space-y-2">
                 <p className="text-tealbrand-500 text-xs font-extrabold uppercase tracking-[0.22em]">
@@ -100,6 +100,35 @@ function Footer({ topWaveBg = "#F4FAE8" }) {
                   </div>
                 </li>
               </ul>
+
+              {/* Compact Social Icons right under contact info */}
+              <div className="flex items-center gap-3 pt-1">
+                <a
+                  href="https://www.facebook.com/igralistens/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook"
+                  className="w-10 h-10 rounded-full bg-white/10 hover:bg-tealbrand-500 text-white flex items-center justify-center transition-colors"
+                >
+                  <FaFacebook className="text-base" />
+                </a>
+                <a
+                  href="https://www.instagram.com/igraliste/?hl=sr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  className="w-10 h-10 rounded-full bg-white/10 hover:bg-berry-500 text-white flex items-center justify-center transition-colors"
+                >
+                  <FaInstagram className="text-base" />
+                </a>
+                <a
+                  href="viber://chat?number=%2B381695547039"
+                  aria-label="Viber"
+                  className="w-10 h-10 rounded-full bg-white/10 hover:bg-limebrand-500 text-white flex items-center justify-center transition-colors"
+                >
+                  <FaViber className="text-base" />
+                </a>
+              </div>
             </div>
 
             {/* Right: Rounded Map Card */}
@@ -131,42 +160,9 @@ function Footer({ topWaveBg = "#F4FAE8" }) {
             </div>
           </div>
 
-          {/* Centered Social Row + Quick Links */}
-          <div className="py-8 flex flex-col items-center text-center gap-5 border-b border-white/10">
-            <p className="font-display text-lg font-extrabold text-white">
-              Povežimo se!
-            </p>
-            <div className="flex items-center gap-3">
-              <a
-                href="https://www.facebook.com/igralistens/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Facebook"
-                className="w-11 h-11 rounded-full bg-white/10 hover:bg-tealbrand-500 text-white flex items-center justify-center transition-colors"
-              >
-                <FaFacebook className="text-lg" />
-              </a>
-              <a
-                href="https://www.instagram.com/igraliste/?hl=sr"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="w-11 h-11 rounded-full bg-white/10 hover:bg-berry-500 text-white flex items-center justify-center transition-colors"
-              >
-                <FaInstagram className="text-lg" />
-              </a>
-              <a
-                href="viber://chat?number=%2B381695547039"
-                aria-label="Viber"
-                className="w-11 h-11 rounded-full bg-white/10 hover:bg-limebrand-500 text-white flex items-center justify-center transition-colors"
-              >
-                <FaViber className="text-lg" />
-              </a>
-            </div>
-          </div>
-
-          {/* Bottom Legal / Author Notice */}
-          <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/55 text-center sm:text-left">
+          {/* Bottom Centered Copyright + Author Stacked */}
+          <div className="pt-6 flex flex-col items-center justify-center gap-1.5 text-xs text-white/55 text-center">
+            <p>© {year} Igralište Novi Sad. Sva prava zadržana.</p>
             <p>
               Izrada sajta:{" "}
               <a
@@ -178,7 +174,6 @@ function Footer({ topWaveBg = "#F4FAE8" }) {
                 Miloš Mirković
               </a>
             </p>
-            <p>© {year} Igralište Novi Sad. Sva prava zadržana.</p>
           </div>
         </div>
       </footer>
