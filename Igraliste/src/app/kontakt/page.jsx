@@ -23,9 +23,6 @@ export default function KontaktPage() {
       {/* Header Band (Fresh Aqua Teal) */}
       <section className="bg-tealbrand-50 pt-14 pb-12 sm:pt-20 sm:pb-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
-          <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
-            KONTAKT I LOKACIJA
-          </p>
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink">
             Tu smo za sva vaša pitanja
           </h1>
