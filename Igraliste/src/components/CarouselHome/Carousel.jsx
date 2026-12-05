@@ -23,7 +23,7 @@ function Hero({
       className={`relative isolate flex w-full items-end overflow-hidden ${
         compact
           ? "min-h-[380px] pb-20 pt-20 sm:min-h-[460px] lg:min-h-[500px]"
-          : "min-h-[540px] pb-24 pt-24 sm:min-h-[640px] sm:pb-28 sm:pt-28 lg:min-h-[720px]"
+          : "min-h-[540px] pb-24 pt-24 sm:min-h-[660px] sm:pb-28 sm:pt-28 lg:min-h-[760px]"
       }`}
     >
       {/* Full-bleed Static Hero Photo */}
@@ -31,11 +31,11 @@ function Hero({
         src={imageSrc}
         alt={imageAlt}
         fetchPriority="high"
-        className="absolute inset-0 w-full h-full object-cover object-center"
+        className="absolute inset-0 w-full h-full object-cover object-[center_45%]"
       />
 
-      {/* Soft Left-Side Gradient Scrim */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/75 via-[#1E2B37]/35 to-transparent" />
+      {/* Lighter Left-Side Gradient Scrim */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/60 via-[#1E2B37]/25 to-transparent" />
 
       {/* Bottom-Left Aligned Hero Copy */}
       {title && (
