@@ -9,7 +9,7 @@ import radionice1 from "../../assets/Radionice/radionice1.webp";
 import radionice2 from "../../assets/Radionice/radionice2.webp";
 import radionice3 from "../../assets/Radionice/radionice3.webp";
 import radionice4 from "../../assets/Radionice/radionice4.webp";
-import { FaFacebook } from "react-icons/fa";
+import { FaFacebook, FaInstagram } from "react-icons/fa";
 
 export const metadata = {
   title: "Kreativne radionice",
@@ -60,30 +60,41 @@ export default function RadionicePage() {
         secondaryHref="tel:+381695547039"
       />
 
-      {/* Facebook Schedule Note */}
+      {/* Instagram & Facebook Schedule Note */}
       <section className="py-12 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <div className="space-y-1.5">
-            <p className="text-limebrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
+            <p className="text-limebrand-600 text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em]">
               TERMINI I TEME · 1.200 RSD
             </p>
-            <h2 className="font-display text-2xl font-extrabold text-ink">
+            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
               Pratite najave narednih radionica
             </h2>
-            <p className="text-ink-muted text-sm sm:text-base max-w-xl">
-              Na našoj Facebook stranici redovno objavljujemo termine narednih
-              radionica i fotografije sa održanih druženja.
+            <p className="text-ink-muted text-base max-w-xl">
+              Na našem Instagram profilu i Facebook stranici redovno objavljujemo
+              termine narednih radionica i fotografije sa održanih druženja.
             </p>
           </div>
-          <a
-            href="https://www.facebook.com/igralistens/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="shrink-0 inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm transition-colors shadow-sm"
-          >
-            <FaFacebook className="text-base" />
-            <span>Facebook stranica</span>
-          </a>
+          <div className="flex flex-wrap justify-center gap-3 shrink-0">
+            <a
+              href="https://www.instagram.com/igraliste/?hl=sr"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-sm transition-colors shadow-sm"
+            >
+              <FaInstagram className="text-base" />
+              <span>Instagram</span>
+            </a>
+            <a
+              href="https://www.facebook.com/igralistens/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm transition-colors shadow-sm"
+            >
+              <FaFacebook className="text-base" />
+              <span>Facebook</span>
+            </a>
+          </div>
         </div>
       </section>
 
