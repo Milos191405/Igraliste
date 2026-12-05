@@ -265,8 +265,10 @@ export default function CenovnikPage() {
       <PreFooterCta
         topWaveBg="#FFFBEB"
         eyebrow="PROVERITE SLOBODAN TERMIN"
-        heading="Termini se dogovaraju direktno sa nama"
-        subtitle="Pozovite nas na 069/5547-039 ili 021/547-039 da zajedno odaberemo idealan datum."
+        heading="Planirate rođendan? Pozovite nas!"
+        subtitle="Rado ćemo proveriti slobodne termine i pomoći vam oko svih detalja proslave."
+        secondaryLabel="Pišite na Viber"
+        secondaryHref="viber://chat?number=%2B381695547039"
       />
     </Layout>
   );
