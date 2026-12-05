@@ -24,28 +24,24 @@ const highlights = [
     title: "Kafić u istom nivou",
     desc: "Deca vas uvek vide i mogu slobodno da priđu, dok se vi opuštate u prijatnoj atmosferi.",
     iconBg: "bg-tealbrand-50 text-tealbrand-600 border-tealbrand-200",
-    cardBorder: "hover:border-tealbrand-200",
   },
   {
     icon: FaBaby,
     title: "Kutak za najmlađe",
     desc: "3D lavirint, bazenčić sa lopticama, ljuljaška, igre uloga i prostor za presvlačenje.",
     iconBg: "bg-limebrand-50 text-limebrand-600 border-limebrand-200",
-    cardBorder: "hover:border-limebrand-200",
   },
   {
     icon: FaBirthdayCake,
     title: "Rođendani zatvorenog tipa",
     desc: "Ceo prostor igraonice i kafića rezervisan samo za slavljenika i vaše goste.",
     iconBg: "bg-berry-50 text-berry-500 border-berry-200",
-    cardBorder: "hover:border-berry-200",
   },
   {
     icon: FaPalette,
     title: "Kreativne radionice",
     desc: "Maštoviti tematski programi koje sa pažnjom priprema naše stručno osoblje.",
     iconBg: "bg-sunny-50 text-sunny-500 border-sunny-100",
-    cardBorder: "hover:border-sunny-100",
   },
 ];
 
@@ -96,50 +92,50 @@ export default function HomePage() {
         secondaryHref="tel:+381695547039"
       />
 
-      {/* Colorful Logo-Matched Highlights Band */}
-      <section className="py-16 sm:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-12 space-y-2.5">
-            <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
-              DOBRO DOŠLI U IGRALIŠTE
+      {/* Highlights Band (Kofer scale: large 108px/144px circular badges & generous typography) */}
+      <section className="py-16 sm:py-24 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-3">
+            <p className="text-tealbrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
+              Dobro došli u Igralište
             </p>
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-ink">
               Sve za bezbrižnu igru i proslavu rođendana
             </h2>
-            <p className="text-ink-muted text-base">
+            <p className="text-ink-muted text-base sm:text-lg leading-7">
               Otvoreni smo svakog dana od 09 do 21h na adresi Kosančić Ivana 6.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <ul className="grid grid-cols-2 lg:grid-cols-4 gap-x-5 gap-y-10 sm:gap-x-8">
             {highlights.map((item) => {
               const Icon = item.icon;
               return (
-                <div
+                <li
                   key={item.title}
-                  className={`bg-white rounded-3xl p-6 border-2 border-gray-100 ${item.cardBorder} shadow-sm hover:shadow-md transition-all text-center flex flex-col items-center space-y-3.5`}
+                  className="group flex flex-col items-center text-center"
                 >
-                  <span
-                    className={`w-16 h-16 rounded-2xl border-2 flex items-center justify-center text-2xl ${item.iconBg}`}
+                  <div
+                    className={`flex size-[108px] sm:size-[144px] items-center justify-center rounded-full border-2 shadow-sm transition-transform duration-300 group-hover:scale-105 ${item.iconBg}`}
                   >
-                    <Icon />
-                  </span>
-                  <h3 className="font-display font-extrabold text-ink text-lg">
+                    <Icon className="size-10 sm:size-12" />
+                  </div>
+                  <h3 className="mt-5 font-display font-extrabold text-ink text-base sm:text-lg leading-snug">
                     {item.title}
                   </h3>
-                  <p className="text-sm text-ink-muted leading-relaxed">
+                  <p className="mt-2 max-w-[240px] text-sm sm:text-[15px] text-ink-muted leading-6">
                     {item.desc}
                   </p>
-                </div>
+                </li>
               );
             })}
-          </div>
+          </ul>
         </div>
       </section>
 
       {/* About Story Band (Fresh Aqua Teal with waves) */}
       <TextComponent
-        eyebrow="UPOZNAJTE NAS"
+        eyebrow="Upoznajte nas"
         heading="Prostor u kom deca istražuju, a roditelji odmaraju"
         leftImage={Meda.src}
         rightImage={Panda.src}
@@ -149,7 +145,7 @@ export default function HomePage() {
 
       {/* Categories / Gallery Band (White, colorful top borders) */}
       <ImageGallery
-        eyebrow="ZAVIRITE U IGRALIŠTE"
+        eyebrow="Zavirite u Igralište"
         title="Zašto smo posebni"
         subtitle="Istražite naš prostor, proslave rođendana, kreativne radionice i maskenbale"
         images={images}
@@ -162,7 +158,7 @@ export default function HomePage() {
       {/* Blog Preview Band (White) */}
       <BlogPostHome title="Sa našeg bloga" />
 
-      {/* Pre-Footer CTA Band (Soft Apple Lime -> Dark Ink Footer wave) */}
+      {/* Pre-Footer CTA Band */}
       <PreFooterCta />
     </Layout>
   );

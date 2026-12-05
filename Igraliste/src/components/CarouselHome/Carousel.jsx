@@ -59,66 +59,64 @@ function Carousel({
 
   return (
     <section
-      className={`relative w-full overflow-hidden ${
+      className={`relative isolate flex w-full items-end overflow-hidden ${
         compact
-          ? "h-[360px] sm:h-[420px] md:h-[460px]"
-          : "h-[520px] sm:h-[580px] md:h-[630px]"
+          ? "min-h-[420px] pb-20 pt-20 sm:min-h-[500px] lg:min-h-[560px]"
+          : "min-h-[620px] pb-24 pt-24 sm:min-h-[750px] sm:pb-28 sm:pt-28 lg:min-h-[850px]"
       }`}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
-      {/* Background Photo */}
+      {/* Full-bleed Background Photo */}
       <div
         style={{ backgroundImage: `url(${slides[currentIndex].url})` }}
-        className="w-full h-full bg-center bg-cover transition-all duration-700"
+        className="absolute inset-0 w-full h-full bg-center bg-cover transition-all duration-700"
         role="img"
         aria-label={slides[currentIndex].alt}
       />
 
-      {/* Crisp Modern Scrim (keeps right side bright & airy!) */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/80 via-[#1E2B37]/45 to-transparent" />
+      {/* Soft Left-Side Gradient Scrim (Kofer-style readability while keeping photo bright) */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/75 via-[#1E2B37]/35 to-transparent" />
 
-      {/* Left-Aligned Hero Copy */}
+      {/* Bottom-Left Aligned Hero Copy */}
       {title && (
-        <div className="absolute inset-0 flex items-center pb-12">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 w-full">
-            <div className="max-w-xl text-white space-y-4">
-              {eyebrow && (
-                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 text-ink text-xs font-extrabold tracking-wide shadow-sm">
-                  <FaStar className="text-sunny-500" />
-                  <span>{eyebrow}</span>
-                </div>
-              )}
-              <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold leading-[1.12] drop-shadow-sm">
-                {title}
-              </h1>
-              {subtitle && (
-                <p className="text-sm sm:text-base md:text-[17px] text-white/95 leading-relaxed max-w-lg">
-                  {subtitle}
-                </p>
-              )}
-              {(ctaLabel || secondaryLabel) && (
-                <div className="flex flex-wrap items-center gap-3 pt-2">
-                  {ctaLabel && (
-                    <Link
-                      href={ctaHref}
-                      className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-sm sm:text-[15px] transition-colors shadow-lg"
-                    >
-                      {ctaLabel}
-                    </Link>
-                  )}
-                  {secondaryLabel && (
-                    <a
-                      href={secondaryHref}
-                      className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white hover:bg-tealbrand-50 text-ink font-bold text-sm sm:text-[15px] transition-colors shadow-lg"
-                    >
-                      <FaPhoneAlt className="text-xs text-tealbrand-600" />
-                      <span>{secondaryLabel}</span>
-                    </a>
-                  )}
-                </div>
-              )}
-            </div>
+        <div className="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <div className="max-w-2xl text-white">
+            {eyebrow && (
+              <div className="mb-4 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/95 text-ink text-xs sm:text-sm font-extrabold uppercase tracking-[0.14em] shadow-sm">
+                <FaStar className="text-sunny-500" />
+                <span>{eyebrow}</span>
+              </div>
+            )}
+            <h1 className="font-display text-3xl font-extrabold leading-tight sm:text-5xl lg:text-6xl drop-shadow-sm">
+              {title}
+            </h1>
+            {subtitle && (
+              <p className="mt-4 max-w-xl text-base leading-7 text-white/95 sm:mt-5 sm:text-xl sm:leading-8">
+                {subtitle}
+              </p>
+            )}
+            {(ctaLabel || secondaryLabel) && (
+              <div className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3.5">
+                {ctaLabel && (
+                  <Link
+                    href={ctaHref}
+                    className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-base sm:text-lg transition-colors shadow-lg"
+                  >
+                    {ctaLabel}
+                  </Link>
+                )}
+                {secondaryLabel && (
+                  <a
+                    href={secondaryHref}
+                    className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-white hover:bg-tealbrand-50 text-ink font-bold text-base sm:text-lg transition-colors shadow-lg"
+                  >
+                    <FaPhoneAlt className="text-sm text-tealbrand-600" />
+                    <span>{secondaryLabel}</span>
+                  </a>
+                )}
+              </div>
+            )}
           </div>
         </div>
       )}
@@ -128,18 +126,18 @@ function Carousel({
         type="button"
         onClick={prevSlide}
         aria-label="Prethodna slika"
-        className="hidden md:flex items-center justify-center absolute top-1/2 -translate-y-1/2 left-4 w-10 h-10 rounded-full bg-black/25 hover:bg-black/45 text-white transition-colors z-10"
+        className="hidden md:flex items-center justify-center absolute top-1/2 -translate-y-1/2 left-5 w-11 h-11 rounded-full bg-black/25 hover:bg-black/45 text-white transition-colors z-10"
       >
-        <BsChevronCompactLeft size={24} />
+        <BsChevronCompactLeft size={26} />
       </button>
 
       <button
         type="button"
         onClick={nextSlide}
         aria-label="Sledeća slika"
-        className="hidden md:flex items-center justify-center absolute top-1/2 -translate-y-1/2 right-4 w-10 h-10 rounded-full bg-black/25 hover:bg-black/45 text-white transition-colors z-10"
+        className="hidden md:flex items-center justify-center absolute top-1/2 -translate-y-1/2 right-5 w-11 h-11 rounded-full bg-black/25 hover:bg-black/45 text-white transition-colors z-10"
       >
-        <BsChevronCompactRight size={24} />
+        <BsChevronCompactRight size={26} />
       </button>
 
       {/* Bottom Organic Wave Cutout */}

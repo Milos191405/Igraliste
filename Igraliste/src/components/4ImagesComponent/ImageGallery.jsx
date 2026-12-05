@@ -19,19 +19,21 @@ function ImageGallery({
     <section className={`py-14 sm:py-20 ${className}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {(eyebrow || title || subtitle) && (
-          <div className="text-center max-w-2xl mx-auto mb-12 space-y-2.5">
+          <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
             {eyebrow && (
-              <p className="text-berry-500 text-xs font-extrabold uppercase tracking-[0.22em]">
+              <p className="text-berry-500 text-sm font-extrabold uppercase tracking-[0.18em]">
                 {eyebrow}
               </p>
             )}
             {title && (
-              <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
+              <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-ink">
                 {title}
               </h2>
             )}
             {subtitle && (
-              <p className="text-ink-muted text-base">{subtitle}</p>
+              <p className="text-ink-muted text-base sm:text-lg leading-7">
+                {subtitle}
+              </p>
             )}
           </div>
         )}

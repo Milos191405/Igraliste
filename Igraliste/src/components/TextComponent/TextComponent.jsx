@@ -28,8 +28,8 @@ function TextComponent({
   return (
     <div className="w-full">
       {isColored && <WaveTop fill={waveColor} bg="#FFFFFF" />}
-      <section className={`py-14 sm:py-20 ${bgClass}`}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className={`py-16 sm:py-24 ${bgClass}`}>
+        <div className="max-w-7xl mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* Left Illustration */}
             <div className="lg:col-span-3 flex justify-center">
@@ -39,26 +39,26 @@ function TextComponent({
                 <img
                   src={leftSrc}
                   alt="Ilustracija Igralište"
-                  className="w-36 sm:w-44 lg:w-full max-w-[200px] h-auto object-contain rounded-2xl"
+                  className="w-40 sm:w-48 lg:w-full max-w-[220px] h-auto object-contain rounded-2xl"
                 />
               </div>
             </div>
 
-            {/* Text Content */}
-            <div className="lg:col-span-6 text-center lg:text-left space-y-4">
+            {/* Text Content (larger Kofer-scale typography) */}
+            <div className="lg:col-span-6 text-center lg:text-left space-y-5">
               {eyebrow && (
                 <p
-                  className={`${eyebrowClass} text-xs font-extrabold uppercase tracking-[0.22em]`}
+                  className={`${eyebrowClass} text-sm font-extrabold uppercase tracking-[0.18em]`}
                 >
                   {eyebrow}
                 </p>
               )}
               {heading && (
-                <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink leading-snug">
+                <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-ink leading-tight">
                   {heading}
                 </h2>
               )}
-              <div className="space-y-4 text-ink-muted text-[15px] sm:text-base leading-relaxed">
+              <div className="space-y-4 text-ink-muted text-base sm:text-lg leading-7 sm:leading-8">
                 {text.map((paragraph, index) => (
                   <p key={index}>{paragraph}</p>
                 ))}
@@ -73,7 +73,7 @@ function TextComponent({
                 <img
                   src={rightSrc}
                   alt="Ilustracija Igralište"
-                  className="w-36 sm:w-44 lg:w-full max-w-[200px] h-auto object-contain rounded-2xl"
+                  className="w-40 sm:w-48 lg:w-full max-w-[220px] h-auto object-contain rounded-2xl"
                 />
               </div>
             </div>

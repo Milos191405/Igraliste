@@ -65,11 +65,11 @@ export default function SaidAboutUs() {
       <WaveTop fill="#FDF2F8" bg="#FFFFFF" />
       <section className="py-14 sm:py-20 bg-berry-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10 space-y-2.5">
-            <p className="text-berry-500 text-xs font-extrabold uppercase tracking-[0.22em]">
+          <div className="text-center mb-10 space-y-3">
+            <p className="text-berry-500 text-sm font-extrabold uppercase tracking-[0.18em]">
               4,8 ★ NA GOOGLE MAPAMA · 700+ RECENZIJA
             </p>
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-ink">
               Šta kažu roditelji o nama
             </h2>
           </div>
