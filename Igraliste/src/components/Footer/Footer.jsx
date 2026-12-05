@@ -165,10 +165,18 @@ function Footer({ topWaveBg = "#F4FAE8" }) {
             </div>
           </div>
 
-          {/* Bottom Legal / Funding Notice */}
+          {/* Bottom Legal / Author Notice */}
           <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-white/55 text-center sm:text-left">
             <p>
-              Naš sajt podržava Pokrajinski sekretarijat za privredu i turizam.
+              Izrada sajta:{" "}
+              <a
+                href="https://milosmirkovic.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/80 hover:text-tealbrand-500 transition-colors underline-offset-4 hover:underline"
+              >
+                Miloš Mirković
+              </a>
             </p>
             <p>© {year} Igralište Novi Sad. Sva prava zadržana.</p>
           </div>
