@@ -8,6 +8,7 @@ export default function PreFooterCta({
   secondaryLabel = "Pogledaj cenovnik",
   secondaryHref = "/cenovnik",
   topWaveBg = "#FFFFFF",
+  surface = "lime",
 }) {
   const isExternalSecondary =
     secondaryHref?.startsWith("http") ||
@@ -15,10 +16,14 @@ export default function PreFooterCta({
     secondaryHref?.startsWith("tel:") ||
     secondaryHref?.startsWith("mailto:");
 
+  const isWhite = surface === "white";
+  const waveFill = isWhite ? "#FFFFFF" : "#F4FAE8";
+  const sectionBg = isWhite ? "bg-white" : "bg-limebrand-50";
+
   return (
     <div className="w-full">
-      <WaveTop fill="#F4FAE8" bg={topWaveBg} />
-      <section className="bg-limebrand-50 py-16 sm:py-20">
+      <WaveTop fill={waveFill} bg={topWaveBg} />
+      <section className={`${sectionBg} py-16 sm:py-20`}>
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <p className="text-limebrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
             {eyebrow}

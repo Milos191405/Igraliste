@@ -78,7 +78,7 @@ const birthdaySlots = [
 
 export default function CenovnikPage() {
   return (
-    <Layout footerWaveBg="#F4FAE8">
+    <Layout footerWaveBg="#FFFFFF">
       {/* Header Band (Fresh Aqua Teal) */}
       <section className="bg-tealbrand-50 pt-14 pb-12 sm:pt-20 sm:pb-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
@@ -263,6 +263,7 @@ export default function CenovnikPage() {
       </section>
 
       <PreFooterCta
+        surface="white"
         topWaveBg="#FFFBEB"
         eyebrow="PROVERITE SLOBODAN TERMIN"
         heading="Planirate rođendan? Pozovite nas!"
