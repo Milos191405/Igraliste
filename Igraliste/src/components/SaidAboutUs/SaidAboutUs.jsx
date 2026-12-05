@@ -67,7 +67,7 @@ export default function SaidAboutUs() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10 space-y-3">
             <p className="text-berry-500 text-sm font-extrabold uppercase tracking-[0.18em]">
-              4,8 ★ NA GOOGLE MAPAMA · 700+ RECENZIJA
+              Google ocena 4,8 · 700+ recenzija
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-ink">
               Šta kažu roditelji o nama

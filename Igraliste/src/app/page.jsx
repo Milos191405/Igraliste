@@ -83,7 +83,7 @@ export default function HomePage() {
   return (
     <Layout footerWaveBg="#F4FAE8">
       <Carousel
-        eyebrow="4,8 ★ na Google mapama · Novi Sad"
+        eyebrow="4,8 Google ocena · Novi Sad"
         title="Mesto za bezbrižnu igru i rođendane koji se pamte"
         subtitle="Dečija igraonica za najmlađe sa kafićem u istom nivou, 3D lavirintom, kreativnim radionicama i rođendanima zatvorenog tipa."
         ctaLabel="Pogledaj cenovnik"
