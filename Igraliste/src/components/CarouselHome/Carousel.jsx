@@ -31,11 +31,11 @@ function Hero({
         src={imageSrc}
         alt={imageAlt}
         fetchPriority="high"
-        className="absolute inset-0 w-full h-full object-cover object-[center_42%]"
+        className="absolute inset-0 w-full h-full object-cover object-center"
       />
 
       {/* Soft Left-Side Gradient Scrim */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/82 via-[#1E2B37]/48 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/75 via-[#1E2B37]/35 to-transparent" />
 
       {/* Bottom-Left Aligned Hero Copy */}
       {title && (
