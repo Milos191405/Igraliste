@@ -34,8 +34,8 @@ function Hero({
         className="absolute inset-0 w-full h-full object-cover object-[center_45%]"
       />
 
-      {/* Lighter Left-Side Gradient Scrim */}
-      <div className="absolute inset-0 bg-gradient-to-r from-[#1E2B37]/60 via-[#1E2B37]/25 to-transparent" />
+      {/* Responsive Scrim: uniform soft dark on mobile so full-width text pops; left-only gradient on desktop */}
+      <div className="absolute inset-0 bg-[#1E2B37]/55 md:bg-transparent md:bg-gradient-to-r md:from-[#1E2B37]/60 md:via-[#1E2B37]/25 md:to-transparent" />
 
       {/* Bottom-Left Aligned Hero Copy */}
       {title && (
@@ -51,7 +51,7 @@ function Hero({
               {title}
             </h1>
             {subtitle && (
-              <p className="mt-4 max-w-xl text-base leading-7 text-white/95 sm:mt-5 sm:text-xl sm:leading-8">
+              <p className="mt-4 max-w-xl text-base leading-7 text-white/95 drop-shadow-sm sm:mt-5 sm:text-xl sm:leading-8">
                 {subtitle}
               </p>
             )}
