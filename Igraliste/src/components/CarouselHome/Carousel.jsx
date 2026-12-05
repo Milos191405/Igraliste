@@ -61,8 +61,8 @@ function Carousel({
     <section
       className={`relative isolate flex w-full items-end overflow-hidden ${
         compact
-          ? "min-h-[420px] pb-20 pt-20 sm:min-h-[500px] lg:min-h-[560px]"
-          : "min-h-[620px] pb-24 pt-24 sm:min-h-[750px] sm:pb-28 sm:pt-28 lg:min-h-[850px]"
+          ? "min-h-[380px] pb-20 pt-20 sm:min-h-[460px] lg:min-h-[500px]"
+          : "min-h-[540px] pb-24 pt-24 sm:min-h-[640px] sm:pb-28 sm:pt-28 lg:min-h-[720px]"
       }`}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}

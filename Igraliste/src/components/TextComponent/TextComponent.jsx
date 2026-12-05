@@ -29,23 +29,23 @@ function TextComponent({
     <div className="w-full">
       {isColored && <WaveTop fill={waveColor} bg="#FFFFFF" />}
       <section className={`py-16 sm:py-24 ${bgClass}`}>
-        <div className="max-w-7xl mx-auto px-5 sm:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            {/* Left Illustration */}
+        <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 xl:gap-12 items-center">
+            {/* Left Illustration (wider & fuller) */}
             <div className="lg:col-span-3 flex justify-center">
               <div
-                className={`bg-white rounded-3xl p-4 shadow-sm border-2 ${borderClass}`}
+                className={`bg-white rounded-3xl p-4 sm:p-5 shadow-sm border-2 ${borderClass} w-full max-w-[260px] lg:max-w-[300px]`}
               >
                 <img
                   src={leftSrc}
                   alt="Ilustracija Igralište"
-                  className="w-40 sm:w-48 lg:w-full max-w-[220px] h-auto object-contain rounded-2xl"
+                  className="w-full h-auto object-contain rounded-2xl"
                 />
               </div>
             </div>
 
-            {/* Text Content (larger Kofer-scale typography) */}
-            <div className="lg:col-span-6 text-center lg:text-left space-y-5">
+            {/* Center Text Content */}
+            <div className="lg:col-span-6 text-center lg:text-left space-y-5 px-1 sm:px-2">
               {eyebrow && (
                 <p
                   className={`${eyebrowClass} text-sm font-extrabold uppercase tracking-[0.18em]`}
@@ -65,15 +65,15 @@ function TextComponent({
               </div>
             </div>
 
-            {/* Right Illustration */}
+            {/* Right Illustration (wider & fuller) */}
             <div className="lg:col-span-3 flex justify-center">
               <div
-                className={`bg-white rounded-3xl p-4 shadow-sm border-2 ${borderClass}`}
+                className={`bg-white rounded-3xl p-4 sm:p-5 shadow-sm border-2 ${borderClass} w-full max-w-[260px] lg:max-w-[300px]`}
               >
                 <img
                   src={rightSrc}
                   alt="Ilustracija Igralište"
-                  className="w-40 sm:w-48 lg:w-full max-w-[220px] h-auto object-contain rounded-2xl"
+                  className="w-full h-auto object-contain rounded-2xl"
                 />
               </div>
             </div>
