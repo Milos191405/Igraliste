@@ -127,16 +127,16 @@ export default function GalerijaPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-5">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 items-center">
             {momentCards.map((item, idx) => (
               <div
                 key={idx}
-                className="bg-white rounded-3xl p-3 shadow-sm border-2 border-berry-100 overflow-hidden flex items-center justify-center"
+                className="flex items-center justify-center p-2 transition-transform duration-300 hover:scale-105"
               >
                 <img
                   src={item.src}
                   alt={item.alt}
-                  className="w-full h-auto rounded-2xl object-contain"
+                  className="w-full max-w-[340px] h-auto object-contain mix-blend-multiply"
                 />
               </div>
             ))}
