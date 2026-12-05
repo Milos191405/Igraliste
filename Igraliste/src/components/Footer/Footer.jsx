@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { WaveTop } from "../WaveDivider/WaveDivider";
 import {
   FaFacebook,
@@ -163,45 +162,6 @@ function Footer({ topWaveBg = "#F4FAE8" }) {
               >
                 <FaViber className="text-lg" />
               </a>
-            </div>
-
-            <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-white/75 pt-1">
-              <Link href="/" className="hover:text-white transition-colors">
-                Početna
-              </Link>
-              <Link
-                href="/rodjendaonica"
-                className="hover:text-white transition-colors"
-              >
-                Rođendaonica
-              </Link>
-              <Link
-                href="/radionice"
-                className="hover:text-white transition-colors"
-              >
-                Radionice
-              </Link>
-              <Link
-                href="/cenovnik"
-                className="hover:text-white transition-colors"
-              >
-                Cenovnik
-              </Link>
-              <Link
-                href="/galerija"
-                className="hover:text-white transition-colors"
-              >
-                Galerija
-              </Link>
-              <Link href="/blog" className="hover:text-white transition-colors">
-                Blog
-              </Link>
-              <Link
-                href="/kontakt"
-                className="hover:text-white transition-colors"
-              >
-                Kontakt
-              </Link>
             </div>
           </div>
 
