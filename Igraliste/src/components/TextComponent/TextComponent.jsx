@@ -22,30 +22,24 @@ function TextComponent({
       : "bg-white";
   const eyebrowClass =
     surface === "berry" ? "text-berry-500" : "text-tealbrand-600";
-  const borderClass =
-    surface === "berry" ? "border-berry-200/70" : "border-tealbrand-200/70";
 
   return (
     <div className="w-full">
       {isColored && <WaveTop fill={waveColor} bg="#FFFFFF" />}
       <section className={`py-16 sm:py-24 ${bgClass}`}>
-        <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 xl:gap-12 items-center">
-            {/* Left Illustration (wider & fuller) */}
-            <div className="lg:col-span-3 flex justify-center">
-              <div
-                className={`bg-white rounded-3xl p-4 sm:p-5 shadow-sm border-2 ${borderClass} w-full max-w-[260px] lg:max-w-[300px]`}
-              >
-                <img
-                  src={leftSrc}
-                  alt="Ilustracija Igralište"
-                  className="w-full h-auto object-contain rounded-2xl"
-                />
-              </div>
+        <div className="w-full max-w-[1600px] mx-auto px-5 sm:px-10 lg:px-14 xl:px-20">
+          <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-10 xl:gap-14">
+            {/* Left Illustration — blended cleanly into background */}
+            <div className="w-48 sm:w-56 lg:w-[24%] xl:w-[25%] shrink-0 flex justify-center">
+              <img
+                src={leftSrc}
+                alt="Ilustracija Igralište"
+                className="w-full max-w-[320px] h-auto object-contain mix-blend-multiply"
+              />
             </div>
 
-            {/* Center Text Content */}
-            <div className="lg:col-span-6 text-center lg:text-left space-y-5 px-1 sm:px-2">
+            {/* Wide Center Text Content */}
+            <div className="flex-1 max-w-3xl text-center space-y-5">
               {eyebrow && (
                 <p
                   className={`${eyebrowClass} text-sm font-extrabold uppercase tracking-[0.18em]`}
@@ -65,17 +59,13 @@ function TextComponent({
               </div>
             </div>
 
-            {/* Right Illustration (wider & fuller) */}
-            <div className="lg:col-span-3 flex justify-center">
-              <div
-                className={`bg-white rounded-3xl p-4 sm:p-5 shadow-sm border-2 ${borderClass} w-full max-w-[260px] lg:max-w-[300px]`}
-              >
-                <img
-                  src={rightSrc}
-                  alt="Ilustracija Igralište"
-                  className="w-full h-auto object-contain rounded-2xl"
-                />
-              </div>
+            {/* Right Illustration — blended cleanly into background */}
+            <div className="w-48 sm:w-56 lg:w-[24%] xl:w-[25%] shrink-0 flex justify-center">
+              <img
+                src={rightSrc}
+                alt="Ilustracija Igralište"
+                className="w-full max-w-[320px] h-auto object-contain mix-blend-multiply"
+              />
             </div>
           </div>
         </div>
