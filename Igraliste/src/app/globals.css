@@ -7,8 +7,8 @@ html {
 }
 
 body {
-  background-color: #ffffff;
-  color: #1e2b37;
+  background-color: #faf7f2;
+  color: #24343b;
   margin: 0;
   padding: 0;
   -webkit-font-smoothing: antialiased;
@@ -28,7 +28,7 @@ h3 {
 .blog-content p {
   margin-bottom: 1.1rem;
   line-height: 1.85;
-  color: #4b5563;
+  color: #576268;
 }
 
 .blog-content img {

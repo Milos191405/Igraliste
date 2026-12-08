@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
-import Logo from "../../assets/Logo.jpeg";
 import { WaveTop } from "../WaveDivider/WaveDivider";
 import {
   FaBars,
@@ -20,7 +19,7 @@ const navLinks = [
   { to: "/radionice", label: "Radionice" },
   { to: "/cenovnik", label: "Cenovnik" },
   { to: "/galerija", label: "Galerija" },
-  { to: "/blog", label: "Blog" },
+  // { to: "/blog", label: "Blog" },
   { to: "/kontakt", label: "Kontakt" },
 ];
 
@@ -79,7 +78,7 @@ function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full bg-white shadow-sm border-b border-gray-100">
+      <header className="sticky top-0 z-50 w-full bg-cream-light shadow-sm border-b border-wood-200/50">
         <nav
           aria-label="Glavna navigacija"
           className="relative flex h-[76px] w-full items-center justify-between px-5 sm:h-[84px] sm:px-8 lg:h-[100px] lg:px-14 xl:px-20"
@@ -107,7 +106,7 @@ function Navbar() {
             className="absolute left-1/2 -translate-x-1/2 lg:static lg:translate-x-0 flex items-center shrink-0 py-1 transition-opacity hover:opacity-90"
           >
             <img
-              src={Logo.src}
+              src="/images/logo.png"
               alt="Igralište — Igramo se, rastemo i učimo zajedno"
               className="h-14 sm:h-16 lg:h-[80px] w-auto object-contain"
             />
@@ -145,7 +144,7 @@ function Navbar() {
                     aria-current={isActive ? "page" : undefined}
                     className={`relative py-1.5 font-semibold transition-colors duration-200 ${
                       isActive
-                        ? "text-berry-500 after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[2.5px] after:bg-berry-500 after:rounded-full"
+                        ? "text-tealbrand-600 after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[2.5px] after:bg-tealbrand-500 after:rounded-full"
                         : "text-ink hover:text-tealbrand-600"
                     }`}
                   >
@@ -163,20 +162,20 @@ function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="w-10 h-10 rounded-full bg-berry-50 text-berry-500 hover:bg-berry-500 hover:text-white flex items-center justify-center transition-colors"
+              className="w-10 h-10 rounded-full bg-cream-dark text-ink hover:bg-berry-500 hover:text-white flex items-center justify-center transition-colors"
             >
               <FaInstagram className="size-5" />
             </a>
             <a
               href="viber://chat?number=%2B381695547039"
               aria-label="Viber"
-              className="w-10 h-10 rounded-full bg-tealbrand-50 text-tealbrand-600 hover:bg-tealbrand-500 hover:text-white flex items-center justify-center transition-colors"
+              className="w-10 h-10 rounded-full bg-cream-dark text-ink hover:bg-tealbrand-500 hover:text-white flex items-center justify-center transition-colors"
             >
               <FaViber className="size-5" />
             </a>
             <a
               href="tel:+381695547039"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-berry-500 hover:bg-berry-600 text-white text-base font-bold shadow-sm transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white text-base font-bold shadow-sm transition-colors"
             >
               <FaPhoneAlt className="size-3.5" />
               <span>069/5547-039</span>
@@ -192,7 +191,7 @@ function Navbar() {
           role="dialog"
           aria-modal="true"
           aria-label="Mobilni meni"
-          className="lg:hidden fixed inset-0 h-[100dvh] w-full bg-white z-[70] flex flex-col overscroll-none"
+          className="lg:hidden fixed inset-0 h-[100dvh] w-full bg-cream-light z-[70] flex flex-col overscroll-none"
         >
           {/* Drawer Top Bar */}
           <div className="shrink-0 h-[76px] sm:h-[84px] px-5 sm:px-8 flex items-center justify-between border-b border-gray-100">
@@ -210,7 +209,7 @@ function Navbar() {
               className="flex items-center shrink-0"
             >
               <img
-                src={Logo.src}
+                src="/images/logo.png"
                 alt="Igralište Logo"
                 className="h-14 sm:h-16 w-auto object-contain"
               />
@@ -218,10 +217,10 @@ function Navbar() {
             <div className="w-11" />
           </div>
 
-          <WaveTop fill="#ECFAF8" bg="#FFFFFF" />
+          <WaveTop fill="#F1E7DA" bg="#FFFDFB" />
 
           {/* Centered Links */}
-          <ul className="flex-1 overflow-y-auto overscroll-contain bg-tealbrand-50 flex flex-col items-center justify-center gap-4 px-6 py-4 text-xl font-display font-extrabold text-ink">
+          <ul className="flex-1 overflow-y-auto overscroll-contain bg-cream-dark flex flex-col items-center justify-center gap-4 px-6 py-4 text-xl font-display font-extrabold text-ink">
             {navLinks.map(({ to, label }) => {
               const isActive =
                 to === "/" ? pathname === "/" : pathname?.startsWith(to);
@@ -243,17 +242,17 @@ function Navbar() {
             })}
           </ul>
 
-          <WaveTop fill="#FFFFFF" bg="#ECFAF8" />
+          <WaveTop fill="#FFFDFB" bg="#F1E7DA" />
 
           {/* Bottom CTA */}
-          <div className="shrink-0 bg-white px-6 pb-8 pt-3 text-center space-y-3">
+          <div className="shrink-0 bg-cream-light px-6 pb-8 pt-3 text-center space-y-3">
             <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-tealbrand-600">
               Svakog dana 09 – 21h
             </p>
             <div className="grid grid-cols-2 gap-3 max-w-sm mx-auto">
               <a
                 href="tel:+381695547039"
-                className="flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-berry-500 text-white font-bold text-sm"
+                className="flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-tealbrand-500 text-white font-bold text-sm"
               >
                 <FaPhoneAlt className="text-xs" />
                 <span>Pozovite</span>

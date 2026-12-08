@@ -9,12 +9,12 @@ import {
   FaClock,
 } from "react-icons/fa";
 
-function Footer({ topWaveBg = "#F4FAE8" }) {
+function Footer({ topWaveBg = "#F1E7DA" }) {
   const year = new Date().getFullYear();
 
   return (
     <div className="w-full">
-      <WaveTop fill="#1E2B37" bg={topWaveBg} />
+      <WaveTop fill="#24343B" bg={topWaveBg} />
       <footer className="bg-ink text-white pt-10 pb-28 md:pb-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Top 2-column Contact + Map */}

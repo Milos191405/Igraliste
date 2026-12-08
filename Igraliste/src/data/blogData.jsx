@@ -271,5 +271,341 @@ const blogData = [
   
     `,
   },
+
+  {
+    id: 7,
+    slug: "da-li-razgovovarate-sa-decom-o-korona-virusu",
+    title: "Da li razgovovarate sa decom o Korona virusu?",
+    excerpt: "U toku razgovora sa decom ponekad je veoma teško izabrati prave reči. Naše raspoloženje ne treba da utiče na razgovor. Jedan od preduslova dobrog i uspešnog razgo...",
+    image: "/images/blog/da-li-razgovovarate-sa-decom-o-korona-virusu/01.jpg",
+    content: `
+      <div>
+        <p>U toku razgovora sa decom ponekad je veoma teško izabrati prave reči. Naše raspoloženje ne treba da utiče na razgovor. Jedan od preduslova dobrog i uspešnog razgovora je volja i spremnost da se dete sasluša. Uz to i neverbalna komunikacija je veoma bitna,jer pokazuje zainteresovanost za razgovor. Ako želite da vas deca slušaju dok govorite, slušajte i vi njih dok govore.</p>
+        <p>Mališani su verovatno primetili promene koje se dešavaju oko nas. Korona virus nas je sve zabrinuo, a neke stvari nisu ni nama &quot;velikima&quot; baš potpuno jasne. Pred vama će biti bezbroj dečjih pitanja, budite strpljivi i spremni da na njih odgovorite. Mališanima ste vi osoba od poverenja i baš od vas treba da dobiju sve odgovore. Najbitnije je da budete iskreni prema njima, da im date tačne informacije o trenutnoj situaciji. Vodite računa o uzrastu dece, birajte reči i način na koji ćete im objasniti šta se to dešava oko nas. Starija deca će lako razumeti ono što im pričate, dok će mlađima biti potrebno više vremena da shvate. Njima možete na kreativan način sve objasniti, kroz crteže, slike, zanimljive i poučne priče. Ako na neko pitanje ne znate odgovor, slobodno im to i priznajte. Odgovor pokušajte zajedno pronaći, istražujte, razmenjujte mišljenja. Sigurni smo da će to svima biti zabavno.</p>
+        <p>Pokušajte da im odvučete pažnju i brigu nekim zanimljivim stvarima i aktivnostima.</p>
+        <p>Odlazak u igraonicu može da bude odlično rešenje. Uvek uredna i čista, naša igraonica je idealno mesto da se opustite i bar na kratko zaboravite na sve loše što se dešava oko nas.</p>
+        <p>Svima nedostaje druženje sa drugarima, pa bi im igra i zabava sa drugom decom sigurno prijala. U hladnim i kišnim danima koji dolaze, Igralište je siguran i topao kutak koji će vaši mališani obožavati.</p>
+        <p>image source www.freepik.com/master1305</p>
+      </div>
+    `,
+  },
+  {
+    id: 8,
+    slug: "cik-pogodi-sta-je-u-kutiji",
+    title: "Čik pogodi šta je u kutiji?",
+    excerpt: "Igra pogađanja je još jedna zanimljiva igra za naše radoznale mališane. Dodirom, opipavanjem i držanjem, deca ispituju teksturu predmeta, a pritom mogu da im se a...",
+    image: "/images/blog/cik-pogodi-sta-je-u-kutiji/01.jpg",
+    content: `
+      <div>
+        <p>Igra pogađanja je još jedna zanimljiva igra za naše radoznale mališane. Dodirom, opipavanjem i držanjem, deca ispituju teksturu predmeta, a pritom mogu da im se aktiviraju i sva ostala čula. Kod njih je uvek prisutna želja za ovakvim igricama, jer u njima mogu da istražuju i donose zaključke. Mi smo tu da ih podržimo i podstaknemo.</p>
+        <p>Potreban materijal:</p>
+        <p>-Kutija</p>
+        <p>-Selotejp</p>
+        <p>-Majica kratkih rukava</p>
+        <p>-Različiti predmeti za pogađanje</p>
+        <p>-Makaze</p>
+        <p>Kako se pravi:</p>
+        <p>Na kutiji, sa bočnih strana, isecite dva otvora kroz koje će dete provući ruke. &quot;Obucite majicu kutiji&quot; tako da se rukavi tačno poklapaju sa otvorima na kutiji. U kutiju ubacite različite predmete za pogađanje. Igra može da počne!</p>
+        <p>Kako se igra:</p>
+        <p>Mališani treba na osnovu dodira da pogode šta je u pitanju. Da bi bilo zanimljivije, kada pogode, mogu oni da postave Vama ili bratu/sestri zadatak, možete im meriti vreme koje im je potredno za pogađanje svih predmeta ili da izbrojite pogođene predmete za unapred određeno vreme. Možete ih pitati i čemu svaki pogođeni predmet služi, kakvog je mirisa, koje je boje.... Potrudite se da im ova igrica bude što zabavnija. 😊</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/cik-pogodi-sta-je-u-kutiji/02.jpg" alt="Čik pogodi šta je u kutiji? — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/cik-pogodi-sta-je-u-kutiji/03.jpg" alt="Čik pogodi šta je u kutiji? — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 9,
+    slug: "zabavni-boravak-za-decu",
+    title: "Zabavni boravak za decu",
+    excerpt: "Igralište vas često iznenadi novim, kreativnim idejama, igrama i igračkama.",
+    image: "/images/blog/zabavni-boravak-za-decu/01.jpg",
+    content: `
+      <div>
+        <p>Igralište vas često iznenadi novim, kreativnim idejama, igrama i igračkama.</p>
+        <p>Ovaj put smo sigurni da će zabavni boravak prijati svima, i velikima i malima. Roditelji, bake i deke mogu da se opuste i odmore, a pritom da budu sigurni da se njihovi mališani odlično zabavljaju i uživaju u bezbednom i čistom prostoru.</p>
+        <p>Ono što je važno da znate:</p>
+        <p>– Rad je u malim grupama do 5 dece</p>
+        <p>GRUPA ZEKA 🐰 (uzrast od 2 do 4 godine) uključuje:</p>
+        <p>– zabavni boravak svakog radnog dana od ponedeljka do petka od 9:00-11:30h</p>
+        <p>– svaki dan jedna kreativna tema</p>
+        <p>GRUPA MEDA 🐻( uzrast od 4 do 7 godina )</p>
+        <p>uključuje:</p>
+        <p>– zabavni boravak svakog radnog dana od ponedeljka do petka od 12-14:30h</p>
+        <p>– svaki dan jedna kreativna tema</p>
+        <p>Cena paketa na nedeljnom nivou je 2500 din. po detetu.</p>
+        <p>Formiranje grupa je u toku.</p>
+        <p>Bate i seke mogu da idu u istu grupu. 😍🤗❤</p>
+        <p>To nije sasvim običan boravak. Deca tokom cele nedelje uživaju u zajedničkoj igri, đuskaju uz njihove omiljene pesmice, druže se i uz sve to budu i veeeoma vredni. Svaki dan imamo određenu temu i u skladu sa njom mališani dobijaju zanimljive zadatke i naprave nešto kreativno.</p>
+        <p>Protekle nedelje smo se baš odlično zabavili. Pravili smo slike, rashladili se uz najukusnije sladolede, pretvorili se u pizza-majstore, igrali tenis na neki naš, poseban način i na kraju napravili sjajnu mornarsku žurku. Odlazili smo kući puni utisaka, srećni i nasmejani. Bila je to nezaboravna nedelja.</p>
+        <p>Broj mesta je ograničen, prijavite vaše mališane na vreme. Veliki pozdrav od nas 🙂</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/zabavni-boravak-za-decu/02.jpg" alt="Zabavni boravak za decu — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 10,
+    slug: "muzika-nas-pokrece-cini-srecnima-i-stvara-vedra-raspolozenja",
+    title: "Muzika nas pokreće, čini srećnima i stvara vedra raspoloženja",
+    excerpt: "Igralište pridaje veliki značaj slušanju muzike. Kod nas svakodnevno možete čuti zvuke omiljenih dečjih pesmica. Muzičke stolice i ples kroz razne koreografije su...",
+    image: "/images/blog/muzika-nas-pokrece-cini-srecnima-i-stvara-vedra-raspolozenja/01.jpg",
+    content: `
+      <div>
+        <p>Igralište pridaje veliki značaj slušanju muzike. Kod nas svakodnevno možete čuti zvuke omiljenih dečjih pesmica. Muzičke stolice i ples kroz razne koreografije su obavezan deo zabave na rođendanima u Igralištu.</p>
+        <p>Ako se pitate zašto je to tako, evo i obrazloženja.</p>
+        <p>Potreba za muzikom je urođena kod dece, a to se može lako uočiti još od najranijeg uzrasta prema njihovim kretnjama, njihanju i skakutanju, kao i pevušenju uz razne melodije.</p>
+        <p>Zadatak odraslih je da ispune deci tu potrebu koja im pruža višestruke šanse za učenje i razvoj. Kroz muziku deca lakše izražavaju osećanja i tako ona podstiče njihov emocionalni razvoj. Muzika jača vezu između uma i tela, a praćenje ritma pesmica podstiče jezički razvoj mališana. Pored svega toga, znamo da deca najbrže uče nove reči, brojanje i mnoge druge informacije, upravo slušajući dečije pesmice. Dobrodošli u naše i Vaše Igralište!</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/muzika-nas-pokrece-cini-srecnima-i-stvara-vedra-raspolozenja/02.jpg" alt="Muzika nas pokreće, čini srećnima i stvara vedra raspoloženja — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/muzika-nas-pokrece-cini-srecnima-i-stvara-vedra-raspolozenja/03.jpg" alt="Muzika nas pokreće, čini srećnima i stvara vedra raspoloženja — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 11,
+    slug: "uticaj-igraonice-na-socijalizaciju-dece",
+    title: "Uticaj igraonice na socijalizaciju dece",
+    excerpt: "Igraonice su idealno mesto kako za igranje, tako i za druženje dece i sticanje socijalnih veština. Ambijent našeg Igrališta, razni kutkovi za igranje, društvene i...",
+    image: "/images/blog/uticaj-igraonice-na-socijalizaciju-dece/01.jpg",
+    content: `
+      <div>
+        <p>Igraonice su idealno mesto kako za igranje, tako i za druženje dece i sticanje socijalnih veština. Ambijent našeg Igrališta, razni kutkovi za igranje, društvene igre i podsticaji naših animatorki otvaraju pregršt mogućnosti za medjusobno zbližavanje mališana, zajedničko učenje i igru. Mališani mnogo vole naš bazenčić ispunjen lopticama, te upravo tu najčešće dolazi do prvih kontakata medju decom. Deca se rado zatrpavaju medjusobno lopticama, ili zajedno bacaju iz bazenčića u koš ili pak, uskaču u bazenčić. Pri svim tim aktivnostima, ona uče da čekaju svoj red, da obrate pažnju na tudje prisustvo, da dele bazenčič i druge igračke. Možda i najočigledniji primer prilagodjenosti Igrališta zajedničkom druženju dece jesu sto i stolice postavljene u krug, tako da omogući kontakt dece licem u lice, gde rado igraju Didaktine igre, slažu zajedno slagalice ili rešavaju neke od Didaktinih radnih listova prilagodjene njihovom uzrastu. Dodjite da se igramo zajedno i steknemo nove drugare!</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/uticaj-igraonice-na-socijalizaciju-dece/02.jpg" alt="Uticaj igraonice na socijalizaciju dece — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/uticaj-igraonice-na-socijalizaciju-dece/03.jpg" alt="Uticaj igraonice na socijalizaciju dece — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/uticaj-igraonice-na-socijalizaciju-dece/04.jpg" alt="Uticaj igraonice na socijalizaciju dece — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 12,
+    slug: "usmerimo-decju-energiju-na-razne-zabavne-aktivnosti",
+    title: "Usmerimo dečju energiju na razne, zabavne aktivnosti",
+    excerpt: "Čini li Vam se da Vaše dete ima konstantno energije, čak i onda kada je vi nemate?",
+    image: "/images/blog/usmerimo-decju-energiju-na-razne-zabavne-aktivnosti/01.jpg",
+    content: `
+      <div>
+        <p>Čini li Vam se da Vaše dete ima konstantno energije, čak i onda kada je vi nemate?</p>
+        <p>Većina ljudi nema kod kuće dovoljno prostora da zadovolji sve dečje potrebe za igrom, pa im tako igraonica pruža mogućnost za mnoštvo zanimljivih, aktivnih igara.</p>
+        <p>Baš zbog tog viška energije, Igralište je tu sa raznim poligonima koje naše neumorne animatorke iznova i iznova smišljaju, kao i našom trambolinom gde svako dete skače sa osmehom i elanom. Naša ljuljaška koja se naslušala puno dečijih uzvika i radosti, spremna je za svakog mališana koji dodje sa puno energije. Neiscrpna skakanja u bazenčić pun loptica će svako dete ostaviti bez daha.</p>
+        <p>Tokom igre u Igralištu često napravimo i odličnu žurku, svi zajedno uživamo u omiljenoj muzici, plešemo i pevamo. Pritom, roditelji mogu da se opuste i odmore u našem prijatnom kafiću i da budu sigurni da su njihovi mališani, pod nadzorom naših devojaka, potpuno bezbedni.</p>
+        <p>Veoma je teško da naši mališani mirno sede na jednom mestu, kao što mi to često od njih očekujemo. Kroz neke kreativne aktivnosti možemo to da postignemo. Upravo je stvaranje je najbolja aktivnost za decu punu energije. Igralište vam nudi i mnoštvo kreativnih aktivnosti, radionica, materijala, boja i ideja. Didaktine igre su posebno atraktivne u Igralištu. Ovog puta će se aktivirati njihov um i mašta više nego fizička energija, a to nije nimalo lak posao.</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/usmerimo-decju-energiju-na-razne-zabavne-aktivnosti/02.jpg" alt="Usmerimo dečju energiju na razne, zabavne aktivnosti — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/usmerimo-decju-energiju-na-razne-zabavne-aktivnosti/03.jpg" alt="Usmerimo dečju energiju na razne, zabavne aktivnosti — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 13,
+    slug: "maskiranje-po-licu",
+    title: "Maskiranje po licu",
+    excerpt: "Poznato je da je maskiranje oduvek privlačilo decu i da je sastavni deo svačijeg detinjstva. Na taj način mališani preuzimaju moć i osobine lika u koji su maskira...",
+    image: "/images/blog/maskiranje-po-licu/01.jpg",
+    content: `
+      <div>
+        <p>Poznato je da je maskiranje oduvek privlačilo decu i da je sastavni deo svačijeg detinjstva. Na taj način mališani preuzimaju moć i osobine lika u koji su maskirani. Maskiranje je tokom odrastanja veoma važno, jer pruža deci mogućnost da, bar na kratko, budu šta god požele. Deca veruju u nestvarno i magiju, a tokom odrastanja se to polako gubi. Oni svet vide drugačijim očima, pa tako i u Igralištu lavirint postaje tajno skrovište, bazenčić sa lopticama postaje okean prepun opasnih ajkula, a sto i stolice prepreke koje samo najhrabriji mogu da savladaju. Uz masku na licu, sve ovo postaje mnogo zanimljivije. Deca mogu biti fenomenalni majstori imitiranja i oponašanja.</p>
+        <p>Crtanje po licu je postalo svima omiljeni deo rođusa i svi nestrpljivo iščekuju masku svog omiljenog lika. Malo četkica i veselih boja učiniće vaše mališane srećnima i podstaći ih na mnoštvo novih ideja i zanimljivih igrica.</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/maskiranje-po-licu/02.jpg" alt="Maskiranje po licu — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/maskiranje-po-licu/03.jpg" alt="Maskiranje po licu — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 14,
+    slug: "didakticke-igre-i-igracke",
+    title: "Didaktičke igre i igračke",
+    excerpt: "Deca vole igračke, to je činjenica. Iako ih gledaju kao oblik zabave, važno je izabrati one koje bi uz igru mališanima podstakle i maštu, uz koje će učiti, razvij...",
+    image: "/images/blog/didakticke-igre-i-igracke/01.jpg",
+    content: `
+      <div>
+        <p>Deca vole igračke, to je činjenica. Iako ih gledaju kao oblik zabave, važno je izabrati one koje bi uz igru mališanima podstakle i maštu, uz koje će učiti, razvijati čula i emocije. Didaktičke igračke su one igračke koje navode na razmišljanje. Mališani, igrajući se, ulažu napor da reše zadatke koje pred njih postavljaju ove igračke. Deca su radoznala, vole da istražuju, nalaze rešenja, a ove igračke kod njih izazivaju veliko interesovanje. Nisu jednostavne i iz jednog dela, nego sastavljene iz više delova sa kojima se može manipulisati. Pomeranje, rastavljanje, sklapanje delova navode ih na razmišljanje i delovanje u isto vreme. Jačaju dečju koncentraciju, razvijaju logičko mišljenje i zaključivanje, motoriku i govor. Osmišljene su tako da podstiču decu na aktivno učestvovanje, otkrivanje novih stvari i sticanje trajnijih znanja.</p>
+        <p>U našoj igraonici je veliki naglasak na učenju kroz igru, pa samim tim imamo mnoštvo raznovrsnih igračaka kojima se to može postići. U Igralištu možete pronaći, isprobati, zabaviti se i kupiti pregršt didaktickih igračaka i igara. Zanimljive domine, cik-cak, raznovrsne slagalice, igre zanimanja ili pamćenja, šarene slikovnice, kockice upotpuniće igru vaših mališana, učiniti je kvalitenijom i zabavnijom. Mogu da se igraju samostalno, u paru ili grupi. U toj zajedničkoj igri, mališani će naučiti da budu strpljivi, odlučni i uporni.</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/didakticke-igre-i-igracke/02.jpg" alt="Didaktičke igre i igračke — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/didakticke-igre-i-igracke/03.jpg" alt="Didaktičke igre i igračke — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/didakticke-igre-i-igracke/04.jpg" alt="Didaktičke igre i igračke — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 15,
+    slug: "radionice-na-rodjusima",
+    title: "Radionice na rodjusima",
+    excerpt: "Po čemu vi pamtite vaš rođus? Naši slavljenici po super zabavi uz mnoštvo zanimljivih igrica.",
+    image: "/images/blog/radionice-na-rodjusima/01.jpg",
+    content: `
+      <div>
+        <p>Po čemu vi pamtite vaš rođus? Naši slavljenici po super zabavi uz mnoštvo zanimljivih igrica.</p>
+        <p>Ali, postoji još nešto zbog čega smo drugačiji. Kreativni poklon slavljeniku od njegovih drugara naše rođuse čini zanimljivijim i posebnim. Šarena torta, kutija uspomena, čestitke, pano...sigurno će obradovati vaše mališane i ostati im kao lepa uspomena sa rodjusa.</p>
+        <p>Kreativne radionice su prilagođene uzrastu tako da svi drugari mogu da učestvuju u stvaranju zajedničkog poklona. Mese, crtaju, oblikuju, lepe i uživaju !</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/radionice-na-rodjusima/02.jpg" alt="Radionice na rodjusima — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/radionice-na-rodjusima/03.jpg" alt="Radionice na rodjusima — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/radionice-na-rodjusima/04.jpg" alt="Radionice na rodjusima — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 16,
+    slug: "igraliste-i-kutkovi",
+    title: "Igralište i kutkovi",
+    excerpt: "Kutkovi – Omiljeno mesto za igru su naši, svima dobro poznati, kutkovi. U njima se pretvaramo u kuvare, prodavce, doktore, frizere ili možda čak brze vozače. Kada...",
+    image: "/images/blog/igraliste-i-kutkovi/01.jpg",
+    content: `
+      <div>
+        <p>Kutkovi – Omiljeno mesto za igru su naši, svima dobro poznati, kutkovi. U njima se pretvaramo u kuvare, prodavce, doktore, frizere ili možda čak brze vozače. Kada na pijaci kupimo sve potrebne namirnice, spremni smo da skuvamo ukusan ručak za sve. Posle ručka možemo da nastavimo sa igrom i da, na primer, u lego kutku sagradimo visoku zgradu, kuću za životinje ili kamion za dečaka. Ako nas slučajno zaboli grlo, možemo da se pregledamo kod naših iskusnih malih lekara u ambulanti. Ukoliko ne stignemo da sredimo frizuru i našminkamo se, tu je i naš kutak za ulepšavanje. Lako podnosimo i tople, letnje, dane uz ukusan sladoled koji nas uvek rashladi i osveži.</p>
+        <p>Svaki kutak je poseban i drugačiji, a uz malo mašte svi su podjednako zabavni i originalni.</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/igraliste-i-kutkovi/02.jpg" alt="Igralište i kutkovi — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/igraliste-i-kutkovi/03.jpg" alt="Igralište i kutkovi — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/igraliste-i-kutkovi/04.jpg" alt="Igralište i kutkovi — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 17,
+    slug: "o-igralistu",
+    title: "O Igralištu...",
+    excerpt: "Igralište je mesto nastalo kao ideja da se u njemu deca igraju Didaktinim igrama, uživaju u kreativnim radionicama i uče, stvaraju i maštaju kroz igru. Opremili s...",
+    image: "/images/blog/o-igralistu/01.jpg",
+    content: `
+      <div>
+        <p>Igralište je mesto nastalo kao ideja da se u njemu deca igraju Didaktinim igrama, uživaju u kreativnim radionicama i uče, stvaraju i maštaju kroz igru. Opremili smo ga mnoštvom kutaka, igračaka i materijalima koji nam pomažu u svakodnevnoj zabavi i čine dečiju igru potpunom.</p>
+        <p>Pored toga, u našoj igraonici se nalazi takozvani “mekani deo”, deo obložen strunjačama gde deca mogu da se penju, ljuljaju, trče, skaču bez straha da će se povrediti.</p>
+        <p>Igraonica je uredjena po najvišim bezbednosnim standardima. Naš glavni zadatak je najviši nivo sigurnosti dece kao i najviši nivo higijene. Svakodnevno se dezinfikuje ceo prostor i igračke, kako bi mališani i njihovi roditelji mogli u potpunosti da uživaju u čistom i prozračnom ambijentu.</p>
+        <p>U sklopu igraonice se nalazi i kafić, udoban i topao kutak za odrasle. Tu su i naše vesele i nasmejane devojke, koje su u potpunosti posvećene mališanima i pružaju im odličnu zabavu i nezaboravan provod.</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/o-igralistu/02.jpg" alt="O Igralištu... — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/o-igralistu/03.jpg" alt="O Igralištu... — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/o-igralistu/04.jpg" alt="O Igralištu... — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/o-igralistu/05.jpg" alt="O Igralištu... — slika 5" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 18,
+    slug: "najveci-covek-uvek-ostaje-dete",
+    title: "\"Najveći čovek uvek ostaje dete\"",
+    excerpt: "\"Najveći čovek uvek ostaje dete\". Mi smo to i dokazali.",
+    image: "/images/blog/najveci-covek-uvek-ostaje-dete/01.jpg",
+    content: `
+      <div>
+        <p>&quot;Najveći čovek uvek ostaje dete&quot;. Mi smo to i dokazali.</p>
+        <p>U igraonici uživaju i &quot;veliki&quot; i &quot;mali&quot;. Svako bar na trenutak okružen raznovrsnim igračkama poželi da odleti u detinjstvo.</p>
+        <p>Mame i tate u Igralištu često požele da pecaju,voze,grade,šminkaju se,skaču ili se brzo spuste niz tobogan. U toj igri uživaju i deca.</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/najveci-covek-uvek-ostaje-dete/02.jpg" alt="&quot;Najveći čovek uvek ostaje dete&quot; — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/najveci-covek-uvek-ostaje-dete/03.jpg" alt="&quot;Najveći čovek uvek ostaje dete&quot; — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/najveci-covek-uvek-ostaje-dete/04.jpg" alt="&quot;Najveći čovek uvek ostaje dete&quot; — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 19,
+    slug: "nema-nicega-lepseg-i-iskrenijeg-od-osmeha-deteta",
+    title: "Nema ničega lepšeg i iskrenijeg od osmeha deteta!",
+    excerpt: "Nema ničega lepšeg i iskrenijeg od osmeha deteta! U Igralištu su njihova lica uvek vesela i nasmejana. Svako pronadje za sebe zanimljiv način zabave, omiljenu igr...",
+    image: "/images/blog/nema-nicega-lepseg-i-iskrenijeg-od-osmeha-deteta/01.jpg",
+    content: `
+      <div>
+        <p>Nema ničega lepšeg i iskrenijeg od osmeha deteta! U Igralištu su njihova lica uvek vesela i nasmejana. Svako pronadje za sebe zanimljiv način zabave, omiljenu igračku ili kutak. Nudimo puno raznovrsnih igračaka za devojčice i dečake. Najviše volimo da kuvamo, kupujemo, vozimo, doterujemo se i gradimo. Nekima je ipak zanimljivije da skaču na trambolini,spuštaju se na tobogan,ljuljaju ili uskoče u bazenčić pun loptica.</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/nema-nicega-lepseg-i-iskrenijeg-od-osmeha-deteta/02.jpg" alt="Nema ničega lepšeg i iskrenijeg od osmeha deteta! — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/nema-nicega-lepseg-i-iskrenijeg-od-osmeha-deteta/03.jpg" alt="Nema ničega lepšeg i iskrenijeg od osmeha deteta! — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/nema-nicega-lepseg-i-iskrenijeg-od-osmeha-deteta/04.jpg" alt="Nema ničega lepšeg i iskrenijeg od osmeha deteta! — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 20,
+    slug: "praznicna-carolija-u-igralistu",
+    title: "Praznična Čarolija u Igralištu",
+    excerpt: "Svake godine u Igralištu se posebno pripremamo za dolazak našeg omiljenog deke. Tada je praznična čarolija prisutna u celoj igraonici. Pahulje, pokloni, sjajna je...",
+    image: "/images/blog/praznicna-carolija-u-igralistu/01.jpg",
+    content: `
+      <div>
+        <p>Svake godine u Igralištu se posebno pripremamo za dolazak našeg omiljenog deke. Tada je praznična čarolija prisutna u celoj igraonici. Pahulje, pokloni, sjajna jelka, sneško i još mnogo novogodišnjih detalja nas čini nasmejanim i radosnim u ovom periodu godine.</p>
+        <p>Ove godine se čuveni doček Deda Mraza održava 27.12. sa početkom u 16.30h i 19h. Broj mališana je nažalost ograničen, pa je potrebno prijaviti mališane na vreme.</p>
+        <p>U našu čarobnu bajku će toga dana doći Deda Mraz, doneće nam poklone koje dugo sanjamo, družiti se sa nama i slikaćemo se da sačuvamo dugo ovu uspomenu. Gledaćemo i novogodišnju predstavu prilagodjenu deci od 2 do 9 godina. Najviše volimo da posle toga napravimo super žurkicu! Tada skačemo, djuskamo, pevamo i uživamo.</p>
+        <p>Ako i vi želite da budete deo naše čarolije,slobodno nas pozovite za više informacija.</p>
+        <p>Vaše Igralište</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/praznicna-carolija-u-igralistu/02.jpg" alt="Praznična Čarolija u Igralištu — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/praznicna-carolija-u-igralistu/03.jpg" alt="Praznična Čarolija u Igralištu — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/praznicna-carolija-u-igralistu/04.jpg" alt="Praznična Čarolija u Igralištu — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/praznicna-carolija-u-igralistu/05.jpg" alt="Praznična Čarolija u Igralištu — slika 5" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/praznicna-carolija-u-igralistu/06.png" alt="Praznična Čarolija u Igralištu — slika 6" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 21,
+    slug: "praznici-nam-stizu",
+    title: "Praznici nam stižu...",
+    excerpt: "Praznici u Igralištu su posebno lepi. Slikarka zima nam šara po prozorima, Deda Mraz nam ostavi paketiće ispod jelke, a naši mališani uživaju u toj zimskoj čaroli...",
+    image: "/images/blog/praznici-nam-stizu/01.jpg",
+    content: `
+      <div>
+        <p>Praznici u Igralištu su posebno lepi. Slikarka zima nam šara po prozorima, Deda Mraz nam ostavi paketiće ispod jelke, a naši mališani uživaju u toj zimskoj čaroliji. Igralište se pretvori u topao kutak, okićen svake godine drugačijom čarolijom. Roditelji u našem udobnom kafeu najčešće popiju čaj ili kafu dok se dečica igraju u zimskim kutkovima.</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/praznici-nam-stizu/02.jpg" alt="Praznici nam stižu... — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/praznici-nam-stizu/03.jpg" alt="Praznici nam stižu... — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/praznici-nam-stizu/04.jpg" alt="Praznici nam stižu... — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/praznici-nam-stizu/05.jpg" alt="Praznici nam stižu... — slika 5" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/praznici-nam-stizu/06.png" alt="Praznici nam stižu... — slika 6" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 22,
+    slug: "kod-nas-se-malo-i-radi",
+    title: "Naše vredne ručice...",
+    excerpt: "Trudimo se da podstaknemo dečiju maštu i kreativnost...",
+    image: "/images/blog/kod-nas-se-malo-i-radi/01.png",
+    content: `
+      <div>
+        <p>Trudimo se da podstaknemo dečiju maštu i kreativnost...</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/kod-nas-se-malo-i-radi/02.jpg" alt="Naše vredne ručice... — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
+  {
+    id: 23,
+    slug: "detalji-iz-nase-igraonice",
+    title: "Detalji iz naše igraonice",
+    excerpt: "Uvek pažljivo biramo detalje za naše mališane",
+    image: "/images/blog/detalji-iz-nase-igraonice/01.png",
+    content: `
+      <div>
+        <p>Uvek pažljivo biramo detalje za naše mališane</p>
+      </div>
+      <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <img src="/images/blog/detalji-iz-nase-igraonice/02.jpg" alt="Detalji iz naše igraonice — slika 2" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/detalji-iz-nase-igraonice/03.jpg" alt="Detalji iz naše igraonice — slika 3" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/detalji-iz-nase-igraonice/04.jpg" alt="Detalji iz naše igraonice — slika 4" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/detalji-iz-nase-igraonice/05.jpg" alt="Detalji iz naše igraonice — slika 5" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+        <img src="/images/blog/detalji-iz-nase-igraonice/06.jpg" alt="Detalji iz naše igraonice — slika 6" class="w-full h-auto rounded-xl border shadow-lg object-cover" />
+      </div>
+    `,
+  },
 ];
 export default blogData;

@@ -32,7 +32,7 @@ export default async function BlogPostPage({ params }) {
 
   if (!blog) {
     return (
-      <Layout footerWaveBg="#FFFFFF">
+      <Layout footerWaveBg="#F6F0E6">
         <div className="max-w-3xl mx-auto px-4 py-24 text-center space-y-4">
           <h1 className="font-display text-2xl font-extrabold text-ink">
             Tekst nije pronađen
@@ -49,8 +49,8 @@ export default async function BlogPostPage({ params }) {
   }
 
   return (
-    <Layout footerWaveBg="#F4FAE8">
-      <article className="py-12 sm:py-16 bg-white">
+    <Layout footerWaveBg="#EDE3D4">
+      <article className="py-12 sm:py-16 bg-cream">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             href="/blog"

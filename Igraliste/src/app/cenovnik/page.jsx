@@ -64,7 +64,7 @@ const birthdaySlots = [
     slots: ["11:30 – 13:30 h", "14:00 – 16:00 h", "16:30 – 18:30 h"],
     price: "23.000 RSD",
     tag: "Najpopularnije",
-    badgeClass: "bg-berry-500 text-white",
+    badgeClass: "bg-tealbrand-500 text-white",
     featured: true,
   },
   {
@@ -78,9 +78,9 @@ const birthdaySlots = [
 
 export default function CenovnikPage() {
   return (
-    <Layout footerWaveBg="#FFFFFF">
-      {/* Header Band (Fresh Aqua Teal) */}
-      <section className="bg-tealbrand-50 pt-14 pb-12 sm:pt-20 sm:pb-16">
+    <Layout footerWaveBg="#FAF7F2">
+      {/* Header Band */}
+      <section className="bg-cream-dark pt-14 pb-12 sm:pt-20 sm:pb-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
             AKTUELNI CENOVNIK
@@ -100,14 +100,14 @@ export default function CenovnikPage() {
           <div className="flex flex-wrap justify-center gap-3 pt-3">
             <a
               href="tel:+381695547039"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-sm sm:text-[15px] transition-colors shadow-sm"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-[15px] transition-colors shadow-sm"
             >
               <FaPhoneAlt className="text-xs" />
               <span>Pozovite: 069/5547-039</span>
             </a>
             <a
               href="viber://chat?number=%2B381695547039"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-[15px] transition-colors shadow-sm"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white hover:bg-tealbrand-50 text-ink border-2 border-tealbrand-200 font-bold text-sm sm:text-[15px] transition-colors shadow-sm"
             >
               <FaViber className="text-base" />
               <span>Pitajte na Viber</span>
@@ -115,10 +115,10 @@ export default function CenovnikPage() {
           </div>
         </div>
       </section>
-      <WaveTop fill="#FFFFFF" bg="#ECFAF8" />
+      <WaveTop fill="#FAF7F2" bg="#F1E7DA" />
 
       {/* Ponude za dečiji užitak (White) */}
-      <section className="py-14 sm:py-16 bg-white">
+      <section className="py-14 sm:py-16 bg-cream">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-4 mb-10">
             <span className="w-14 h-14 rounded-2xl bg-tealbrand-50 text-tealbrand-600 border-2 border-tealbrand-200 flex items-center justify-center text-xl shrink-0">
@@ -162,15 +162,15 @@ export default function CenovnikPage() {
       </section>
 
       {/* Proslava rođendana (Warm Sunny Yellow band) */}
-      <WaveTop fill="#FFFBEB" bg="#FFFFFF" />
-      <section className="py-14 sm:py-20 bg-sunny-50">
+      <WaveTop fill="#F1E7DA" bg="#FAF7F2" />
+      <section className="py-14 sm:py-20 bg-cream-dark">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-4 mb-10">
-            <span className="w-14 h-14 rounded-2xl bg-white text-berry-500 border-2 border-berry-200 flex items-center justify-center text-xl shrink-0 shadow-sm">
+            <span className="w-14 h-14 rounded-2xl bg-white text-tealbrand-600 border-2 border-tealbrand-200 flex items-center justify-center text-xl shrink-0 shadow-sm">
               <FaBirthdayCake />
             </span>
             <div>
-              <p className="text-berry-500 text-xs font-extrabold uppercase tracking-[0.22em]">
+              <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
                 PROSLAVE ZATVORENOG TIPA
               </p>
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
@@ -209,7 +209,7 @@ export default function CenovnikPage() {
                 key={slot.title}
                 className={`rounded-3xl p-7 border flex flex-col justify-between gap-6 bg-white ${
                   slot.featured
-                    ? "border-berry-500 shadow-md ring-2 ring-berry-100"
+                    ? "border-tealbrand-500 shadow-md ring-2 ring-tealbrand-100"
                     : "border-gray-100 shadow-sm"
                 }`}
               >
@@ -241,7 +241,7 @@ export default function CenovnikPage() {
 
                 <div className="pt-4 border-t border-gray-100 space-y-4">
                   <div>
-                    <p className="font-display text-3xl font-extrabold text-berry-500">
+                    <p className="font-display text-3xl font-extrabold text-tealbrand-600">
                       {slot.price}
                     </p>
                     <p className="text-xs text-ink-muted mt-0.5">
@@ -250,7 +250,7 @@ export default function CenovnikPage() {
                   </div>
                   <a
                     href="tel:+381695547039"
-                    className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-sm transition-colors"
+                    className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm transition-colors"
                   >
                     <FaPhoneAlt className="text-xs" />
                     <span>Pozovite za termin</span>
@@ -264,7 +264,7 @@ export default function CenovnikPage() {
 
       <PreFooterCta
         surface="white"
-        topWaveBg="#FFFBEB"
+        topWaveBg="#F1E7DA"
         eyebrow="PROVERITE SLOBODAN TERMIN"
         heading={
           <>

@@ -1,14 +1,10 @@
+import Link from "next/link";
 import Layout from "../../components/Layout/Layout.jsx";
 import Carousel from "../../components/CarouselHome/Carousel.jsx";
 import TextComponent from "../../components/TextComponent/TextComponent.jsx";
-import ImageGallery from "../../components/4ImagesComponent/ImageGallery.jsx";
 import PreFooterCta from "../../components/PreFooterCta/PreFooterCta.jsx";
 import Cat1 from "../../assets/Rodjendaonica/rodjendaonica-cat1.jpeg";
 import Cat2 from "../../assets/Rodjendaonica/rodjendaonica-cat2.jpeg";
-import rodjendaonica1 from "../../assets/Rodjendaonica/rodjendaonica1.jpeg";
-import rodjendaonica2 from "../../assets/Rodjendaonica/rodjendaonica2.jpeg";
-import rodjendaonica3 from "../../assets/Rodjendaonica/rodjendaonica3.jpeg";
-import rodjendaonica4 from "../../assets/Rodjendaonica/rodjendaonica4.jpeg";
 import { FaUsers, FaChild, FaLock, FaUtensils } from "react-icons/fa";
 
 export const metadata = {
@@ -51,31 +47,27 @@ export default function RodjendaonicaPage() {
     "Hranu i torte posetioci mogu sami da obezbede, ili pak kompletnu organizaciju posluženja mogu prepustiti nama i našim saradnicima.",
   ];
 
-  const images = [
+  const previewPhotos = [
     {
-      src: rodjendaonica1.src,
+      src: "/images/galerija/rodjendaonica/igraliste-rodjendaonica-01.jpg",
       alt: "Proslava rođendana u Igralištu 1",
-      caption: "Prolećne proslave",
     },
     {
-      src: rodjendaonica2.src,
+      src: "/images/galerija/rodjendaonica/igraliste-rodjendaonica-02.jpg",
       alt: "Proslava rođendana u Igralištu 2",
-      caption: "Letnje proslave",
     },
     {
-      src: rodjendaonica3.src,
+      src: "/images/galerija/rodjendaonica/igraliste-rodjendaonica-03.jpg",
       alt: "Proslava rođendana u Igralištu 3",
-      caption: "Jesenje proslave",
     },
     {
-      src: rodjendaonica4.src,
+      src: "/images/galerija/rodjendaonica/igraliste-rodjendaonica-04.jpg",
       alt: "Proslava rođendana u Igralištu 4",
-      caption: "Zimske proslave",
     },
   ];
 
   return (
-    <Layout footerWaveBg="#F4FAE8">
+    <Layout footerWaveBg="#F1E7DA">
       <Carousel
         compact
         eyebrow="Rođendaonica · Zatvoren tip"
@@ -88,7 +80,7 @@ export default function RodjendaonicaPage() {
       />
 
       {/* Colorful Quick Facts */}
-      <section className="py-14 bg-white">
+      <section className="py-14 bg-cream">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             {partyFacts.map((fact) => {
@@ -125,12 +117,45 @@ export default function RodjendaonicaPage() {
         surface="berry"
       />
 
-      <ImageGallery
-        eyebrow="ATMOSFERA SA PROSLAVA"
-        title="Naši drugari su se ovako proveli"
-        images={images}
-        className="bg-white"
-      />
+      {/* Clean Birthday Gallery Preview */}
+      <section className="py-14 sm:py-20 bg-cream">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-2xl mx-auto mb-10 space-y-3">
+            <p className="text-tealbrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
+              ATMOSFERA SA PROSLAVA
+            </p>
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-ink">
+              Naši drugari su se ovako proveli
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
+            {previewPhotos.map((photo) => (
+              <Link
+                key={photo.src}
+                href="/galerija/nasa-rodjendaonica"
+                className="group overflow-hidden rounded-2xl sm:rounded-3xl bg-gray-100 shadow-sm hover:shadow-md border border-gray-100 transition-shadow aspect-[4/3]"
+              >
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </Link>
+            ))}
+          </div>
+
+          <div className="mt-10 text-center">
+            <Link
+              href="/galerija/nasa-rodjendaonica"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-base transition-colors shadow-sm"
+            >
+              <span>Pogledaj sve fotografije sa rođendana (25)</span>
+              <span>→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
 
       <PreFooterCta
         eyebrow="ROĐENDANI VEĆ OD 18.000 RSD"

@@ -28,8 +28,8 @@ const specialEvents = [
     cover: specijalni1.src,
     accentBorder: "border-t-berry-500",
     badgeClass: "bg-berry-50 text-berry-500",
-    headerBg: "bg-berry-50",
-    headerWave: "#FDF2F8",
+    headerBg: "bg-cream-dark",
+    headerWave: "#F1E7DA",
     images: [
       specijalni1,
       specijalni2,
@@ -54,8 +54,8 @@ const specialEvents = [
     cover: dedamraz1.src,
     accentBorder: "border-t-tealbrand-500",
     badgeClass: "bg-tealbrand-50 text-tealbrand-600",
-    headerBg: "bg-tealbrand-50",
-    headerWave: "#ECFAF8",
+    headerBg: "bg-cream-dark",
+    headerWave: "#F1E7DA",
     images: [
       dedamraz1,
       dedamraz2,

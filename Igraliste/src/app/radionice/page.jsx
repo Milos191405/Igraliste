@@ -1,14 +1,10 @@
+import Link from "next/link";
 import Layout from "../../components/Layout/Layout.jsx";
 import Carousel from "../../components/CarouselHome/Carousel.jsx";
 import TextComponent from "../../components/TextComponent/TextComponent.jsx";
-import ImageGallery from "../../components/4ImagesComponent/ImageGallery.jsx";
 import PreFooterCta from "../../components/PreFooterCta/PreFooterCta.jsx";
 import jelen from "../../assets/Radionice/jelen.webp";
 import zec from "../../assets/Radionice/zec.webp";
-import radionice1 from "../../assets/Radionice/radionice1.webp";
-import radionice2 from "../../assets/Radionice/radionice2.webp";
-import radionice3 from "../../assets/Radionice/radionice3.webp";
-import radionice4 from "../../assets/Radionice/radionice4.webp";
 import { FaFacebook, FaInstagram } from "react-icons/fa";
 
 export const metadata = {
@@ -24,31 +20,27 @@ export default function RadionicePage() {
     "Cilj je da se kod mališana, od najranijeg uzrasta, razvija kreativnost i fina motorika, te da se podstiče mašta i uživanje u stvaralačkoj igri.",
   ];
 
-  const images = [
+  const previewPhotos = [
     {
-      src: radionice1.src,
-      alt: "Radionica Mali kuvari",
-      caption: "Mali kuvari",
+      src: "/images/galerija/radionice/igraliste-radionice-01.jpg",
+      alt: "Kreativna radionica u Igralištu 1",
     },
     {
-      src: radionice2.src,
-      alt: "Radionica Naše more",
-      caption: "Naše more",
+      src: "/images/galerija/radionice/igraliste-radionice-02.jpg",
+      alt: "Kreativna radionica u Igralištu 2",
     },
     {
-      src: radionice3.src,
-      alt: "Radionica Zrno po zrno",
-      caption: "Zrno po zrno...",
+      src: "/images/galerija/radionice/igraliste-radionice-03.jpg",
+      alt: "Kreativna radionica u Igralištu 3",
     },
     {
-      src: radionice4.src,
-      alt: "Novogodišnja radionica",
-      caption: "Novogodišnja",
+      src: "/images/galerija/radionice/igraliste-radionice-04.jpg",
+      alt: "Kreativna radionica u Igralištu 4",
     },
   ];
 
   return (
-    <Layout footerWaveBg="#F4FAE8">
+    <Layout footerWaveBg="#F1E7DA">
       <Carousel
         compact
         eyebrow="Za male stvaraoce"
@@ -61,7 +53,7 @@ export default function RadionicePage() {
       />
 
       {/* Instagram & Facebook Schedule Note */}
-      <section className="py-12 bg-white">
+      <section className="py-12 bg-cream">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <div className="space-y-1.5">
             <p className="text-limebrand-600 text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em]">
@@ -107,12 +99,45 @@ export default function RadionicePage() {
         surface="teal"
       />
 
-      <ImageGallery
-        eyebrow="GALERIJA RADIONICA"
-        title="Kako smo bili kreativni"
-        images={images}
-        className="bg-white"
-      />
+      {/* Clean Workshops Gallery Preview */}
+      <section className="py-14 sm:py-20 bg-cream">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-2xl mx-auto mb-10 space-y-3">
+            <p className="text-tealbrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
+              GALERIJA RADIONICA
+            </p>
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-ink">
+              Kako smo bili kreativni
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
+            {previewPhotos.map((photo) => (
+              <Link
+                key={photo.src}
+                href="/galerija/nase-radionice"
+                className="group overflow-hidden rounded-2xl sm:rounded-3xl bg-gray-100 shadow-sm hover:shadow-md border border-gray-100 transition-shadow aspect-[4/3]"
+              >
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </Link>
+            ))}
+          </div>
+
+          <div className="mt-10 text-center">
+            <Link
+              href="/galerija/nase-radionice"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-base transition-colors shadow-sm"
+            >
+              <span>Pogledaj sve fotografije sa radionica (9)</span>
+              <span>→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
 
       <PreFooterCta
         eyebrow="PRIJAVITE SVOG MALIŠANA"

@@ -1,4 +1,4 @@
-export function WaveBottom({ fill = "#FFFFFF", className = "" }) {
+export function WaveBottom({ fill = "#FAF7F2", className = "" }) {
   return (
     <div
       className={`w-full overflow-hidden leading-none pointer-events-none select-none ${className}`}
@@ -18,7 +18,7 @@ export function WaveBottom({ fill = "#FFFFFF", className = "" }) {
   );
 }
 
-export function WaveTop({ fill = "#F4EBE5", bg = "#FFFFFF", className = "" }) {
+export function WaveTop({ fill = "#F1E7DA", bg = "#FAF7F2", className = "" }) {
   return (
     <div
       className={`w-full overflow-hidden leading-none pointer-events-none select-none ${className}`}

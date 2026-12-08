@@ -28,7 +28,7 @@ const slides = [
   },
 ];
 
-export default function SaidAboutUs() {
+export default function SaidAboutUs({ showBottomWave = true }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
   const intervalIdRef = useRef(null);
@@ -62,11 +62,11 @@ export default function SaidAboutUs() {
 
   return (
     <div className="w-full">
-      <WaveTop fill="#FDF2F8" bg="#FFFFFF" />
-      <section className="py-14 sm:py-20 bg-berry-50">
+      <WaveTop fill="#F1E7DA" bg="#FAF7F2" />
+      <section className="py-14 sm:py-20 bg-cream-dark">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10 space-y-3">
-            <p className="text-berry-500 text-sm font-extrabold uppercase tracking-[0.18em]">
+            <p className="text-tealbrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
               Google ocena 4,8 · 700+ recenzija
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-ink">
@@ -75,7 +75,7 @@ export default function SaidAboutUs() {
           </div>
 
           <div
-            className="bg-white rounded-3xl p-7 sm:p-11 shadow-sm border-2 border-berry-100"
+            className="bg-white rounded-3xl p-7 sm:p-11 shadow-sm border-2 border-tealbrand-100"
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
           >
@@ -89,7 +89,7 @@ export default function SaidAboutUs() {
               <p className="text-ink-muted text-base sm:text-[17px] leading-relaxed max-w-2xl">
                 “{slides[currentIndex].text}”
               </p>
-              <p className="mt-5 font-display font-extrabold text-berry-500 text-base">
+              <p className="mt-5 font-display font-extrabold text-tealbrand-600 text-base">
                 — {slides[currentIndex].author}
               </p>
             </div>
@@ -100,7 +100,7 @@ export default function SaidAboutUs() {
                 type="button"
                 onClick={prevSlide}
                 aria-label="Prethodni utisak"
-                className="w-10 h-10 rounded-full border border-gray-200 hover:border-berry-500 hover:text-berry-500 flex items-center justify-center text-ink transition-colors"
+                className="w-10 h-10 rounded-full border border-gray-200 hover:border-tealbrand-500 hover:text-tealbrand-600 flex items-center justify-center text-ink transition-colors"
               >
                 <BsChevronLeft />
               </button>
@@ -114,8 +114,8 @@ export default function SaidAboutUs() {
                     aria-label={`Utisak ${index + 1}`}
                     className={`h-2.5 rounded-full transition-all ${
                       index === currentIndex
-                        ? "w-7 bg-berry-500"
-                        : "w-2.5 bg-berry-200 hover:bg-berry-500/60"
+                        ? "w-7 bg-tealbrand-500"
+                        : "w-2.5 bg-tealbrand-200 hover:bg-tealbrand-500/60"
                     }`}
                   />
                 ))}
@@ -125,7 +125,7 @@ export default function SaidAboutUs() {
                 type="button"
                 onClick={nextSlide}
                 aria-label="Sledeći utisak"
-                className="w-10 h-10 rounded-full border border-gray-200 hover:border-berry-500 hover:text-berry-500 flex items-center justify-center text-ink transition-colors"
+                className="w-10 h-10 rounded-full border border-gray-200 hover:border-tealbrand-500 hover:text-tealbrand-600 flex items-center justify-center text-ink transition-colors"
               >
                 <BsChevronRight />
               </button>
@@ -133,7 +133,7 @@ export default function SaidAboutUs() {
           </div>
         </div>
       </section>
-      <WaveTop fill="#FFFFFF" bg="#FDF2F8" />
+      {showBottomWave && <WaveTop fill="#FAF7F2" bg="#F1E7DA" />}
     </div>
   );
 }

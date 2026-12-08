@@ -19,9 +19,9 @@ export const metadata = {
 
 export default function KontaktPage() {
   return (
-    <Layout footerWaveBg="#FFFFFF">
-      {/* Header Band (Fresh Aqua Teal) */}
-      <section className="bg-tealbrand-50 pt-14 pb-12 sm:pt-20 sm:pb-16">
+    <Layout footerWaveBg="#FAF7F2">
+      {/* Header Band */}
+      <section className="bg-cream-dark pt-14 pb-12 sm:pt-20 sm:pb-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink">
             Tu smo za sva vaša pitanja
@@ -33,10 +33,10 @@ export default function KontaktPage() {
           </p>
         </div>
       </section>
-      <WaveTop fill="#FFFFFF" bg="#ECFAF8" />
+      <WaveTop fill="#FAF7F2" bg="#F1E7DA" />
 
       {/* Direct Contact Cards (White) */}
-      <section className="py-14 bg-white">
+      <section className="py-14 bg-cream">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             <a

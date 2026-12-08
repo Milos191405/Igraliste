@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Layout from "../components/Layout/Layout.jsx";
 import Meda from "../assets/Home/meda-igraliste.webp";
 import Panda from "../assets/Home/panda-igraliste.webp";
@@ -5,12 +6,8 @@ import SaidAboutUs from "../components/SaidAboutUs/SaidAboutUs.jsx";
 import Carousel from "../components/CarouselHome/Carousel.jsx";
 import BlogPostHome from "../components/blogComponents/BlogPostHome.jsx";
 import TextComponent from "../components/TextComponent/TextComponent.jsx";
-import ImageGallery from "../components/4ImagesComponent/ImageGallery.jsx";
+import PhotoCarousel from "../components/PhotoCarousel/PhotoCarousel.jsx";
 import PreFooterCta from "../components/PreFooterCta/PreFooterCta.jsx";
-import RodjendaniGalerija from "../components/Galerie/galerija-torta.webp";
-import IgraonicaGalerija from "../components/Galerie/galerija-nasaigraonica.webp";
-import SpecijalniDogadjajiGalerija from "../components/Galerie/galerija-specijalni-dogadjaji.webp";
-import RadionicaGalerija from "../components/Galerie/galerija-radionica.webp";
 import {
   FaBirthdayCake,
   FaCoffee,
@@ -53,35 +50,8 @@ export default function HomePage() {
     "Prostor je klimatizovan, postoji i odvojen deo namenjen pušačima, a za najmlađe i deo za presvlačenje.",
   ];
 
-  const images = [
-    {
-      src: RodjendaniGalerija.src,
-      alt: "Naša rođendaonica",
-      caption: "Naša rođendaonica",
-      link: "/rodjendaonica",
-    },
-    {
-      src: IgraonicaGalerija.src,
-      alt: "Naša igraonica",
-      caption: "Naša igraonica",
-      link: "/galerija",
-    },
-    {
-      src: SpecijalniDogadjajiGalerija.src,
-      alt: "Naši specijalni događaji",
-      caption: "Naši specijalni događaji",
-      link: "/nasi-specijalni-dogadjaji",
-    },
-    {
-      src: RadionicaGalerija.src,
-      alt: "Naše radionice",
-      caption: "Naše radionice",
-      link: "/radionice",
-    },
-  ];
-
   return (
-    <Layout footerWaveBg="#F4FAE8">
+    <Layout footerWaveBg="#FAF7F2">
       <Carousel
         eyebrow="4,8 Google ocena · Novi Sad"
         title="Mesto za bezbrižnu igru i rođendane koji se pamte"
@@ -93,7 +63,7 @@ export default function HomePage() {
       />
 
       {/* Highlights Band (Kofer scale: large 108px/144px circular badges & generous typography) */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-16 sm:py-24 bg-cream">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-3">
             <p className="text-tealbrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
@@ -143,23 +113,44 @@ export default function HomePage() {
         surface="teal"
       />
 
-      {/* Categories / Gallery Band (White, colorful top borders) */}
-      <ImageGallery
-        eyebrow="Zavirite u Igralište"
-        title="Zašto smo posebni"
-        subtitle="Istražite naš prostor, proslave rođendana, kreativne radionice i maskenbale"
-        images={images}
-        className="bg-white"
-      />
+      {/* Gallery Preview Carousel (Kofer-style clean photo showcase) */}
+      <section className="py-16 sm:py-24 bg-cream">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12 space-y-3">
+            <p className="text-tealbrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
+              Zavirite u Igralište
+            </p>
+            <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-ink">
+              Pogledajte našu igraonicu i proslave
+            </h2>
+            <p className="text-ink-muted text-base sm:text-lg leading-7">
+              Trenuci igre, druženja, kreativnih radionica i dečijih rođendana
+              iz našeg prostora.
+            </p>
+          </div>
 
-      {/* Testimonials Band (Soft Berry Pink with waves) */}
-      <SaidAboutUs />
+          <PhotoCarousel />
 
-      {/* Blog Preview Band (White) */}
-      <BlogPostHome title="Sa našeg bloga" />
+          <div className="mt-10 text-center">
+            <Link
+              href="/galerija"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-base transition-colors shadow-sm"
+            >
+              <span>Pogledaj celu galeriju</span>
+              <span>→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
 
-      {/* Pre-Footer CTA Band */}
-      <PreFooterCta />
+      {/* Testimonials Band */}
+      <SaidAboutUs showBottomWave={false} />
+
+      {/* Blog Preview Band — privremeno isključeno dok se ne dodaju novi tekstovi */}
+      {/* <BlogPostHome title="Sa našeg bloga" /> */}
+
+      {/* Pre-Footer CTA Band (alternates cleanly to cream #FAF7F2 after sand #F1E7DA) */}
+      <PreFooterCta surface="white" topWaveBg="#F1E7DA" />
     </Layout>
   );
 }

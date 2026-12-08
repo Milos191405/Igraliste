@@ -8,7 +8,7 @@ function LastBlog({ title = "Najnoviji tekst", className = "" }) {
   if (!latest) return null;
 
   return (
-    <section className={`py-14 bg-white ${className}`}>
+    <section className={`py-14 bg-cream ${className}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="space-y-2 mb-8">
           <p className="text-berry-500 text-xs font-extrabold uppercase tracking-[0.22em]">

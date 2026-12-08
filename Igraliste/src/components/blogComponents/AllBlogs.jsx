@@ -5,7 +5,7 @@ function AllBlogs() {
   const otherBlogs = [...blogData].sort((a, b) => b.id - a.id).slice(1);
 
   return (
-    <section className="py-12 bg-white">
+    <section className="py-12 bg-cream">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="space-y-2 mb-8">
           <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">

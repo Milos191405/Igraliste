@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function NasiSpecijalniDogadjajiPage() {
   return (
-    <Layout footerWaveBg="#F4FAE8">
+    <Layout footerWaveBg="#EDE3D4">
       {/* Header Band */}
       <section className="bg-berry-50 pt-14 pb-12 sm:pt-20 sm:pb-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
@@ -34,10 +34,10 @@ export default function NasiSpecijalniDogadjajiPage() {
           </p>
         </div>
       </section>
-      <WaveTop fill="#FFFFFF" bg="#FDF2F8" />
+      <WaveTop fill="#F6F0E6" bg="#F3E8E2" />
 
       {/* Album Cards Grid */}
-      <section className="py-14 sm:py-20 bg-white">
+      <section className="py-14 sm:py-20 bg-cream">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {specialEvents.map((album) => (

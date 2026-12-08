@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function BlogPage() {
   return (
-    <Layout footerWaveBg="#F4FAE8">
+    <Layout footerWaveBg="#EDE3D4">
       <section className="bg-tealbrand-50 pt-14 pb-12 sm:pt-20 sm:pb-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
           <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
@@ -27,7 +27,7 @@ export default function BlogPage() {
           </p>
         </div>
       </section>
-      <WaveTop fill="#FFFFFF" bg="#ECFAF8" />
+      <WaveTop fill="#F6F0E6" bg="#EAEFE9" />
 
       <LastBlog title="Naš najnoviji tekst" />
       <AllBlogs />

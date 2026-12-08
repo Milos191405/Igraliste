@@ -28,7 +28,7 @@ export default async function SpecialEventAlbumPage({ params }) {
 
   if (!album) {
     return (
-      <Layout footerWaveBg="#FFFFFF">
+      <Layout footerWaveBg="#F6F0E6">
         <div className="max-w-3xl mx-auto px-4 py-24 text-center space-y-4">
           <h1 className="font-display text-2xl font-extrabold text-ink">
             Album nije pronađen
@@ -45,7 +45,7 @@ export default async function SpecialEventAlbumPage({ params }) {
   }
 
   return (
-    <Layout footerWaveBg="#F4FAE8">
+    <Layout footerWaveBg="#EDE3D4">
       <section className={`${album.headerBg} pt-14 pb-12 sm:pt-20 sm:pb-16`}>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
           <Link
@@ -65,9 +65,9 @@ export default async function SpecialEventAlbumPage({ params }) {
           </p>
         </div>
       </section>
-      <WaveTop fill="#FFFFFF" bg={album.headerWave} />
+      <WaveTop fill="#F6F0E6" bg={album.headerWave} />
 
-      <section className="py-14 sm:py-16 bg-white">
+      <section className="py-14 sm:py-16 bg-cream">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {album.images.map((img, idx) => (

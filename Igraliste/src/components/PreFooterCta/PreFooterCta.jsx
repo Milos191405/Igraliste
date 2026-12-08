@@ -7,8 +7,9 @@ export default function PreFooterCta({
   subtitle = "Pozovite nas da proverimo slobodan termin ili pogledajte naš cenovnik.",
   secondaryLabel = "Pogledaj cenovnik",
   secondaryHref = "/cenovnik",
-  topWaveBg = "#FFFFFF",
-  surface = "lime",
+  topWaveBg = "#FAF7F2",
+  surface = "sand",
+  ctaClassName = "bg-tealbrand-500 hover:bg-tealbrand-600",
 }) {
   const isExternalSecondary =
     secondaryHref?.startsWith("http") ||
@@ -17,15 +18,15 @@ export default function PreFooterCta({
     secondaryHref?.startsWith("mailto:");
 
   const isWhite = surface === "white";
-  const waveFill = isWhite ? "#FFFFFF" : "#F4FAE8";
-  const sectionBg = isWhite ? "bg-white" : "bg-limebrand-50";
+  const waveFill = isWhite ? "#FAF7F2" : "#F1E7DA";
+  const sectionBg = isWhite ? "bg-cream" : "bg-cream-dark";
 
   return (
     <div className="w-full">
       <WaveTop fill={waveFill} bg={topWaveBg} />
       <section className={`${sectionBg} py-16 sm:py-20`}>
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-          <p className="text-limebrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
+          <p className="text-tealbrand-600 text-sm font-extrabold uppercase tracking-[0.18em]">
             {eyebrow}
           </p>
           <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-ink leading-snug">
@@ -37,7 +38,7 @@ export default function PreFooterCta({
           <div className="flex flex-wrap justify-center gap-3 pt-3">
             <a
               href="tel:+381695547039"
-              className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-sm sm:text-base transition-colors shadow-sm"
+              className={`inline-flex items-center justify-center px-7 py-3.5 rounded-full ${ctaClassName} text-white font-bold text-sm sm:text-base transition-colors shadow-sm`}
             >
               Pozovite: 069/5547-039
             </a>

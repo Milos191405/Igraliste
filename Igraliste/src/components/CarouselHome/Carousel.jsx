@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { FaPhoneAlt, FaStar } from "react-icons/fa";
 import { WaveBottom } from "../WaveDivider/WaveDivider";
-import Igraliste1 from "../../assets/Home/Igraliste1.jpg";
 
 function Hero({
   eyebrow = "IGRAONICA IGRALIŠTE · NOVI SAD",
@@ -9,11 +8,12 @@ function Hero({
   subtitle = "",
   ctaLabel = "Pogledaj cenovnik",
   ctaHref = "/cenovnik",
+  ctaClassName = "bg-tealbrand-500 hover:bg-tealbrand-600",
   secondaryLabel = "",
   secondaryHref = "",
   compact = false,
-  waveFill = "#FFFFFF",
-  image = Igraliste1,
+  waveFill = "#FAF7F2",
+  image = "/images/hero-igraliste.jpg",
   imageAlt = "Dečija igraonica i rođendaonica Igralište Novi Sad",
 }) {
   const imageSrc = typeof image === "string" ? image : image?.src;
@@ -26,16 +26,17 @@ function Hero({
           : "min-h-[520px] pb-24 pt-20 sm:min-h-[620px] sm:pb-24 sm:pt-24 lg:min-h-[680px]"
       }`}
     >
-      {/* Full-bleed Static Hero Photo */}
+      {/* Full-bleed Static Hero Photo — subtle warm golden tint to harmonize with cream/sand palette */}
       <img
         src={imageSrc}
         alt={imageAlt}
         fetchPriority="high"
-        className="absolute inset-0 w-full h-full object-cover object-[center_45%]"
+        className="absolute inset-0 w-full h-full object-cover object-[center_45%] sepia-[0.12] saturate-[1.06] brightness-[1.01]"
       />
+      <div className="absolute inset-0 bg-[#E6C48B]/10 pointer-events-none" />
 
-      {/* Responsive Scrim: uniform soft dark on mobile so full-width text pops; left-only gradient on desktop */}
-      <div className="absolute inset-0 bg-[#1E2B37]/55 md:bg-transparent md:bg-gradient-to-r md:from-[#1E2B37]/60 md:via-[#1E2B37]/25 md:to-transparent" />
+      {/* Responsive Scrim: warm deep contrast so white text is super crisp */}
+      <div className="absolute inset-0 bg-[#1F272B]/55 md:bg-transparent md:bg-gradient-to-r md:from-[#1F272B]/65 md:via-[#1F272B]/30 md:to-transparent" />
 
       {/* Bottom-Left Aligned Hero Copy */}
       {title && (
@@ -60,7 +61,7 @@ function Hero({
                 {ctaLabel && (
                   <Link
                     href={ctaHref}
-                    className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-base sm:text-lg transition-colors shadow-lg"
+                    className={`inline-flex items-center justify-center px-8 py-4 rounded-full ${ctaClassName} text-white font-bold text-base sm:text-lg transition-colors shadow-lg`}
                   >
                     {ctaLabel}
                   </Link>

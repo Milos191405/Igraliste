@@ -6,7 +6,7 @@ function BlogPostHome({ title = "Sa našeg bloga", className = "" }) {
   const lastThreeBlogs = [...blogData].sort((a, b) => b.id - a.id).slice(0, 3);
 
   return (
-    <section className={`py-14 sm:py-20 bg-white ${className}`}>
+    <section className={`py-14 sm:py-20 bg-cream ${className}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div className="space-y-2.5">

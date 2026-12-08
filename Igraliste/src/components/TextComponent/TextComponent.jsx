@@ -13,19 +13,14 @@ function TextComponent({
   const rightSrc = typeof rightImage === "string" ? rightImage : rightImage?.src;
 
   const isColored = surface !== "white";
-  const waveColor = surface === "berry" ? "#FDF2F8" : "#ECFAF8";
-  const bgClass =
-    surface === "berry"
-      ? "bg-berry-50"
-      : surface === "teal"
-      ? "bg-tealbrand-50"
-      : "bg-white";
+  const waveColor = "#F1E7DA";
+  const bgClass = isColored ? "bg-cream-dark" : "bg-cream";
   const eyebrowClass =
     surface === "berry" ? "text-berry-500" : "text-tealbrand-600";
 
   return (
     <div className="w-full">
-      {isColored && <WaveTop fill={waveColor} bg="#FFFFFF" />}
+      {isColored && <WaveTop fill={waveColor} bg="#FAF7F2" />}
       <section className={`py-16 sm:py-24 ${bgClass}`}>
         <div className="w-full max-w-[1600px] mx-auto px-5 sm:px-10 lg:px-14 xl:px-20">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-10 xl:gap-14">
@@ -70,7 +65,7 @@ function TextComponent({
           </div>
         </div>
       </section>
-      {isColored && <WaveTop fill="#FFFFFF" bg={waveColor} />}
+      {isColored && <WaveTop fill="#FAF7F2" bg={waveColor} />}
     </div>
   );
 }
