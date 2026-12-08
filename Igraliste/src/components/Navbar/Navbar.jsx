@@ -87,7 +87,7 @@ function Navbar() {
           <button
             type="button"
             onClick={() => setNav((prev) => !prev)}
-            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-ink hover:text-berry-500 transition-colors"
+            className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl text-ink hover:text-tealbrand-600 transition-colors"
             aria-controls="mobile-menu"
             aria-expanded={nav}
             aria-label={nav ? "Zatvori meni" : "Otvori meni"}
@@ -117,7 +117,7 @@ function Navbar() {
             <a
               href="tel:+381695547039"
               aria-label="Pozovite Igralište"
-              className="text-berry-500 hover:text-berry-600 p-1"
+              className="text-tealbrand-600 hover:text-tealbrand-500 p-1"
             >
               <FaPhoneAlt className="size-5" />
             </a>
@@ -126,7 +126,7 @@ function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="text-ink hover:text-berry-500 p-1"
+              className="text-ink hover:text-tealbrand-600 p-1"
             >
               <FaInstagram className="size-6" />
             </a>
@@ -162,7 +162,7 @@ function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="w-10 h-10 rounded-full bg-cream-dark text-ink hover:bg-berry-500 hover:text-white flex items-center justify-center transition-colors"
+              className="w-10 h-10 rounded-full bg-cream-dark text-ink hover:bg-tealbrand-500 hover:text-white flex items-center justify-center transition-colors"
             >
               <FaInstagram className="size-5" />
             </a>
@@ -198,7 +198,7 @@ function Navbar() {
             <button
               type="button"
               onClick={() => setNav(false)}
-              className="inline-flex items-center justify-center w-11 h-11 rounded-xl text-ink hover:text-berry-500 transition-colors"
+              className="inline-flex items-center justify-center w-11 h-11 rounded-xl text-ink hover:text-tealbrand-600 transition-colors"
               aria-label="Zatvori meni"
             >
               <FaTimes className="size-6" />
@@ -231,8 +231,8 @@ function Navbar() {
                     onClick={() => setNav(false)}
                     className={`inline-block rounded-full px-7 py-2 transition-colors ${
                       isActive
-                        ? "bg-white text-berry-500 shadow-sm"
-                        : "text-ink hover:text-berry-500"
+                        ? "bg-white text-tealbrand-600 shadow-sm"
+                        : "text-ink hover:text-tealbrand-600"
                     }`}
                   >
                     {label}
@@ -259,9 +259,9 @@ function Navbar() {
               </a>
               <a
                 href="viber://chat?number=%2B381695547039"
-                className="flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-tealbrand-500 text-white font-bold text-sm"
+                className="flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-white text-ink border-2 border-tealbrand-200 font-bold text-sm"
               >
-                <FaViber className="text-base" />
+                <FaViber className="text-base text-tealbrand-600" />
                 <span>Viber</span>
               </a>
             </div>
@@ -276,7 +276,7 @@ function Navbar() {
         aria-label="Vrati se na vrh stranice"
         aria-hidden={!showScrollToTop}
         tabIndex={showScrollToTop ? 0 : -1}
-        className={`hidden md:flex items-center justify-center fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-ink text-white shadow-lg transition-all duration-200 hover:bg-berry-500 ${
+        className={`hidden md:flex items-center justify-center fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-ink text-white shadow-lg transition-all duration-200 hover:bg-tealbrand-500 ${
           showScrollToTop
             ? "translate-y-0 opacity-100"
             : "pointer-events-none translate-y-2 opacity-0"
