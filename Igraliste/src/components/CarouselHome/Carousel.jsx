@@ -3,7 +3,7 @@ import { FaPhoneAlt, FaStar } from "react-icons/fa";
 import { WaveBottom } from "../WaveDivider/WaveDivider";
 
 function Hero({
-  eyebrow = "IGRAONICA IGRALIŠTE · NOVI SAD",
+  eyebrow = "IGRAONICA IGRALIŠTE, NOVI SAD",
   title = "",
   subtitle = "",
   ctaLabel = "Pogledaj cenovnik",
@@ -15,6 +15,7 @@ function Hero({
   waveFill = "#FAF7F2",
   image = "/images/hero-igraliste.jpg",
   imageAlt = "Dečija igraonica i rođendaonica Igralište Novi Sad",
+  imagePosition = "object-[center_45%]",
 }) {
   const imageSrc = typeof image === "string" ? image : image?.src;
 
@@ -31,12 +32,12 @@ function Hero({
         src={imageSrc}
         alt={imageAlt}
         fetchPriority="high"
-        className="absolute inset-0 w-full h-full object-cover object-[center_45%] sepia-[0.12] saturate-[1.06] brightness-[1.01]"
+        className={`absolute inset-0 w-full h-full object-cover ${imagePosition} sepia-[0.12] saturate-[1.06] brightness-[1.01]`}
       />
       <div className="absolute inset-0 bg-[#E6C48B]/10 pointer-events-none" />
 
       {/* Responsive Scrim: warm deep contrast so white text is super crisp */}
-      <div className="absolute inset-0 bg-[#1F272B]/55 md:bg-transparent md:bg-gradient-to-r md:from-[#1F272B]/65 md:via-[#1F272B]/30 md:to-transparent" />
+      <div className="absolute inset-0 bg-[#1F272B]/55 md:bg-transparent md:bg-gradient-to-r md:from-[#1F272B]/75 md:via-[#1F272B]/40 md:to-transparent" />
 
       {/* Bottom-Left Aligned Hero Copy */}
       {title && (

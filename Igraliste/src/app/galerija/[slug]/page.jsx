@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
   const album = galleryAlbums.find((item) => item.slug === slug);
 
   return {
-    title: album ? `${album.title} — Galerija` : "Galerija",
+    title: album ? `${album.title} | Galerija` : "Galerija",
     description:
       album?.description ||
       "Fotografije iz dečije igraonice i rođendaonice Igralište Novi Sad.",
@@ -58,7 +58,7 @@ export default async function GalleryAlbumPage({ params }) {
             ← Nazad na galeriju
           </Link>
           <p className="text-tealbrand-600 text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em] pt-2">
-            {album.eyebrow} · {album.images.length} FOTOGRAFIJA
+            {album.eyebrow} ({album.images.length} fotografija)
           </p>
           <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-ink">
             {album.title}

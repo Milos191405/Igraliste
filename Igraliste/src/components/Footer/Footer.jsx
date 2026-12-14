@@ -8,6 +8,7 @@ import {
   FaMapMarkerAlt,
   FaClock,
 } from "react-icons/fa";
+import { contact } from "../../data/contact.js";
 
 function Footer({ topWaveBg = "#F1E7DA" }) {
   const year = new Date().getFullYear();
@@ -33,7 +34,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
               <ul className="space-y-4 text-sm sm:text-[15px] text-white/85">
                 <li>
                   <a
-                    href="https://maps.google.com/?q=Kosancic+Ivana+6,+21000+Novi+Sad"
+                    href={contact.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-start gap-3.5 hover:text-white transition-colors"
@@ -43,9 +44,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
                     </span>
                     <div className="pt-1">
                       <p className="font-bold text-white">Adresa</p>
-                      <p className="text-white/75">
-                        Kosančić Ivana 6, 21000 Novi Sad
-                      </p>
+                      <p className="text-white/75">{contact.address}</p>
                     </div>
                   </a>
                 </li>
@@ -58,16 +57,16 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
                     <p className="font-bold text-white">Telefoni</p>
                     <div className="flex flex-wrap gap-x-4 gap-y-1 text-white/80">
                       <a
-                        href="tel:+381695547039"
+                        href={contact.mobileHref}
                         className="hover:text-berry-200 transition-colors font-bold"
                       >
-                        069/5547-039
+                        {contact.mobileDisplay}
                       </a>
                       <a
-                        href="tel:+38121547039"
+                        href={contact.landlineHref}
                         className="hover:text-berry-200 transition-colors"
                       >
-                        021/547-039
+                        {contact.landlineDisplay}
                       </a>
                     </div>
                   </div>
@@ -75,7 +74,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
 
                 <li>
                   <a
-                    href="mailto:igralistenovisad@gmail.com"
+                    href={`mailto:${contact.email}`}
                     className="flex items-start gap-3.5 hover:text-white transition-colors"
                   >
                     <span className="w-9 h-9 rounded-full bg-limebrand-500/20 text-limebrand-500 flex items-center justify-center shrink-0">
@@ -83,9 +82,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
                     </span>
                     <div className="pt-1">
                       <p className="font-bold text-white">Email</p>
-                      <p className="text-white/75">
-                        igralistenovisad@gmail.com
-                      </p>
+                      <p className="text-white/75">{contact.email}</p>
                     </div>
                   </a>
                 </li>
@@ -96,7 +93,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
                   </span>
                   <div className="pt-1">
                     <p className="font-bold text-white">Radno vreme</p>
-                    <p className="text-white/75">Svakog dana, 09 – 21h</p>
+                    <p className="text-white/75">{contact.workingHours}</p>
                   </div>
                 </li>
               </ul>
@@ -104,7 +101,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
               {/* Compact Social Icons right under contact info */}
               <div className="flex items-center gap-3 pt-1">
                 <a
-                  href="https://www.facebook.com/igralistens/"
+                  href={contact.facebookUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"
@@ -113,7 +110,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
                   <FaFacebook className="text-base" />
                 </a>
                 <a
-                  href="https://www.instagram.com/igraliste/?hl=sr"
+                  href={contact.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
@@ -122,7 +119,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
                   <FaInstagram className="text-base" />
                 </a>
                 <a
-                  href="viber://chat?number=%2B381695547039"
+                  href={contact.viberHref}
                   aria-label="Viber"
                   className="w-10 h-10 rounded-full bg-white/10 hover:bg-limebrand-500 text-white flex items-center justify-center transition-colors"
                 >
@@ -136,7 +133,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
               <div className="rounded-3xl overflow-hidden shadow-lg bg-white">
                 <div className="h-[250px] sm:h-[280px] w-full bg-gray-100">
                   <iframe
-                    title="Igralište Novi Sad — Kosančić Ivana 6"
+                    title="Igralište Novi Sad, Kosančić Ivana 6"
                     src="https://www.google.com/maps?q=Kosancic%20Ivana%206,%20Novi%20Sad&output=embed"
                     className="w-full h-full border-0"
                     loading="lazy"
@@ -148,7 +145,7 @@ function Footer({ topWaveBg = "#F1E7DA" }) {
                     Kako do nas?
                   </span>
                   <a
-                    href="https://maps.google.com/?q=Kosancic+Ivana+6,+21000+Novi+Sad"
+                    href={contact.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-berry-500 hover:text-berry-600 font-bold text-sm transition-colors"

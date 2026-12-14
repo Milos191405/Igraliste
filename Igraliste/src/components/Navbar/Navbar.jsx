@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
 import { WaveTop } from "../WaveDivider/WaveDivider";
+import { contact } from "../../data/contact.js";
 import {
   FaBars,
   FaTimes,
@@ -107,7 +108,7 @@ function Navbar() {
           >
             <img
               src="/images/logo.png"
-              alt="Igralište — Igramo se, rastemo i učimo zajedno"
+              alt="Igralište, igramo se, rastemo i učimo zajedno"
               className="h-14 sm:h-16 lg:h-[80px] w-auto object-contain"
             />
           </Link>
@@ -115,14 +116,14 @@ function Navbar() {
           {/* Mobile quick icons on right */}
           <div className="flex lg:hidden items-center gap-3">
             <a
-              href="tel:+381695547039"
+              href={contact.mobileHref}
               aria-label="Pozovite Igralište"
               className="text-tealbrand-600 hover:text-tealbrand-500 p-1"
             >
               <FaPhoneAlt className="size-5" />
             </a>
             <a
-              href="https://www.instagram.com/igraliste/?hl=sr"
+              href={contact.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
@@ -158,7 +159,7 @@ function Navbar() {
           {/* Right Desktop Actions */}
           <div className="hidden lg:flex items-center gap-3 shrink-0">
             <a
-              href="https://www.instagram.com/igraliste/?hl=sr"
+              href={contact.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
@@ -167,18 +168,18 @@ function Navbar() {
               <FaInstagram className="size-5" />
             </a>
             <a
-              href="viber://chat?number=%2B381695547039"
+              href={contact.viberHref}
               aria-label="Viber"
               className="w-10 h-10 rounded-full bg-cream-dark text-ink hover:bg-tealbrand-500 hover:text-white flex items-center justify-center transition-colors"
             >
               <FaViber className="size-5" />
             </a>
             <a
-              href="tel:+381695547039"
+              href={contact.mobileHref}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white text-base font-bold shadow-sm transition-colors"
             >
               <FaPhoneAlt className="size-3.5" />
-              <span>069/5547-039</span>
+              <span>{contact.mobileDisplay}</span>
             </a>
           </div>
         </nav>
@@ -251,14 +252,14 @@ function Navbar() {
             </p>
             <div className="grid grid-cols-2 gap-3 max-w-sm mx-auto">
               <a
-                href="tel:+381695547039"
+                href={contact.mobileHref}
                 className="flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-tealbrand-500 text-white font-bold text-sm"
               >
                 <FaPhoneAlt className="text-xs" />
                 <span>Pozovite</span>
               </a>
               <a
-                href="viber://chat?number=%2B381695547039"
+                href={contact.viberHref}
                 className="flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-white text-ink border-2 border-tealbrand-200 font-bold text-sm"
               >
                 <FaViber className="text-base text-tealbrand-600" />

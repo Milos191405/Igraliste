@@ -7,7 +7,7 @@ import specialEvents from "../../data/specialEventsData.js";
 export const metadata = {
   title: "Naši specijalni događaji",
   description:
-    "Albumi sa specijalnih događaja u dečijoj igraonici Igralište Novi Sad — maskenbali, Nova godina i Deda Mraz.",
+    "Albumi sa specijalnih događaja u dečijoj igraonici Igralište Novi Sad: maskenbali, Nova godina i Deda Mraz.",
 };
 
 export default function NasiSpecijalniDogadjajiPage() {

@@ -7,7 +7,7 @@ import { WaveTop } from "../../components/WaveDivider/WaveDivider.jsx";
 export const metadata = {
   title: "Blog za najmlađe",
   description:
-    "Korisni tekstovi za roditelje o igri, samostalnosti, radoznalosti i razvoju mališana — blog igraonice Igralište Novi Sad.",
+    "Korisni tekstovi za roditelje o igri, samostalnosti, radoznalosti i razvoju mališana. Blog igraonice Igralište Novi Sad.",
 };
 
 export default function BlogPage() {

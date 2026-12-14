@@ -1,4 +1,5 @@
 import Layout from "../../components/Layout/Layout.jsx";
+import { contact } from "../../data/contact.js";
 import { WaveTop } from "../../components/WaveDivider/WaveDivider.jsx";
 import loveImg from "../../assets/kontaktImage.webp";
 import {
@@ -13,8 +14,7 @@ import {
 
 export const metadata = {
   title: "Kontakt",
-  description:
-    "Kontakt podaci, telefoni (069/5547-039 i 021/547-039), Viber, adresa (Kosančić Ivana 6, Novi Sad), radno vreme i mapa dečije igraonice Igralište.",
+  description: `Kontakt podaci, telefoni (${contact.mobileDisplay} i ${contact.landlineDisplay}), Viber, adresa (Kosančić Ivana 6, Novi Sad), radno vreme i mapa dečije igraonice Igralište.`,
 };
 
 export default function KontaktPage() {
@@ -40,7 +40,7 @@ export default function KontaktPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             <a
-              href="tel:+381695547039"
+              href={contact.mobileHref}
               className="rounded-3xl p-6 bg-berry-50 hover:bg-berry-100 border-2 border-berry-100 transition-colors flex items-center gap-4"
             >
               <span className="w-12 h-12 rounded-2xl bg-berry-500 text-white flex items-center justify-center shrink-0">
@@ -51,13 +51,13 @@ export default function KontaktPage() {
                   Mobilni
                 </p>
                 <p className="font-display font-extrabold text-ink text-lg">
-                  069/5547-039
+                  {contact.mobileDisplay}
                 </p>
               </div>
             </a>
 
             <a
-              href="tel:+38121547039"
+              href={contact.landlineHref}
               className="rounded-3xl p-6 bg-tealbrand-50 hover:bg-tealbrand-100 border-2 border-tealbrand-100 transition-colors flex items-center gap-4"
             >
               <span className="w-12 h-12 rounded-2xl bg-tealbrand-500 text-white flex items-center justify-center shrink-0">
@@ -68,13 +68,13 @@ export default function KontaktPage() {
                   Fiksni
                 </p>
                 <p className="font-display font-extrabold text-ink text-lg">
-                  021/547-039
+                  {contact.landlineDisplay}
                 </p>
               </div>
             </a>
 
             <a
-              href="viber://chat?number=%2B381695547039"
+              href={contact.viberHref}
               className="rounded-3xl p-6 bg-limebrand-50 hover:bg-limebrand-100 border-2 border-limebrand-100 transition-colors flex items-center gap-4"
             >
               <span className="w-12 h-12 rounded-2xl bg-limebrand-500 text-white flex items-center justify-center shrink-0 text-xl">
@@ -97,32 +97,31 @@ export default function KontaktPage() {
               <p className="flex items-center gap-3">
                 <FaMapMarkerAlt className="text-berry-500 shrink-0" />
                 <span>
-                  <strong className="text-ink">Adresa:</strong> Kosančić Ivana
-                  6, 21000 Novi Sad
+                  <strong className="text-ink">Adresa:</strong>{" "}
+                  {contact.address}
                 </span>
               </p>
               <p className="flex items-center gap-3">
                 <FaClock className="text-tealbrand-500 shrink-0" />
                 <span>
-                  <strong className="text-ink">Radno vreme:</strong> Svakog
-                  dana, 09:00 – 21:00h
+                  <strong className="text-ink">Radno vreme:</strong>{" "}
+                  {contact.workingHours}
                 </span>
               </p>
               <a
-                href="mailto:igralistenovisad@gmail.com"
+                href={`mailto:${contact.email}`}
                 className="flex items-center gap-3 hover:text-berry-500 transition-colors"
               >
                 <FaEnvelope className="text-limebrand-600 shrink-0" />
                 <span>
-                  <strong className="text-ink">Email:</strong>{" "}
-                  igralistenovisad@gmail.com
+                  <strong className="text-ink">Email:</strong> {contact.email}
                 </span>
               </a>
             </div>
 
             <div className="flex flex-wrap gap-2.5">
               <a
-                href="https://www.instagram.com/igraliste/?hl=sr"
+                href={contact.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-berry-500 hover:bg-berry-600 text-white text-sm font-bold transition-colors"
@@ -131,7 +130,7 @@ export default function KontaktPage() {
                 <span>Instagram</span>
               </a>
               <a
-                href="https://www.facebook.com/igralistens/"
+                href={contact.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white text-sm font-bold transition-colors"
@@ -154,23 +153,23 @@ export default function KontaktPage() {
               <p className="text-ink-muted text-sm sm:text-base leading-relaxed">
                 Ako si odgovorna i vredna osoba, ako želiš da učestvuješ na
                 rođendanima, da se igraš i zabavljaš sa decom, poslužuješ decu i
-                odrasle, da crtaš, pevaš i u tome uživaš — ovo je pravi posao za
+                odrasle, da crtaš, pevaš i u tome uživaš, ovo je pravi posao za
                 tebe!
               </p>
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="mailto:igralistenovisad@gmail.com?subject=Prijava%20za%20posao%20-%20Igrali%C5%A1te"
+                  href={`mailto:${contact.email}?subject=Prijava%20za%20posao%20-%20Igrali%C5%A1te`}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-sm transition-colors"
                 >
                   <FaEnvelope />
                   <span>Pošalji CV na email</span>
                 </a>
                 <a
-                  href="tel:+381695547039"
+                  href={contact.mobileHref}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-tealbrand-50 text-ink border-2 border-tealbrand-200 font-bold text-sm transition-colors"
                 >
                   <FaPhoneAlt className="text-xs text-tealbrand-600" />
-                  <span>069/5547-039</span>
+                  <span>{contact.mobileDisplay}</span>
                 </a>
               </div>
             </div>

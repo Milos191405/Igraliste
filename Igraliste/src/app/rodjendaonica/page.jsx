@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { contact } from "../../data/contact.js";
 import Layout from "../../components/Layout/Layout.jsx";
 import Carousel from "../../components/CarouselHome/Carousel.jsx";
 import TextComponent from "../../components/TextComponent/TextComponent.jsx";
@@ -10,7 +11,7 @@ import { FaUsers, FaChild, FaLock, FaUtensils } from "react-icons/fa";
 export const metadata = {
   title: "Rođendaonica",
   description:
-    "Organizovane proslave dečijih rođendana zatvorenog tipa u Novom Sadu — do 45 odraslih i 30 mališana, uz animaciju, fotografije, pozivnice i sokiće.",
+    "Organizovane proslave dečijih rođendana zatvorenog tipa u Novom Sadu, do 45 odraslih i 30 mališana, uz animaciju, fotografije, pozivnice i sokiće.",
 };
 
 const partyFacts = [
@@ -42,7 +43,7 @@ const partyFacts = [
 
 export default function RodjendaonicaPage() {
   const textContent = [
-    "Svojim posetiocima Igralište nudi mogućnost organizovane proslave dečijih rođendana — bez prisustva drugih gostiju, tako da je čitav prostor samo slavljenicima i njihovim gostima na raspolaganju.",
+    "Svojim posetiocima Igralište nudi mogućnost organizovane proslave dečijih rođendana bez prisustva drugih gostiju, tako da je čitav prostor samo slavljenicima i njihovim gostima na raspolaganju.",
     "Preporučuje se proslava sa maksimalno 45 odraslih osoba i 30 mališana.",
     "Hranu i torte posetioci mogu sami da obezbede, ili pak kompletnu organizaciju posluženja mogu prepustiti nama i našim saradnicima.",
   ];
@@ -70,13 +71,17 @@ export default function RodjendaonicaPage() {
     <Layout footerWaveBg="#F1E7DA">
       <Carousel
         compact
-        eyebrow="Rođendaonica · Zatvoren tip"
-        title="Nezaboravne i maštovite proslave rođendana"
+        eyebrow="Rođendaonica zatvorenog tipa"
+        title="Proslave dečijih rođendana zatvorenog tipa"
         subtitle="Zakup igraonice i kafića, pozivnice, fotografije, sokići za decu i animacija prilagođena uzrastu."
+        image="/images/galerija/rodjendaonica/igraliste-rodjendaonica-13.jpg"
+        imageAlt="Proslava dečijeg rođendana sa tortom u Igralištu"
+        imagePosition="object-[center_32%]"
+
         ctaLabel="Pogledaj cenovnik"
         ctaHref="/cenovnik"
-        secondaryLabel="069/5547-039"
-        secondaryHref="tel:+381695547039"
+        secondaryLabel={contact.mobileDisplay}
+        secondaryHref={contact.mobileHref}
       />
 
       {/* Colorful Quick Facts */}
@@ -160,7 +165,7 @@ export default function RodjendaonicaPage() {
       <PreFooterCta
         eyebrow="ROĐENDANI VEĆ OD 18.000 RSD"
         heading="Zakažite rođendanski termin"
-        subtitle="Radnim danom 18.000 RSD · Vikendom uveče 20.000 RSD · Vikendom dnevni termini 23.000 RSD."
+        subtitle="Radnim danom 18.000 RSD, vikendom 20.000 RSD, a popodnevni vikend termin (16:30-18:30h) 23.000 RSD."
       />
     </Layout>
   );

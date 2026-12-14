@@ -1,6 +1,7 @@
 import Layout from "../../components/Layout/Layout.jsx";
 import PreFooterCta from "../../components/PreFooterCta/PreFooterCta.jsx";
 import { WaveTop } from "../../components/WaveDivider/WaveDivider.jsx";
+import { contact } from "../../data/contact.js";
 import {
   FaPhoneAlt,
   FaViber,
@@ -12,7 +13,7 @@ import {
 export const metadata = {
   title: "Cenovnik",
   description:
-    "Cenovnik dečije igraonice i rođendaonice Igralište Novi Sad — ulaznice, celodnevna zabava, kreativne radionice, čuvanje dece i termini proslave rođendana.",
+    "Cenovnik dečije igraonice i rođendaonice Igralište Novi Sad: ulaznice, celodnevna zabava, kreativne radionice, čuvanje dece i termini proslave rođendana.",
 };
 
 const dailyPrices = [
@@ -20,31 +21,34 @@ const dailyPrices = [
     name: "Ulaznica za 1h zabave",
     price: "650 RSD",
     note: "Slobodna igra u svim delovima igraonice",
-    accent: "border-t-tealbrand-500 text-tealbrand-600",
+    borderClass: "border-t-tealbrand-500",
+    priceClass: "text-tealbrand-600",
   },
   {
     name: "Celodnevna zabava",
     price: "1.300 RSD",
     note: "Neograničena igra tokom celog dana",
-    accent: "border-t-berry-500 text-berry-500",
-    featured: true,
+    borderClass: "border-t-berry-500",
+    priceClass: "text-berry-500",
   },
   {
     name: "Kreativna radionica",
     price: "1.200 RSD",
     note: "Tematski kreativni program uz animatore",
-    accent: "border-t-limebrand-500 text-limebrand-600",
+    borderClass: "border-t-limebrand-500",
+    priceClass: "text-limebrand-600",
   },
   {
     name: "Čuvanje dece (1h)",
     price: "1.100 RSD",
     note: "Briga i igra uz naše stručno osoblje",
-    accent: "border-t-sunny-500 text-sunny-500",
+    borderClass: "border-t-sunny-500",
+    priceClass: "text-sunny-500",
   },
 ];
 
 const birthdayIncluded = [
-  "Zakup igraonice i kafića (zatvoren tip — samo vaši gosti)",
+  "Zakup igraonice i kafića (zatvoren tip, samo vaši gosti)",
   "Pozivnice za drugare",
   "Fotografije sa proslave rođendana",
   "Sokići za svu decu",
@@ -60,18 +64,19 @@ const birthdaySlots = [
     badgeClass: "bg-tealbrand-50 text-tealbrand-600",
   },
   {
-    title: "Vikendom (dnevni termini)",
-    slots: ["11:30 – 13:30 h", "14:00 – 16:00 h", "16:30 – 18:30 h"],
+    title: "Vikendom popodne",
+    slots: ["16:30 – 18:30 h"],
+    note: "Najtraženiji popodnevni vikend termin, pa preporučujemo rezervaciju unapred.",
     price: "23.000 RSD",
     tag: "Najpopularnije",
     badgeClass: "bg-tealbrand-500 text-white",
     featured: true,
   },
   {
-    title: "Vikendom uveče",
-    slots: ["19:00 – 21:00 h"],
+    title: "Vikendom (ostali termini)",
+    slots: ["11:30 – 13:30 h", "14:00 – 16:00 h", "19:00 – 21:00 h"],
     price: "20.000 RSD",
-    tag: "Večernji termin",
+    tag: "Vikend termini",
     badgeClass: "bg-limebrand-50 text-limebrand-600",
   },
 ];
@@ -89,24 +94,20 @@ export default function CenovnikPage() {
             Cenovnik igraonice i rođendaonice
           </h1>
           <div className="text-ink-muted text-base sm:text-lg max-w-3xl mx-auto space-y-1">
-            <p>
-              Cene ulaznica za dnevnu igru, kreativne radionice, čuvanje dece i
-              proslave dečijih rođendana.
-            </p>
             <p className="font-semibold text-ink">
               Za slobodne termine pozovite nas ili nam pišite na Viber.
             </p>
           </div>
           <div className="flex flex-wrap justify-center gap-3 pt-3">
             <a
-              href="tel:+381695547039"
+              href={contact.mobileHref}
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-[15px] transition-colors shadow-sm"
             >
               <FaPhoneAlt className="text-xs" />
-              <span>Pozovite: 069/5547-039</span>
+              <span>Pozovite: {contact.mobileDisplay}</span>
             </a>
             <a
-              href="viber://chat?number=%2B381695547039"
+              href={contact.viberHref}
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white hover:bg-tealbrand-50 text-ink border-2 border-tealbrand-200 font-bold text-sm sm:text-[15px] transition-colors shadow-sm"
             >
               <FaViber className="text-base" />
@@ -138,9 +139,7 @@ export default function CenovnikPage() {
             {dailyPrices.map((item) => (
               <div
                 key={item.name}
-                className={`rounded-3xl p-6 border border-gray-100 border-t-4 ${
-                  item.accent.split(" ")[0]
-                } bg-white shadow-sm hover:shadow-md flex flex-col justify-between gap-5 transition-shadow`}
+                className={`rounded-3xl p-6 border border-gray-100 border-t-4 ${item.borderClass} bg-white shadow-sm hover:shadow-md flex flex-col justify-between gap-5 transition-shadow`}
               >
                 <div>
                   <h3 className="font-display font-extrabold text-ink text-lg">
@@ -149,9 +148,7 @@ export default function CenovnikPage() {
                   <p className="mt-1.5 text-sm text-ink-muted">{item.note}</p>
                 </div>
                 <p
-                  className={`font-display text-2xl sm:text-3xl font-extrabold ${
-                    item.accent.split(" ")[1]
-                  }`}
+                  className={`font-display text-2xl sm:text-3xl font-extrabold ${item.priceClass}`}
                 >
                   {item.price}
                 </p>
@@ -177,8 +174,8 @@ export default function CenovnikPage() {
                 Proslava rođendana
               </h2>
               <p className="text-sm text-ink-muted mt-0.5">
-                Cena važi za do <strong>20 drugara</strong> · Preporučeni
-                kapacitet do 45 odraslih i 30 dece
+                Cena važi za do <strong>20 drugara</strong>. Preporučeni
+                kapacitet do 45 odraslih i 30 dece.
               </p>
             </div>
           </div>
@@ -196,10 +193,6 @@ export default function CenovnikPage() {
                 </li>
               ))}
             </ul>
-            <p className="mt-5 pt-4 border-t border-gray-100 text-sm text-ink-muted">
-              Hranu i torte možete sami obezbediti, ili kompletnu organizaciju
-              posluženja prepustiti nama i našim saradnicima.
-            </p>
           </div>
 
           {/* Time slots & prices */}
@@ -207,10 +200,10 @@ export default function CenovnikPage() {
             {birthdaySlots.map((slot) => (
               <div
                 key={slot.title}
-                className={`rounded-3xl p-7 border flex flex-col justify-between gap-6 bg-white ${
-                  slot.featured
-                    ? "border-tealbrand-500 shadow-md ring-2 ring-tealbrand-100"
-                    : "border-gray-100 shadow-sm"
+                className={`rounded-3xl p-7 border flex flex-col justify-between gap-6 bg-white transition-transform ${
+                  slot.featured ?
+                    "border-tealbrand-500 shadow-lg ring-2 ring-tealbrand-200 md:-translate-y-2 md:scale-[1.02]"
+                  : "border-gray-100 shadow-sm"
                 }`}
               >
                 <div className="space-y-4">
@@ -224,7 +217,9 @@ export default function CenovnikPage() {
                   </h3>
                   <div className="space-y-2">
                     <p className="text-xs font-bold uppercase tracking-widest text-gray-400">
-                      Termini (2 sata)
+                      {slot.slots.length === 1
+                        ? "Termin (2 sata)"
+                        : "Termini (2 sata)"}
                     </p>
                     <ul className="space-y-1.5">
                       {slot.slots.map((time) => (
@@ -236,6 +231,11 @@ export default function CenovnikPage() {
                         </li>
                       ))}
                     </ul>
+                    {slot.note && (
+                      <p className="mt-3 rounded-xl bg-tealbrand-50/80 px-3.5 py-2.5 text-xs leading-relaxed text-tealbrand-600 font-medium">
+                        {slot.note}
+                      </p>
+                    )}
                   </div>
                 </div>
 
@@ -249,7 +249,7 @@ export default function CenovnikPage() {
                     </p>
                   </div>
                   <a
-                    href="tel:+381695547039"
+                    href={contact.mobileHref}
                     className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm transition-colors"
                   >
                     <FaPhoneAlt className="text-xs" />
@@ -274,8 +274,8 @@ export default function CenovnikPage() {
           </>
         }
         subtitle="Rado ćemo proveriti slobodne termine i pomoći vam oko svih detalja proslave."
-        secondaryLabel="Pišite na Viber"
-        secondaryHref="viber://chat?number=%2B381695547039"
+        secondaryLabel="Pogledaj galeriju proslava →"
+        secondaryHref="/galerija"
       />
     </Layout>
   );

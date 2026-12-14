@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { WaveTop } from "../WaveDivider/WaveDivider";
+import { contact } from "../../data/contact.js";
 
 export default function PreFooterCta({
   eyebrow = "VAŠA PROSLAVA POČINJE OVDE",
@@ -37,10 +38,10 @@ export default function PreFooterCta({
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-3">
             <a
-              href="tel:+381695547039"
+              href={contact.mobileHref}
               className={`inline-flex items-center justify-center px-7 py-3.5 rounded-full ${ctaClassName} text-white font-bold text-sm sm:text-base transition-colors shadow-sm`}
             >
-              Pozovite: 069/5547-039
+              Pozovite: {contact.mobileDisplay}
             </a>
             {secondaryLabel &&
               (isExternalSecondary ? (

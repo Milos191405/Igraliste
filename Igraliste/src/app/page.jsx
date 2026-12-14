@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { contact } from "../data/contact.js";
 import Layout from "../components/Layout/Layout.jsx";
 import Meda from "../assets/Home/meda-igraliste.webp";
 import Panda from "../assets/Home/panda-igraliste.webp";
@@ -53,13 +54,13 @@ export default function HomePage() {
   return (
     <Layout footerWaveBg="#FAF7F2">
       <Carousel
-        eyebrow="4,8 Google ocena · Novi Sad"
-        title="Mesto za bezbrižnu igru i rođendane koji se pamte"
+        eyebrow="4,8 Google ocena, Novi Sad"
+        title="Igraonica za bezbrižnu igru i dečije rođendane"
         subtitle="Dečija igraonica za najmlađe sa kafićem u istom nivou, 3D lavirintom, kreativnim radionicama i rođendanima zatvorenog tipa."
         ctaLabel="Pogledaj cenovnik"
         ctaHref="/cenovnik"
-        secondaryLabel="069/5547-039"
-        secondaryHref="tel:+381695547039"
+        secondaryLabel={contact.mobileDisplay}
+        secondaryHref={contact.mobileHref}
       />
 
       {/* Highlights Band (Kofer scale: large 108px/144px circular badges & generous typography) */}
@@ -124,8 +125,8 @@ export default function HomePage() {
               Pogledajte našu igraonicu i proslave
             </h2>
             <p className="text-ink-muted text-base sm:text-lg leading-7">
-              Trenuci igre, druženja, kreativnih radionica i dečijih rođendana
-              iz našeg prostora.
+              Pogledajte kako izgleda naš prostor i atmosfera sa proslava i
+              radionica.
             </p>
           </div>
 

@@ -1,5 +1,6 @@
 import "./globals.css";
 import { Nunito, Plus_Jakarta_Sans } from "next/font/google";
+import { contact } from "../data/contact.js";
 
 const nunito = Nunito({
   subsets: ["latin", "latin-ext"],
@@ -35,7 +36,7 @@ export const metadata = {
     icon: "/meda-igraliste.webp",
   },
   openGraph: {
-    title: "Igralište — Dečija igraonica i rođendaonica Novi Sad",
+    title: "Igralište | Dečija igraonica i rođendaonica Novi Sad",
     description:
       "Bezbedna igra za mališane, opušten kafić u istom nivou i maštovite proslave dečijih rođendana u Novom Sadu. Otvoreno svakog dana 9–21h.",
     url: "https://igralistens.rs",
@@ -47,13 +48,13 @@ export const metadata = {
         url: "/og-igraliste.jpg",
         width: 1200,
         height: 630,
-        alt: "Igralište — Dečija igraonica i rođendaonica Novi Sad",
+        alt: "Igralište, dečija igraonica i rođendaonica Novi Sad",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Igralište — Dečija igraonica i rođendaonica Novi Sad",
+    title: "Igralište | Dečija igraonica i rođendaonica Novi Sad",
     description:
       "Dečija igraonica, rođendaonica i kreativne radionice u Novom Sadu. Otvoreno svakog dana 9–21h.",
     images: ["/og-igraliste.jpg"],
@@ -63,11 +64,11 @@ export const metadata = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  name: "Igralište — Dečija igraonica i rođendaonica",
+  name: "Igralište, dečija igraonica i rođendaonica",
   image: "https://igralistens.rs/og-igraliste.jpg",
   url: "https://igralistens.rs",
-  telephone: ["+381695547039", "+38121547039"],
-  email: "igralistenovisad@gmail.com",
+  telephone: [contact.mobileRaw, contact.landlineRaw],
+  email: contact.email,
   address: {
     "@type": "PostalAddress",
     streetAddress: "Kosančić Ivana 6",
@@ -91,10 +92,7 @@ const localBusinessJsonLd = {
       closes: "21:00",
     },
   ],
-  sameAs: [
-    "https://www.facebook.com/igralistens/",
-    "https://www.instagram.com/igraliste/?hl=sr",
-  ],
+  sameAs: [contact.facebookUrl, contact.instagramUrl],
 };
 
 export default function RootLayout({ children }) {

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { contact } from "../../data/contact.js";
 import Layout from "../../components/Layout/Layout.jsx";
 import Carousel from "../../components/CarouselHome/Carousel.jsx";
 import TextComponent from "../../components/TextComponent/TextComponent.jsx";
@@ -10,12 +11,12 @@ import { FaFacebook, FaInstagram } from "react-icons/fa";
 export const metadata = {
   title: "Kreativne radionice",
   description:
-    "Kreativne radionice za decu u Novom Sadu — crtanje, oblikovanje, fina motorika, mašta i tematske aktivnosti tokom cele godine.",
+    "Kreativne radionice za decu u Novom Sadu: crtanje, oblikovanje, fina motorika, mašta i tematske aktivnosti tokom cele godine.",
 };
 
 export default function RadionicePage() {
   const textContent = [
-    "Idealno mesto za decu različitih uzrasta koja uživaju u kreativnom radu — decu koja vole da crtaju, oblikuju, slažu, mažu, peku, seku, cepaju, lepe, prave i stvaraju!",
+    "Idealno mesto za decu različitih uzrasta koja uživaju u kreativnom radu, za mališane koji vole da crtaju, oblikuju, slažu, mažu, peku, seku, cepaju, lepe, prave i stvaraju!",
     "Za svakog učesnika radionice uvek se pronađe neka zanimljiva i maštovita aktivnost. U kreativnim radionicama svaki put se dešava nešto novo, a teme su određene aktuelnim događajima, značajnim datumima i godišnjim dobima.",
     "Cilj je da se kod mališana, od najranijeg uzrasta, razvija kreativnost i fina motorika, te da se podstiče mašta i uživanje u stvaralačkoj igri.",
   ];
@@ -45,11 +46,14 @@ export default function RadionicePage() {
         compact
         eyebrow="Za male stvaraoce"
         title="Kreativne radionice u Igralištu"
-        subtitle="Razvijamo maštu, kreativnost i finu motoriku kroz tematske radionice prilagođene svakom uzrastu."
+        subtitle="Tematske kreativne radionice prilagođene uzrastu mališana."
         ctaLabel="Pogledaj cenovnik"
         ctaHref="/cenovnik"
-        secondaryLabel="069/5547-039"
-        secondaryHref="tel:+381695547039"
+        image="/images/galerija/radionice/igraliste-radionice-01.jpg"
+        imageAlt="Deca i animatorka zajedno u krugu na radionici u Igralištu"
+        imagePosition="object-[center_45%]"
+        secondaryLabel={contact.mobileDisplay}
+        secondaryHref={contact.mobileHref}
       />
 
       {/* Instagram & Facebook Schedule Note */}
@@ -57,7 +61,7 @@ export default function RadionicePage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
           <div className="space-y-1.5">
             <p className="text-limebrand-600 text-xs sm:text-sm font-extrabold uppercase tracking-[0.2em]">
-              TERMINI I TEME · 1.200 RSD
+              TERMINI I TEME (1.200 RSD)
             </p>
             <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
               Pratite najave narednih radionica
@@ -69,7 +73,7 @@ export default function RadionicePage() {
           </div>
           <div className="flex flex-wrap justify-center gap-3 shrink-0">
             <a
-              href="https://www.instagram.com/igraliste/?hl=sr"
+              href={contact.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-berry-500 hover:bg-berry-600 text-white font-bold text-sm transition-colors shadow-sm"
@@ -78,7 +82,7 @@ export default function RadionicePage() {
               <span>Instagram</span>
             </a>
             <a
-              href="https://www.facebook.com/igralistens/"
+              href={contact.facebookUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm transition-colors shadow-sm"

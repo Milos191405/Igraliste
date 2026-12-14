@@ -13,7 +13,7 @@ const galleryAlbums = [
     eyebrow: "PROSLAVE ROĐENDANA",
     title: "Naša rođendaonica",
     description:
-      "Trenuci sa nezaboravnih dečijih rođendana zatvorenog tipa u Igralištu — osmesi, animacija i proslave tokom cele godine.",
+      "Fotografije sa rođendanskih proslava zatvorenog tipa u Igralištu.",
     cover: "/images/galerija/rodjendaonica/igraliste-rodjendaonica-01.jpg",
     accentBorder: "border-t-berry-500",
     badgeClass: "bg-berry-50 text-berry-500",
@@ -31,7 +31,7 @@ const galleryAlbums = [
     eyebrow: "PROSTOR ZA IGRU",
     title: "Naša igraonica",
     description:
-      "Zavirite u naš prostor prilagođen najmlađima — 3D lavirint, tobogan, pijaca, kutkovi za igru uloga i prijatni detalji.",
+      "Prostor prilagođen najmlađima: 3D lavirint, tobogan, pijaca, kutkovi za igru uloga i prijatni detalji.",
     cover: "/images/galerija/igraonica/igraliste-igraonica-01.jpg",
     accentBorder: "border-t-tealbrand-500",
     badgeClass: "bg-tealbrand-50 text-tealbrand-600",
@@ -49,7 +49,7 @@ const galleryAlbums = [
     eyebrow: "TEMATSKA DRUŽENJA",
     title: "Naši specijalni događaji",
     description:
-      "Najlepši trenuci sa naših maskenbala, prazničnih druženja i posebnih događaja za mališane u Igralištu.",
+      "Fotografije sa naših maskenbala i novogodišnjih druženja u Igralištu.",
     cover: "/images/galerija/specijalni-dogadjaji/igraliste-specijalni-01.jpg",
     accentBorder: "border-t-limebrand-500",
     badgeClass: "bg-limebrand-50 text-limebrand-600",
@@ -67,7 +67,7 @@ const galleryAlbums = [
     eyebrow: "KREATIVNI KUTAK",
     title: "Naše radionice",
     description:
-      "Crtanje, oblikovanje, seckanje, lepljenje i maštovite tematske radionice koje podstiču dečiju kreativnost.",
+      "Fotografije sa naših tematskih kreativnih radionica za decu.",
     cover: "/images/galerija/radionice/igraliste-radionice-01.jpg",
     accentBorder: "border-t-sunny-500",
     badgeClass: "bg-sunny-50 text-sunny-600",

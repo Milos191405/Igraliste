@@ -24,7 +24,7 @@ const specialEvents = [
     eyebrow: "OKTOBAR U IGRALIŠTU",
     title: "Maskenbali u Igralištu",
     description:
-      "U Igralištu vole da se okupljaju princeze, heroji, policajci, dobre vile, vatrogasci, duhovi, veštice — i svima njima je zajedničko da vole da se igraju!",
+      "U Igralištu vole da se okupljaju princeze, heroji, policajci, dobre vile, vatrogasci, duhovi, veštice, i svima njima je zajedničko da vole da se igraju!",
     cover: specijalni1.src,
     accentBorder: "border-t-berry-500",
     badgeClass: "bg-berry-50 text-berry-500",

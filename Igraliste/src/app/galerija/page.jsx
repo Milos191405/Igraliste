@@ -8,7 +8,7 @@ import galleryAlbums from "../../data/galleryAlbumsData.js";
 export const metadata = {
   title: "Galerija",
   description:
-    "Fotografije iz dečije igraonice i rođendaonice Igralište Novi Sad — rođendani, igraonica, specijalni događaji i kreativne radionice.",
+    "Fotografije iz dečije igraonice i rođendaonice Igralište Novi Sad: rođendani, igraonica, specijalni događaji i kreativne radionice.",
 };
 
 export default function GalerijaPage() {
@@ -25,7 +25,7 @@ export default function GalerijaPage() {
             delatnošću.”
           </h1>
           <p className="text-tealbrand-600 font-display font-extrabold text-base sm:text-lg">
-            — Mišel de Montenj
+            Mišel de Montenj
           </p>
         </div>
       </section>
