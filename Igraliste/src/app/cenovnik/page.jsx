@@ -1,6 +1,5 @@
+import Link from "next/link";
 import Layout from "../../components/Layout/Layout.jsx";
-import PreFooterCta from "../../components/PreFooterCta/PreFooterCta.jsx";
-import { WaveTop } from "../../components/WaveDivider/WaveDivider.jsx";
 import { contact } from "../../data/contact.js";
 import {
   FaPhoneAlt,
@@ -43,7 +42,7 @@ const dailyPrices = [
     price: "1.100 RSD",
     note: "Briga i igra uz naše stručno osoblje",
     borderClass: "border-t-sunny-500",
-    priceClass: "text-sunny-500",
+    priceClass: "text-[#B97214]",
   },
 ];
 
@@ -83,51 +82,51 @@ const birthdaySlots = [
 
 export default function CenovnikPage() {
   return (
-    <Layout footerWaveBg="#FAF7F2">
-      {/* Header Band */}
-      <section className="bg-cream-dark pt-14 pb-12 sm:pt-20 sm:pb-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-          <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
-            AKTUELNI CENOVNIK
-          </p>
+    <Layout showFooterWave={false}>
+      {/* Header Band sa postepenim prelazom iz krem-belog hedera (#FFFDFB) u pesak (#F1E7DA) */}
+      <section className="bg-gradient-to-b from-[#FFFDFB] via-[#F7F1E7] to-[#F1E7DA] pt-14 pb-10 sm:pt-20 sm:pb-14">
+        <div className="max-w-[1600px] mx-auto px-5 sm:px-8 lg:px-14 xl:px-20 text-center space-y-4">
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-extrabold text-ink">
             Cenovnik igraonice i rođendaonice
           </h1>
-          <div className="text-ink-muted text-base sm:text-lg max-w-3xl mx-auto space-y-1">
-            <p className="font-semibold text-ink">
-              Za slobodne termine pozovite nas ili nam pišite na Viber.
-            </p>
-          </div>
-          <div className="flex flex-wrap justify-center gap-3 pt-3">
+          <p className="text-ink/85 text-base sm:text-lg max-w-2xl mx-auto font-medium">
+            Za slobodne termine pozovite nas ili nam pišite na Viber.
+          </p>
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
             <a
               href={contact.mobileHref}
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-[15px] transition-colors shadow-sm"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-base transition-colors shadow-sm"
             >
               <FaPhoneAlt className="text-xs" />
               <span>Pozovite: {contact.mobileDisplay}</span>
             </a>
             <a
               href={contact.viberHref}
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white hover:bg-tealbrand-50 text-ink border-2 border-tealbrand-200 font-bold text-sm sm:text-[15px] transition-colors shadow-sm"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white hover:bg-tealbrand-50 text-ink border border-wood-200 font-bold text-sm sm:text-base transition-colors shadow-sm"
             >
-              <FaViber className="text-base" />
+              <FaViber className="text-base text-tealbrand-600" />
               <span>Pitajte na Viber</span>
             </a>
           </div>
         </div>
       </section>
-      <WaveTop fill="#FAF7F2" bg="#F1E7DA" />
 
-      {/* Ponude za dečiji užitak (White) */}
-      <section className="py-14 sm:py-16 bg-cream">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Lagani prelaz: cream-dark -> cream */}
+      <div
+        aria-hidden="true"
+        className="h-14 sm:h-16 w-full bg-gradient-to-b from-[#F1E7DA] to-[#FAF7F2]"
+      />
+
+      {/* Dnevna igra */}
+      <section className="py-12 sm:py-16 bg-cream">
+        <div className="max-w-[1600px] mx-auto px-5 sm:px-8 lg:px-14 xl:px-20">
           <div className="flex items-center gap-4 mb-10">
-            <span className="w-14 h-14 rounded-2xl bg-tealbrand-50 text-tealbrand-600 border-2 border-tealbrand-200 flex items-center justify-center text-xl shrink-0">
+            <span className="w-14 h-14 rounded-2xl bg-tealbrand-50 text-tealbrand-600 border border-tealbrand-200 flex items-center justify-center text-xl shrink-0">
               <FaTicketAlt />
             </span>
             <div>
-              <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
-                DNEVNA IGRA
+              <p className="font-hand text-2xl sm:text-3xl text-tealbrand-600">
+                Dnevna igra
               </p>
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
                 Ponude za dečiji užitak
@@ -135,17 +134,19 @@ export default function CenovnikPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {dailyPrices.map((item) => (
               <div
                 key={item.name}
-                className={`rounded-3xl p-6 border border-gray-100 border-t-4 ${item.borderClass} bg-white shadow-sm hover:shadow-md flex flex-col justify-between gap-5 transition-shadow`}
+                className={`rounded-3xl p-7 border border-wood-200/70 border-t-4 ${item.borderClass} bg-white shadow-sm hover:shadow-md flex flex-col justify-between gap-5 transition-shadow`}
               >
                 <div>
-                  <h3 className="font-display font-extrabold text-ink text-lg">
+                  <h3 className="font-display font-extrabold text-ink text-lg sm:text-xl">
                     {item.name}
                   </h3>
-                  <p className="mt-1.5 text-sm text-ink-muted">{item.note}</p>
+                  <p className="mt-2 text-sm sm:text-[15px] text-ink/85 font-medium leading-relaxed">
+                    {item.note}
+                  </p>
                 </div>
                 <p
                   className={`font-display text-2xl sm:text-3xl font-extrabold ${item.priceClass}`}
@@ -158,22 +159,27 @@ export default function CenovnikPage() {
         </div>
       </section>
 
-      {/* Proslava rođendana (Warm Sunny Yellow band) */}
-      <WaveTop fill="#F1E7DA" bg="#FAF7F2" />
-      <section className="py-14 sm:py-20 bg-cream-dark">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Lagani prelaz: cream -> cream-dark */}
+      <div
+        aria-hidden="true"
+        className="h-14 sm:h-16 w-full bg-gradient-to-b from-[#FAF7F2] to-[#F1E7DA]"
+      />
+
+      {/* Proslava rođendana */}
+      <section className="py-12 sm:py-18 bg-cream-dark">
+        <div className="max-w-[1600px] mx-auto px-5 sm:px-8 lg:px-14 xl:px-20">
           <div className="flex items-center gap-4 mb-10">
-            <span className="w-14 h-14 rounded-2xl bg-white text-tealbrand-600 border-2 border-tealbrand-200 flex items-center justify-center text-xl shrink-0 shadow-sm">
+            <span className="w-14 h-14 rounded-2xl bg-white text-berry-500 border border-berry-200 flex items-center justify-center text-xl shrink-0 shadow-sm">
               <FaBirthdayCake />
             </span>
             <div>
-              <p className="text-tealbrand-600 text-xs font-extrabold uppercase tracking-[0.22em]">
-                PROSLAVE ZATVORENOG TIPA
+              <p className="font-hand text-2xl sm:text-3xl text-berry-600">
+                Proslave zatvorenog tipa
               </p>
               <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
                 Proslava rođendana
               </h2>
-              <p className="text-sm text-ink-muted mt-0.5">
+              <p className="text-sm sm:text-base text-ink/85 font-medium mt-1">
                 Cena važi za do <strong>20 drugara</strong>. Preporučeni
                 kapacitet do 45 odraslih i 30 dece.
               </p>
@@ -181,11 +187,11 @@ export default function CenovnikPage() {
           </div>
 
           {/* What's included */}
-          <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border-2 border-berry-100 mb-8">
-            <h3 className="font-display font-extrabold text-lg text-ink mb-4">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-wood-200/70 mb-8">
+            <h3 className="font-display font-extrabold text-lg sm:text-xl text-ink mb-4">
               U cenu rođendana je uključen kompletan užitak:
             </h3>
-            <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-ink-muted text-sm sm:text-base">
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-ink/90 text-sm sm:text-base font-medium">
               {birthdayIncluded.map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
                   <FaCheckCircle className="text-limebrand-500 mt-1 shrink-0" />
@@ -196,14 +202,14 @@ export default function CenovnikPage() {
           </div>
 
           {/* Time slots & prices */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
             {birthdaySlots.map((slot) => (
               <div
                 key={slot.title}
                 className={`rounded-3xl p-7 border flex flex-col justify-between gap-6 bg-white transition-transform ${
-                  slot.featured ?
-                    "border-tealbrand-500 shadow-lg ring-2 ring-tealbrand-200 md:-translate-y-2 md:scale-[1.02]"
-                  : "border-gray-100 shadow-sm"
+                  slot.featured
+                    ? "border-tealbrand-500 shadow-md ring-2 ring-tealbrand-200/80 md:-translate-y-1.5"
+                    : "border-wood-200/70 shadow-sm"
                 }`}
               >
                 <div className="space-y-4">
@@ -212,11 +218,11 @@ export default function CenovnikPage() {
                   >
                     {slot.tag}
                   </span>
-                  <h3 className="font-display text-xl font-extrabold text-ink">
+                  <h3 className="font-display text-xl sm:text-2xl font-extrabold text-ink">
                     {slot.title}
                   </h3>
                   <div className="space-y-2">
-                    <p className="text-xs font-bold uppercase tracking-widest text-gray-400">
+                    <p className="text-xs font-bold uppercase tracking-widest text-ink/55">
                       {slot.slots.length === 1
                         ? "Termin (2 sata)"
                         : "Termini (2 sata)"}
@@ -225,32 +231,32 @@ export default function CenovnikPage() {
                       {slot.slots.map((time) => (
                         <li
                           key={time}
-                          className="text-sm font-bold text-ink bg-gray-50 px-3.5 py-2 rounded-xl"
+                          className="text-sm sm:text-[15px] font-bold text-ink bg-cream px-3.5 py-2.5 rounded-xl"
                         >
                           {time}
                         </li>
                       ))}
                     </ul>
                     {slot.note && (
-                      <p className="mt-3 rounded-xl bg-tealbrand-50/80 px-3.5 py-2.5 text-xs leading-relaxed text-tealbrand-600 font-medium">
+                      <p className="mt-3 rounded-xl bg-tealbrand-50/80 px-3.5 py-2.5 text-xs sm:text-sm leading-relaxed text-tealbrand-600 font-medium">
                         {slot.note}
                       </p>
                     )}
                   </div>
                 </div>
 
-                <div className="pt-4 border-t border-gray-100 space-y-4">
+                <div className="pt-4 border-t border-wood-100 space-y-4">
                   <div>
                     <p className="font-display text-3xl font-extrabold text-tealbrand-600">
                       {slot.price}
                     </p>
-                    <p className="text-xs text-ink-muted mt-0.5">
+                    <p className="text-xs sm:text-sm text-ink/70 font-medium mt-0.5">
                       za do 20 drugara
                     </p>
                   </div>
                   <a
                     href={contact.mobileHref}
-                    className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm transition-colors"
+                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-tealbrand-500 hover:bg-tealbrand-600 text-white font-bold text-sm sm:text-base transition-colors"
                   >
                     <FaPhoneAlt className="text-xs" />
                     <span>Pozovite za termin</span>
@@ -262,21 +268,29 @@ export default function CenovnikPage() {
         </div>
       </section>
 
-      <PreFooterCta
-        surface="white"
-        topWaveBg="#F1E7DA"
-        eyebrow="PROVERITE SLOBODAN TERMIN"
-        heading={
-          <>
-            Planirate rođendan?
-            <br />
-            Pozovite nas!
-          </>
-        }
-        subtitle="Rado ćemo proveriti slobodne termine i pomoći vam oko svih detalja proslave."
-        secondaryLabel="Pogledaj galeriju proslava →"
-        secondaryHref="/galerija"
+      {/* Lagani prelaz: cream-dark -> cream */}
+      <div
+        aria-hidden="true"
+        className="h-14 sm:h-16 w-full bg-gradient-to-b from-[#F1E7DA] to-[#FAF7F2]"
       />
+
+      {/* Kratki link ka galeriji pre zaobljenog futera */}
+      <section className="pt-8 pb-16 sm:pt-10 sm:pb-20 bg-cream text-center">
+        <div className="max-w-3xl mx-auto px-5 space-y-4">
+          <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-ink">
+            Želite da vidite kako izgledaju naše proslave?
+          </h2>
+          <div className="pt-1">
+            <Link
+              href="/galerija"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white hover:bg-tealbrand-50 text-ink border border-wood-200 font-bold text-sm sm:text-base shadow-sm transition-colors"
+            >
+              <span>Pogledaj galeriju proslava</span>
+              <span>→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
     </Layout>
   );
 }
