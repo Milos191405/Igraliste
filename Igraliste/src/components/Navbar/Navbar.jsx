@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
-import { WaveTop } from "../WaveDivider/WaveDivider";
 import { contact } from "../../data/contact.js";
 import {
   FaBars,
@@ -79,7 +78,7 @@ function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full bg-cream-light shadow-sm border-b border-wood-200/50">
+      <header className="sticky top-0 z-50 w-full bg-cream-light">
         <nav
           aria-label="Glavna navigacija"
           className="relative flex h-[76px] w-full items-center justify-between px-5 sm:h-[84px] sm:px-8 lg:h-[100px] lg:px-14 xl:px-20"
@@ -109,16 +108,16 @@ function Navbar() {
             <img
               src="/images/logo.png"
               alt="Igralište, igramo se, rastemo i učimo zajedno"
-              className="h-14 sm:h-16 lg:h-[80px] w-auto object-contain"
+              className="h-12 sm:h-16 lg:h-[80px] w-auto object-contain"
             />
           </Link>
 
           {/* Mobile quick icons on right */}
-          <div className="flex lg:hidden items-center gap-3">
+          <div className="flex lg:hidden items-center gap-1">
             <a
               href={contact.mobileHref}
               aria-label="Pozovite Igralište"
-              className="text-tealbrand-600 hover:text-tealbrand-500 p-1"
+              className="inline-flex items-center justify-center w-10 h-10 rounded-xl text-tealbrand-600 hover:text-tealbrand-500 transition-colors"
             >
               <FaPhoneAlt className="size-5" />
             </a>
@@ -127,14 +126,14 @@ function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="text-ink hover:text-tealbrand-600 p-1"
+              className="inline-flex items-center justify-center w-10 h-10 rounded-xl text-ink hover:text-tealbrand-600 transition-colors"
             >
               <FaInstagram className="size-6" />
             </a>
           </div>
 
-          {/* Centered Desktop Menu (larger text-lg / xl:text-xl like Kofer) */}
-          <ul className="hidden lg:flex items-center gap-6 xl:gap-8 2xl:gap-10 text-lg xl:text-xl text-ink">
+          {/* Centered Desktop Menu (mint active pill + soft pink hover on inactive) */}
+          <ul className="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8 text-base lg:text-[17px] xl:text-lg text-ink">
             {navLinks.map(({ to, label }) => {
               const isActive =
                 to === "/" ? pathname === "/" : pathname?.startsWith(to);
@@ -143,10 +142,10 @@ function Navbar() {
                   <Link
                     href={to}
                     aria-current={isActive ? "page" : undefined}
-                    className={`relative py-1.5 font-semibold transition-colors duration-200 ${
+                    className={`inline-block px-4 py-2 rounded-full font-semibold transition-colors duration-200 ${
                       isActive
-                        ? "text-tealbrand-600 after:content-[''] after:absolute after:left-0 after:right-0 after:bottom-0 after:h-[2.5px] after:bg-tealbrand-500 after:rounded-full"
-                        : "text-ink hover:text-tealbrand-600"
+                        ? "bg-tealbrand-50 text-tealbrand-600 border border-tealbrand-200/90"
+                        : "text-ink hover:bg-berry-50 hover:text-berry-600"
                     }`}
                   >
                     {label}
@@ -195,7 +194,7 @@ function Navbar() {
           className="lg:hidden fixed inset-0 h-[100dvh] w-full bg-cream-light z-[70] flex flex-col overscroll-none"
         >
           {/* Drawer Top Bar */}
-          <div className="shrink-0 h-[76px] sm:h-[84px] px-5 sm:px-8 flex items-center justify-between border-b border-gray-100">
+          <div className="shrink-0 h-[76px] sm:h-[84px] px-5 sm:px-8 flex items-center justify-between">
             <button
               type="button"
               onClick={() => setNav(false)}
@@ -218,7 +217,10 @@ function Navbar() {
             <div className="w-11" />
           </div>
 
-          <WaveTop fill="#F1E7DA" bg="#FFFDFB" />
+          <div
+            aria-hidden="true"
+            className="shrink-0 h-10 w-full bg-gradient-to-b from-[#FFFDFB] to-[#F1E7DA]"
+          />
 
           {/* Centered Links */}
           <ul className="flex-1 overflow-y-auto overscroll-contain bg-cream-dark flex flex-col items-center justify-center gap-4 px-6 py-4 text-xl font-display font-extrabold text-ink">
@@ -232,8 +234,8 @@ function Navbar() {
                     onClick={() => setNav(false)}
                     className={`inline-block rounded-full px-7 py-2 transition-colors ${
                       isActive
-                        ? "bg-white text-tealbrand-600 shadow-sm"
-                        : "text-ink hover:text-tealbrand-600"
+                        ? "bg-tealbrand-50 text-tealbrand-600 border border-tealbrand-200/90 shadow-sm"
+                        : "text-ink hover:bg-berry-50 hover:text-berry-600"
                     }`}
                   >
                     {label}
@@ -243,10 +245,13 @@ function Navbar() {
             })}
           </ul>
 
-          <WaveTop fill="#FFFDFB" bg="#F1E7DA" />
+          <div
+            aria-hidden="true"
+            className="shrink-0 h-10 w-full bg-gradient-to-b from-[#F1E7DA] to-[#FFFDFB]"
+          />
 
           {/* Bottom CTA */}
-          <div className="shrink-0 bg-cream-light px-6 pb-8 pt-3 text-center space-y-3">
+          <div className="shrink-0 bg-cream-light px-6 pb-[calc(2rem+env(safe-area-inset-bottom))] pt-3 text-center space-y-3">
             <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-tealbrand-600">
               Svakog dana 09 – 21h
             </p>

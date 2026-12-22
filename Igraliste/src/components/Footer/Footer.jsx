@@ -10,24 +10,28 @@ import {
 } from "react-icons/fa";
 import { contact } from "../../data/contact.js";
 
-function Footer({ topWaveBg = "#F1E7DA" }) {
+function Footer({ topWaveBg = "#F1E7DA", showTopWave = true }) {
   const year = new Date().getFullYear();
 
   return (
-    <div className="w-full">
-      <WaveTop fill="#24343B" bg={topWaveBg} />
-      <footer className="bg-ink text-white pt-10 pb-28 md:pb-10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="w-full bg-cream">
+      {showTopWave && <WaveTop fill="#24343B" bg={topWaveBg} />}
+      <footer
+        className={`relative w-full bg-ink text-white pt-14 pb-[calc(7.5rem+env(safe-area-inset-bottom))] md:pb-10 ${
+          showTopWave ? "" : "rounded-t-[36px] sm:rounded-t-[44px]"
+        }`}
+      >
+        <div className="relative max-w-[1600px] mx-auto px-5 sm:px-8 lg:px-14 xl:px-20">
           {/* Top 2-column Contact + Map */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-10 border-b border-white/10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-10 border-b border-white/15">
             {/* Left: Contact details + Social icons */}
             <div className="lg:col-span-6 space-y-6">
               <div className="space-y-2">
-                <p className="text-tealbrand-500 text-xs font-extrabold uppercase tracking-[0.22em]">
-                  POSETITE NAS
+                <p className="font-hand text-xl sm:text-2xl text-tealbrand-200">
+                  Vidimo se u komšiluku
                 </p>
                 <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white">
-                  Igramo se, rastemo i učimo zajedno!
+                  Igramo se, rastemo i učimo zajedno.
                 </h2>
               </div>
 

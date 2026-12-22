@@ -49,6 +49,14 @@ export default {
           500: "#63A34A",
           600: "#4F8938",
         },
+        forest: {
+          50: "#EEF5F1",
+          100: "#D7E8DF",
+          200: "#B2D2C2",
+          700: "#245C46",
+          800: "#1E4D3B",
+          900: "#16382B",
+        },
         sunny: {
           50: "#FEF8E7",
           100: "#FCECC2",
@@ -58,6 +66,13 @@ export default {
       fontFamily: {
         sans: ["var(--font-jakarta)", "system-ui", "sans-serif"],
         display: ["var(--font-nunito)", "system-ui", "sans-serif"],
+        serif: ["var(--font-fraunces)", "Georgia", "serif"],
+        hand: ["var(--font-caveat)", "cursive"],
+      },
+      boxShadow: {
+        tactile: "0 4px 0 0 rgba(30, 77, 59, 0.14)",
+        "tactile-sm": "0 3px 0 0 rgba(30, 77, 59, 0.12)",
+        "tactile-lg": "0 6px 0 0 rgba(30, 77, 59, 0.16)",
       },
     },
   },

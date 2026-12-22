@@ -1,5 +1,5 @@
 import "./globals.css";
-import { Nunito, Plus_Jakarta_Sans } from "next/font/google";
+import { Nunito, Plus_Jakarta_Sans, Fraunces, Caveat } from "next/font/google";
 import { contact } from "../data/contact.js";
 
 const nunito = Nunito({
@@ -15,6 +15,26 @@ const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
   display: "swap",
 });
+
+const fraunces = Fraunces({
+  subsets: ["latin", "latin-ext"],
+  weight: ["600", "700", "800"],
+  variable: "--font-fraunces",
+  display: "swap",
+});
+
+const caveat = Caveat({
+  subsets: ["latin", "latin-ext"],
+  weight: ["600", "700"],
+  variable: "--font-caveat",
+  display: "swap",
+});
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
 
 export const metadata = {
   metadataBase: new URL("https://igralistens.rs"),
@@ -97,7 +117,10 @@ const localBusinessJsonLd = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="sr" className={`${nunito.variable} ${jakarta.variable}`}>
+    <html
+      lang="sr"
+      className={`${nunito.variable} ${jakarta.variable} ${fraunces.variable} ${caveat.variable}`}
+    >
       <body className="font-sans bg-cream text-gray-800 antialiased">
         <script
           type="application/ld+json"
